@@ -1,0 +1,1995 @@
+{
+  "frame_size": [
+    16,
+    32
+  ],
+  "pivot": [
+    8,
+    32
+  ],
+  "baseline_row": 31,
+  "direction_order": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "clips": [
+    {
+      "mode": "standard",
+      "direction": "down",
+      "action": "idle",
+      "file": "16x16/characters/hi_char_player_idle_down.png",
+      "frames": [
+        "16x16/characters/hi_char_player_idle_down_00.png",
+        "16x16/characters/hi_char_player_idle_down_01.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 2,
+      "duration_ms": 500,
+      "loop": true,
+      "order": [
+        "breathe_1",
+        "breathe_2"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "644d5eccf2f02ba9a09a5a332ad14c894a1e7a4cb224f83cd7d51b857b745242",
+        "0256809f4fec55d03032584208d97afac8d2013293f32995e01d73c357b9ab43"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_idle_down.gif",
+      "preview_apng": "previews/4x/hi_preview_player_idle_down_exact.png",
+      "gif_frame_durations_ms": [
+        500,
+        500
+      ],
+      "native_frame_duration_ms": 500,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_idle_down.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_idle_down_exact.png"
+    },
+    {
+      "mode": "standard",
+      "direction": "down",
+      "action": "walk",
+      "file": "16x16/characters/hi_char_player_walk_down.png",
+      "frames": [
+        "16x16/characters/hi_char_player_walk_down_00.png",
+        "16x16/characters/hi_char_player_walk_down_01.png",
+        "16x16/characters/hi_char_player_walk_down_02.png",
+        "16x16/characters/hi_char_player_walk_down_03.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 8,
+      "duration_ms": 125,
+      "loop": true,
+      "order": [
+        "stand",
+        "step_left",
+        "stand",
+        "step_right"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "644d5eccf2f02ba9a09a5a332ad14c894a1e7a4cb224f83cd7d51b857b745242",
+        "fc2cf1e7c655663609610220eba1800a026e7a35b5e160f40f9feb9e73073cb5",
+        "644d5eccf2f02ba9a09a5a332ad14c894a1e7a4cb224f83cd7d51b857b745242",
+        "352f7c5d972078ceaf8e53cd843c32bb658057a191b18801bbb93746efa3d0c7"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_walk_down.gif",
+      "preview_apng": "previews/4x/hi_preview_player_walk_down_exact.png",
+      "gif_frame_durations_ms": [
+        120,
+        130,
+        130,
+        120
+      ],
+      "native_frame_duration_ms": 125,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_walk_down.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_walk_down_exact.png"
+    },
+    {
+      "mode": "standard",
+      "direction": "left",
+      "action": "idle",
+      "file": "16x16/characters/hi_char_player_idle_left.png",
+      "frames": [
+        "16x16/characters/hi_char_player_idle_left_00.png",
+        "16x16/characters/hi_char_player_idle_left_01.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 2,
+      "duration_ms": 500,
+      "loop": true,
+      "order": [
+        "breathe_1",
+        "breathe_2"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "1eb80e18942f2da9d1862fc7e5ba43c5e24ba354db7a80d7eab92b1c81ed1a83",
+        "645431b961b30db0e80b00aa5b14871a365870beea6d6f59f361b8794bf3eec4"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_idle_left.gif",
+      "preview_apng": "previews/4x/hi_preview_player_idle_left_exact.png",
+      "gif_frame_durations_ms": [
+        500,
+        500
+      ],
+      "native_frame_duration_ms": 500,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_idle_left.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_idle_left_exact.png"
+    },
+    {
+      "mode": "standard",
+      "direction": "left",
+      "action": "walk",
+      "file": "16x16/characters/hi_char_player_walk_left.png",
+      "frames": [
+        "16x16/characters/hi_char_player_walk_left_00.png",
+        "16x16/characters/hi_char_player_walk_left_01.png",
+        "16x16/characters/hi_char_player_walk_left_02.png",
+        "16x16/characters/hi_char_player_walk_left_03.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 8,
+      "duration_ms": 125,
+      "loop": true,
+      "order": [
+        "stand",
+        "step_left",
+        "stand",
+        "step_right"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "1eb80e18942f2da9d1862fc7e5ba43c5e24ba354db7a80d7eab92b1c81ed1a83",
+        "ffd6134a965ea9de70b373865dc5335fae3f41631a7eb193b03cdab0de0d81f2",
+        "1eb80e18942f2da9d1862fc7e5ba43c5e24ba354db7a80d7eab92b1c81ed1a83",
+        "c8b66d19a77f882d8e14da460344e855ac9c3d2090ba4acc43c6fdfe9869e951"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_walk_left.gif",
+      "preview_apng": "previews/4x/hi_preview_player_walk_left_exact.png",
+      "gif_frame_durations_ms": [
+        120,
+        130,
+        130,
+        120
+      ],
+      "native_frame_duration_ms": 125,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_walk_left.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_walk_left_exact.png"
+    },
+    {
+      "mode": "standard",
+      "direction": "right",
+      "action": "idle",
+      "file": "16x16/characters/hi_char_player_idle_right.png",
+      "frames": [
+        "16x16/characters/hi_char_player_idle_right_00.png",
+        "16x16/characters/hi_char_player_idle_right_01.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 2,
+      "duration_ms": 500,
+      "loop": true,
+      "order": [
+        "breathe_1",
+        "breathe_2"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "ae0eef374787bdf6c322c1508f15a5fe09de9ab1f0a97fbb8bed5407957f03f0",
+        "7523259754e5f70e49567a977e23c867237484734196b06259117a8c019001be"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_idle_right.gif",
+      "preview_apng": "previews/4x/hi_preview_player_idle_right_exact.png",
+      "gif_frame_durations_ms": [
+        500,
+        500
+      ],
+      "native_frame_duration_ms": 500,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_idle_right.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_idle_right_exact.png"
+    },
+    {
+      "mode": "standard",
+      "direction": "right",
+      "action": "walk",
+      "file": "16x16/characters/hi_char_player_walk_right.png",
+      "frames": [
+        "16x16/characters/hi_char_player_walk_right_00.png",
+        "16x16/characters/hi_char_player_walk_right_01.png",
+        "16x16/characters/hi_char_player_walk_right_02.png",
+        "16x16/characters/hi_char_player_walk_right_03.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 8,
+      "duration_ms": 125,
+      "loop": true,
+      "order": [
+        "stand",
+        "step_left",
+        "stand",
+        "step_right"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "ae0eef374787bdf6c322c1508f15a5fe09de9ab1f0a97fbb8bed5407957f03f0",
+        "796b839641afde732e52756e5f3f51df3bcd3337f24fc84ad0522fa803c2edca",
+        "ae0eef374787bdf6c322c1508f15a5fe09de9ab1f0a97fbb8bed5407957f03f0",
+        "67438c27ffefac3a12449fd6ae1b15d0f132c52ff1c0752767d74b8389e0f59b"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_walk_right.gif",
+      "preview_apng": "previews/4x/hi_preview_player_walk_right_exact.png",
+      "gif_frame_durations_ms": [
+        120,
+        130,
+        130,
+        120
+      ],
+      "native_frame_duration_ms": 125,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_walk_right.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_walk_right_exact.png"
+    },
+    {
+      "mode": "standard",
+      "direction": "up",
+      "action": "idle",
+      "file": "16x16/characters/hi_char_player_idle_up.png",
+      "frames": [
+        "16x16/characters/hi_char_player_idle_up_00.png",
+        "16x16/characters/hi_char_player_idle_up_01.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 2,
+      "duration_ms": 500,
+      "loop": true,
+      "order": [
+        "breathe_1",
+        "breathe_2"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "3be9d58e07ad8bd73061ebe63f9d12c656349ba57ac599953cd76dd3173627cf",
+        "dd34c2eaf047d913d0225f1f64509d1cfbe798052120589e35d91d2576b384a6"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_idle_up.gif",
+      "preview_apng": "previews/4x/hi_preview_player_idle_up_exact.png",
+      "gif_frame_durations_ms": [
+        500,
+        500
+      ],
+      "native_frame_duration_ms": 500,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_idle_up.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_idle_up_exact.png"
+    },
+    {
+      "mode": "standard",
+      "direction": "up",
+      "action": "walk",
+      "file": "16x16/characters/hi_char_player_walk_up.png",
+      "frames": [
+        "16x16/characters/hi_char_player_walk_up_00.png",
+        "16x16/characters/hi_char_player_walk_up_01.png",
+        "16x16/characters/hi_char_player_walk_up_02.png",
+        "16x16/characters/hi_char_player_walk_up_03.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 8,
+      "duration_ms": 125,
+      "loop": true,
+      "order": [
+        "stand",
+        "step_left",
+        "stand",
+        "step_right"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "3be9d58e07ad8bd73061ebe63f9d12c656349ba57ac599953cd76dd3173627cf",
+        "0e99f587c904113b6dedda8b31ba57e6e810707772b4efa635b0488203e19c0d",
+        "3be9d58e07ad8bd73061ebe63f9d12c656349ba57ac599953cd76dd3173627cf",
+        "68aeb51f0c3beeee8c1f879bbe7932d1844ee3506b0f844ba82eadf716c04a27"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_walk_up.gif",
+      "preview_apng": "previews/4x/hi_preview_player_walk_up_exact.png",
+      "gif_frame_durations_ms": [
+        120,
+        130,
+        130,
+        120
+      ],
+      "native_frame_duration_ms": 125,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_walk_up.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_walk_up_exact.png"
+    },
+    {
+      "mode": "flashlight",
+      "direction": "down",
+      "action": "idle",
+      "file": "16x16/characters/hi_char_player_flashlight_idle_down.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_idle_down_00.png",
+        "16x16/characters/hi_char_player_flashlight_idle_down_01.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 2,
+      "duration_ms": 500,
+      "loop": true,
+      "order": [
+        "breathe_1",
+        "breathe_2"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "d526437b8407bb6f745a4164615dca7146ba3f2a1f33f972d479800ed89e948a",
+        "f6a8f871b6d363420d38f183fb0e8cb12b0a81ca73c74beb81cd785b85929c96"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_idle_down.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_idle_down_exact.png",
+      "gif_frame_durations_ms": [
+        500,
+        500
+      ],
+      "native_frame_duration_ms": 500,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_idle_down.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_idle_down_exact.png"
+    },
+    {
+      "mode": "flashlight",
+      "direction": "down",
+      "action": "walk",
+      "file": "16x16/characters/hi_char_player_flashlight_walk_down.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_walk_down_00.png",
+        "16x16/characters/hi_char_player_flashlight_walk_down_01.png",
+        "16x16/characters/hi_char_player_flashlight_walk_down_02.png",
+        "16x16/characters/hi_char_player_flashlight_walk_down_03.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 8,
+      "duration_ms": 125,
+      "loop": true,
+      "order": [
+        "stand",
+        "step_left",
+        "stand",
+        "step_right"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "d526437b8407bb6f745a4164615dca7146ba3f2a1f33f972d479800ed89e948a",
+        "f3472ca9c0dbaf15cff857c3a2d19349ad3a182d70372f14d3feeec6d2a72289",
+        "d526437b8407bb6f745a4164615dca7146ba3f2a1f33f972d479800ed89e948a",
+        "a6917a69c9f5ab3df3300ba8f2f84ed1a5d3f1658d5321122a985ae107ed9cdb"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_walk_down.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_walk_down_exact.png",
+      "gif_frame_durations_ms": [
+        120,
+        130,
+        130,
+        120
+      ],
+      "native_frame_duration_ms": 125,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_walk_down.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_walk_down_exact.png"
+    },
+    {
+      "mode": "flashlight",
+      "direction": "left",
+      "action": "idle",
+      "file": "16x16/characters/hi_char_player_flashlight_idle_left.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_idle_left_00.png",
+        "16x16/characters/hi_char_player_flashlight_idle_left_01.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 2,
+      "duration_ms": 500,
+      "loop": true,
+      "order": [
+        "breathe_1",
+        "breathe_2"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "c545ee96083f084584f5f330a882b5cede0ca0bfec882c961a2c6c4d842ae7f2",
+        "49576f9cdea600930967c89efe8355a329a44243b10b5ebc30e060baa9edbb92"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_idle_left.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_idle_left_exact.png",
+      "gif_frame_durations_ms": [
+        500,
+        500
+      ],
+      "native_frame_duration_ms": 500,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_idle_left.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_idle_left_exact.png"
+    },
+    {
+      "mode": "flashlight",
+      "direction": "left",
+      "action": "walk",
+      "file": "16x16/characters/hi_char_player_flashlight_walk_left.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_walk_left_00.png",
+        "16x16/characters/hi_char_player_flashlight_walk_left_01.png",
+        "16x16/characters/hi_char_player_flashlight_walk_left_02.png",
+        "16x16/characters/hi_char_player_flashlight_walk_left_03.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 8,
+      "duration_ms": 125,
+      "loop": true,
+      "order": [
+        "stand",
+        "step_left",
+        "stand",
+        "step_right"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "c545ee96083f084584f5f330a882b5cede0ca0bfec882c961a2c6c4d842ae7f2",
+        "b654fef4f39deadb311ed93466a8185ac7816a4a45852a1cef35de777b95e873",
+        "c545ee96083f084584f5f330a882b5cede0ca0bfec882c961a2c6c4d842ae7f2",
+        "88d4fad47cc78ec3515bb780a1beb36aea4fe2f867e2ba746a68aab8d03f912f"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_walk_left.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_walk_left_exact.png",
+      "gif_frame_durations_ms": [
+        120,
+        130,
+        130,
+        120
+      ],
+      "native_frame_duration_ms": 125,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_walk_left.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_walk_left_exact.png"
+    },
+    {
+      "mode": "flashlight",
+      "direction": "right",
+      "action": "idle",
+      "file": "16x16/characters/hi_char_player_flashlight_idle_right.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_idle_right_00.png",
+        "16x16/characters/hi_char_player_flashlight_idle_right_01.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 2,
+      "duration_ms": 500,
+      "loop": true,
+      "order": [
+        "breathe_1",
+        "breathe_2"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "af8dc44f6a82143f5698416fb86cbee3449a47d6045e5f92bd2d77cd7c048b2f",
+        "713f51dd37feb0261757409fef37f4aeca1c6b90096a241b656d4d37a76bfe0d"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_idle_right.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_idle_right_exact.png",
+      "gif_frame_durations_ms": [
+        500,
+        500
+      ],
+      "native_frame_duration_ms": 500,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_idle_right.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_idle_right_exact.png"
+    },
+    {
+      "mode": "flashlight",
+      "direction": "right",
+      "action": "walk",
+      "file": "16x16/characters/hi_char_player_flashlight_walk_right.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_walk_right_00.png",
+        "16x16/characters/hi_char_player_flashlight_walk_right_01.png",
+        "16x16/characters/hi_char_player_flashlight_walk_right_02.png",
+        "16x16/characters/hi_char_player_flashlight_walk_right_03.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 8,
+      "duration_ms": 125,
+      "loop": true,
+      "order": [
+        "stand",
+        "step_left",
+        "stand",
+        "step_right"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "af8dc44f6a82143f5698416fb86cbee3449a47d6045e5f92bd2d77cd7c048b2f",
+        "9d98f94cb19b58d22120626990940320c4f2ede4ff53e0e7317dfa2d6acc7ef0",
+        "af8dc44f6a82143f5698416fb86cbee3449a47d6045e5f92bd2d77cd7c048b2f",
+        "b1af37e66269b289b3e0096406c52278344e3a121256d016e8cc453d559f9394"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_walk_right.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_walk_right_exact.png",
+      "gif_frame_durations_ms": [
+        120,
+        130,
+        130,
+        120
+      ],
+      "native_frame_duration_ms": 125,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_walk_right.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_walk_right_exact.png"
+    },
+    {
+      "mode": "flashlight",
+      "direction": "up",
+      "action": "idle",
+      "file": "16x16/characters/hi_char_player_flashlight_idle_up.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_idle_up_00.png",
+        "16x16/characters/hi_char_player_flashlight_idle_up_01.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 2,
+      "duration_ms": 500,
+      "loop": true,
+      "order": [
+        "breathe_1",
+        "breathe_2"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "27facdb45fe7fbe2f73ff795847b6f61744b4010ddee5954128feccda7e178e7",
+        "28975cbe0aaeb242b26b207f28be59c48c938e1a7e1793cb70cda5917aeaa225"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_idle_up.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_idle_up_exact.png",
+      "gif_frame_durations_ms": [
+        500,
+        500
+      ],
+      "native_frame_duration_ms": 500,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_idle_up.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_idle_up_exact.png"
+    },
+    {
+      "mode": "flashlight",
+      "direction": "up",
+      "action": "walk",
+      "file": "16x16/characters/hi_char_player_flashlight_walk_up.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_walk_up_00.png",
+        "16x16/characters/hi_char_player_flashlight_walk_up_01.png",
+        "16x16/characters/hi_char_player_flashlight_walk_up_02.png",
+        "16x16/characters/hi_char_player_flashlight_walk_up_03.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 8,
+      "duration_ms": 125,
+      "loop": true,
+      "order": [
+        "stand",
+        "step_left",
+        "stand",
+        "step_right"
+      ],
+      "pivot": [
+        8,
+        32
+      ],
+      "head_stationary": true,
+      "frame_sha256": [
+        "27facdb45fe7fbe2f73ff795847b6f61744b4010ddee5954128feccda7e178e7",
+        "033f3569bca7ecb655330458845ae7b3bb668c1682b2cdacabe364cc86059478",
+        "27facdb45fe7fbe2f73ff795847b6f61744b4010ddee5954128feccda7e178e7",
+        "bdff36099fee1a2f23740d287fd0b806e551665cd431e32da26f4944864b6eee"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_walk_up.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_walk_up_exact.png",
+      "gif_frame_durations_ms": [
+        120,
+        130,
+        130,
+        120
+      ],
+      "native_frame_duration_ms": 125,
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds.",
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_walk_up.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_walk_up_exact.png"
+    },
+    {
+      "mode": "standard",
+      "direction": "down",
+      "action": "run",
+      "file": "16x16/characters/hi_char_player_run_down.png",
+      "frames": [
+        "16x16/characters/hi_char_player_run_down_00.png",
+        "16x16/characters/hi_char_player_run_down_01.png",
+        "16x16/characters/hi_char_player_run_down_02.png",
+        "16x16/characters/hi_char_player_run_down_03.png",
+        "16x16/characters/hi_char_player_run_down_04.png",
+        "16x16/characters/hi_char_player_run_down_05.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 12,
+      "duration_seconds_fraction": [
+        1,
+        12
+      ],
+      "duration_ms": 83.33333333333333,
+      "loop": true,
+      "order": [
+        "pass_left",
+        "stride_left",
+        "recover_left",
+        "pass_right",
+        "stride_right",
+        "recover_right"
+      ],
+      "playback_after": "loop",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "59a5b60940724f3d2d0a947f5019d1e1c84f3fffa55591fae3cb8bcaaa75ad41",
+        "84404f19381e0fc5a0c64ac2982bd9ebc1ca89808c04375b86cae52b13f3edc0",
+        "465323c825b0713f0fed02492e1fb45b54add3f7b2482c39b12a780fedab030c",
+        "459ceb293e3ed462b9e97c0cac011087294a6d9e8ce3eb12efaf55a6ffb1d329",
+        "31cd4a82e5d53f0272bdb8ec7db9937293106dc3c9d6440d3d3cc8bb1663eacd",
+        "7d6861a01708459ad304b3c9cdd663b4254dfbd6c6e313e85b1269efdb3445c5"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_run_down.gif",
+      "preview_apng": "previews/4x/hi_preview_player_run_down_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "gif_frame_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_run_down.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_run_down_exact.png",
+      "gif_frame_durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "standard",
+      "direction": "down",
+      "action": "interact",
+      "file": "16x16/characters/hi_char_player_interact_down.png",
+      "frames": [
+        "16x16/characters/hi_char_player_interact_down_00.png",
+        "16x16/characters/hi_char_player_interact_down_01.png",
+        "16x16/characters/hi_char_player_interact_down_02.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 10,
+      "duration_seconds_fraction": [
+        1,
+        10
+      ],
+      "duration_ms": 100.0,
+      "loop": false,
+      "order": [
+        "anticipate",
+        "reach",
+        "recover"
+      ],
+      "playback_after": "return to corresponding idle clip",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "59505d792ec54da976db599e3279b84de9fffac6c45f03eb578f0496ae80a79e",
+        "9b1c34d2aa297c30bf01d60e6a456da28f36f8621f01df903350bdbe4763a942",
+        "6266fa193cda330fa14185cc602fb554aba5e813f78d3c0b1f6dab53fc810869"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_interact_down.gif",
+      "preview_apng": "previews/4x/hi_preview_player_interact_down_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "gif_frame_ms": [
+        100,
+        100,
+        100
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_interact_down.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_interact_down_exact.png",
+      "gif_frame_durations_ms": [
+        100,
+        100,
+        100
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "standard",
+      "direction": "left",
+      "action": "run",
+      "file": "16x16/characters/hi_char_player_run_left.png",
+      "frames": [
+        "16x16/characters/hi_char_player_run_left_00.png",
+        "16x16/characters/hi_char_player_run_left_01.png",
+        "16x16/characters/hi_char_player_run_left_02.png",
+        "16x16/characters/hi_char_player_run_left_03.png",
+        "16x16/characters/hi_char_player_run_left_04.png",
+        "16x16/characters/hi_char_player_run_left_05.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 12,
+      "duration_seconds_fraction": [
+        1,
+        12
+      ],
+      "duration_ms": 83.33333333333333,
+      "loop": true,
+      "order": [
+        "pass_left",
+        "stride_left",
+        "recover_left",
+        "pass_right",
+        "stride_right",
+        "recover_right"
+      ],
+      "playback_after": "loop",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "53b4971a55cd47fc745dbf5380c9c5809e90f476026b65390e43a00b59020f06",
+        "40809f7869fe421515171e4748b32568484b24a1bfcb7384dae5a31fe663662c",
+        "3c31002e29c88367b46c897633bff9f43ad87690a37a87df85bd6313c7a5fcab",
+        "ed4373b1a1203c2066a45b8e93098797e2999dcd0b61f04785a04ebfbcb1bbca",
+        "02a70030499a54b00088f195c1c140b6911c37e77e24d21477eb8530955ca588",
+        "79414f42359c4de9d03e97280272dedfb3de9aec1ff7bbf8cca37ab6048271c0"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_run_left.gif",
+      "preview_apng": "previews/4x/hi_preview_player_run_left_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "gif_frame_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_run_left.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_run_left_exact.png",
+      "gif_frame_durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "standard",
+      "direction": "left",
+      "action": "interact",
+      "file": "16x16/characters/hi_char_player_interact_left.png",
+      "frames": [
+        "16x16/characters/hi_char_player_interact_left_00.png",
+        "16x16/characters/hi_char_player_interact_left_01.png",
+        "16x16/characters/hi_char_player_interact_left_02.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 10,
+      "duration_seconds_fraction": [
+        1,
+        10
+      ],
+      "duration_ms": 100.0,
+      "loop": false,
+      "order": [
+        "anticipate",
+        "reach",
+        "recover"
+      ],
+      "playback_after": "return to corresponding idle clip",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "ab1be2b2bb6bb3dcbe03640726e58a4571ecbf1b0bcad26d9ed28f2cd7953f80",
+        "5b553119380b05ccf9fdb828fb67b024e859af081730eecf400d03f5718b387b",
+        "348bfcda4c8bc484caee72c8cfb252c8c58c999fc7bc1b2d13666ce253ea4343"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_interact_left.gif",
+      "preview_apng": "previews/4x/hi_preview_player_interact_left_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "gif_frame_ms": [
+        100,
+        100,
+        100
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_interact_left.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_interact_left_exact.png",
+      "gif_frame_durations_ms": [
+        100,
+        100,
+        100
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "standard",
+      "direction": "right",
+      "action": "run",
+      "file": "16x16/characters/hi_char_player_run_right.png",
+      "frames": [
+        "16x16/characters/hi_char_player_run_right_00.png",
+        "16x16/characters/hi_char_player_run_right_01.png",
+        "16x16/characters/hi_char_player_run_right_02.png",
+        "16x16/characters/hi_char_player_run_right_03.png",
+        "16x16/characters/hi_char_player_run_right_04.png",
+        "16x16/characters/hi_char_player_run_right_05.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 12,
+      "duration_seconds_fraction": [
+        1,
+        12
+      ],
+      "duration_ms": 83.33333333333333,
+      "loop": true,
+      "order": [
+        "pass_left",
+        "stride_left",
+        "recover_left",
+        "pass_right",
+        "stride_right",
+        "recover_right"
+      ],
+      "playback_after": "loop",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "441a408d7339e02849770050a7caf3582dd27154f79bc791ccde57341653492d",
+        "83523193ab716d32d7b8fee2489e954a71a4639b141e799f5bbf2cdff4447ccf",
+        "d88bb1c60803cfcfeaabf2fa8adea274d9618a9bb30aec0149207cf50949b09f",
+        "186e2327b917266a4b3885ff851cf31b0568bf0c504ff5d3e326b37ae632dc41",
+        "e88ac6ff8cd1d35a481e676b396f877d7b30fe203e48dda2c65abcb0573d9fa9",
+        "b639b21675d483a213ae29b9254609a5bdce01ae67e3b7be77703f7247fda4ef"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_run_right.gif",
+      "preview_apng": "previews/4x/hi_preview_player_run_right_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "gif_frame_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_run_right.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_run_right_exact.png",
+      "gif_frame_durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "standard",
+      "direction": "right",
+      "action": "interact",
+      "file": "16x16/characters/hi_char_player_interact_right.png",
+      "frames": [
+        "16x16/characters/hi_char_player_interact_right_00.png",
+        "16x16/characters/hi_char_player_interact_right_01.png",
+        "16x16/characters/hi_char_player_interact_right_02.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 10,
+      "duration_seconds_fraction": [
+        1,
+        10
+      ],
+      "duration_ms": 100.0,
+      "loop": false,
+      "order": [
+        "anticipate",
+        "reach",
+        "recover"
+      ],
+      "playback_after": "return to corresponding idle clip",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "5d18d7e9df5b03c9b3494b708cc1fbfbd66756faeb95cc20b752373fdeed1823",
+        "47b81365cef1988ab4e02a5ec17d8974163d34df93cc9ee920637c2e88cd1a78",
+        "e0b911a24b75440347eca5c41b6e501915d1b2081bfe7b67d25992705faf0209"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_interact_right.gif",
+      "preview_apng": "previews/4x/hi_preview_player_interact_right_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "gif_frame_ms": [
+        100,
+        100,
+        100
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_interact_right.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_interact_right_exact.png",
+      "gif_frame_durations_ms": [
+        100,
+        100,
+        100
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "standard",
+      "direction": "up",
+      "action": "run",
+      "file": "16x16/characters/hi_char_player_run_up.png",
+      "frames": [
+        "16x16/characters/hi_char_player_run_up_00.png",
+        "16x16/characters/hi_char_player_run_up_01.png",
+        "16x16/characters/hi_char_player_run_up_02.png",
+        "16x16/characters/hi_char_player_run_up_03.png",
+        "16x16/characters/hi_char_player_run_up_04.png",
+        "16x16/characters/hi_char_player_run_up_05.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 12,
+      "duration_seconds_fraction": [
+        1,
+        12
+      ],
+      "duration_ms": 83.33333333333333,
+      "loop": true,
+      "order": [
+        "pass_left",
+        "stride_left",
+        "recover_left",
+        "pass_right",
+        "stride_right",
+        "recover_right"
+      ],
+      "playback_after": "loop",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "9165e7c407b7fdc389b0acc486f28d23f420c9c0447e27377da6fc58012292bf",
+        "9da14950d8a282983c5da022cf8d2864b70a5f7f586c8f6925d9f77c43548a4c",
+        "fec99dd30776c5297a5a76d498a09b75155464d53cb6d8157a88209c4990cd01",
+        "2f78e24d5a1d88002cda2d7d0a11ca25c56ce3bfcb494bd516575913935358b9",
+        "3733277dc181da08e46415334171dea51d11993f30a2a41dfb542b3c16b63277",
+        "42731ff64cbfb5abcd4b0959127179dac9fa3c63b7b818135ef9ceaaefae33a1"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_run_up.gif",
+      "preview_apng": "previews/4x/hi_preview_player_run_up_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "gif_frame_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_run_up.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_run_up_exact.png",
+      "gif_frame_durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "standard",
+      "direction": "up",
+      "action": "interact",
+      "file": "16x16/characters/hi_char_player_interact_up.png",
+      "frames": [
+        "16x16/characters/hi_char_player_interact_up_00.png",
+        "16x16/characters/hi_char_player_interact_up_01.png",
+        "16x16/characters/hi_char_player_interact_up_02.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 10,
+      "duration_seconds_fraction": [
+        1,
+        10
+      ],
+      "duration_ms": 100.0,
+      "loop": false,
+      "order": [
+        "anticipate",
+        "reach",
+        "recover"
+      ],
+      "playback_after": "return to corresponding idle clip",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "bf9879ffb76b1c2c1a06db16e9512fff873f3490aa292fa3a124518db01579e0",
+        "2660d3f0d25947e04921aa7b0ac0674f918daf1c7fd91ff3c8a2cd63c2ccfb24",
+        "3d2497db3dc277921c3592584604934fce9cea3669103930acf257a3f95fcf9d"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_interact_up.gif",
+      "preview_apng": "previews/4x/hi_preview_player_interact_up_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "gif_frame_ms": [
+        100,
+        100,
+        100
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_interact_up.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_interact_up_exact.png",
+      "gif_frame_durations_ms": [
+        100,
+        100,
+        100
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "flashlight",
+      "direction": "down",
+      "action": "run",
+      "file": "16x16/characters/hi_char_player_flashlight_run_down.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_run_down_00.png",
+        "16x16/characters/hi_char_player_flashlight_run_down_01.png",
+        "16x16/characters/hi_char_player_flashlight_run_down_02.png",
+        "16x16/characters/hi_char_player_flashlight_run_down_03.png",
+        "16x16/characters/hi_char_player_flashlight_run_down_04.png",
+        "16x16/characters/hi_char_player_flashlight_run_down_05.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 12,
+      "duration_seconds_fraction": [
+        1,
+        12
+      ],
+      "duration_ms": 83.33333333333333,
+      "loop": true,
+      "order": [
+        "pass_left",
+        "stride_left",
+        "recover_left",
+        "pass_right",
+        "stride_right",
+        "recover_right"
+      ],
+      "playback_after": "loop",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "462111637db436edabbf627a1c31c31270c79f0be6b6610be7e1318d9079d123",
+        "6a06a7ef41fb2b2bb5f4510c84156c939f120b23e9bbfa44101af86815134c7e",
+        "ecc06b3214d4159b6cecdc2cf0bcd083526d881d285437f96bf6def971e208f9",
+        "4439d3a0cb49c7ce5b531ba1138b3f1c3c40be1fa40c0d497204a4447f9db0ec",
+        "7b1873d516dbad6d1ba955f8e62ce134600eefb5e549a7e2ee8a3c4dc9f1b56b",
+        "f8abae972c96dcae81e86aff53578b97b7bc7bbae32b0befef79c90d2fe68190"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_run_down.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_run_down_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "gif_frame_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_run_down.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_run_down_exact.png",
+      "gif_frame_durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "flashlight",
+      "direction": "down",
+      "action": "interact",
+      "file": "16x16/characters/hi_char_player_flashlight_interact_down.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_interact_down_00.png",
+        "16x16/characters/hi_char_player_flashlight_interact_down_01.png",
+        "16x16/characters/hi_char_player_flashlight_interact_down_02.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 10,
+      "duration_seconds_fraction": [
+        1,
+        10
+      ],
+      "duration_ms": 100.0,
+      "loop": false,
+      "order": [
+        "anticipate",
+        "reach",
+        "recover"
+      ],
+      "playback_after": "return to corresponding idle clip",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "927d4e0240f21a873ffd46f8cce220003876aa6942bae34fe6be1b7e80d46446",
+        "8497fb713e7fd5128dc5c179ff02f4b1a7aabcbde7fe0705e49c52a5dce2cd5d",
+        "eb1f3bc7ce4f9c35aa8ded7fdfca538f602b1b3c69b838e533c461a2246bf666"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_interact_down.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_interact_down_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "gif_frame_ms": [
+        100,
+        100,
+        100
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_interact_down.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_interact_down_exact.png",
+      "gif_frame_durations_ms": [
+        100,
+        100,
+        100
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "flashlight",
+      "direction": "left",
+      "action": "run",
+      "file": "16x16/characters/hi_char_player_flashlight_run_left.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_run_left_00.png",
+        "16x16/characters/hi_char_player_flashlight_run_left_01.png",
+        "16x16/characters/hi_char_player_flashlight_run_left_02.png",
+        "16x16/characters/hi_char_player_flashlight_run_left_03.png",
+        "16x16/characters/hi_char_player_flashlight_run_left_04.png",
+        "16x16/characters/hi_char_player_flashlight_run_left_05.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 12,
+      "duration_seconds_fraction": [
+        1,
+        12
+      ],
+      "duration_ms": 83.33333333333333,
+      "loop": true,
+      "order": [
+        "pass_left",
+        "stride_left",
+        "recover_left",
+        "pass_right",
+        "stride_right",
+        "recover_right"
+      ],
+      "playback_after": "loop",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "d0a03b61d029f14651063a91b6f0d8c020b86c7436a5ccb7ba4ec809d1917615",
+        "99458862bc3d55620455a1e2bd3de2d395d20187962a7215306e73f69059add2",
+        "de1e400a0e311afa076ca959015b90c770c80573e3fb7fb728d136cf236ef723",
+        "f7bd757e976a87132830165d28bd2a2fbe2fceccc08ee7f849e018d80ae3a6de",
+        "6561d0f9faa27e2ad2609ca3c8d27c8d11877f2315a03729bff57b5bc221b38a",
+        "c6d0df2869f0a2d77c70a31fc879f6f85093e470718c3bf77a5f091858a50e0c"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_run_left.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_run_left_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "gif_frame_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_run_left.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_run_left_exact.png",
+      "gif_frame_durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "flashlight",
+      "direction": "left",
+      "action": "interact",
+      "file": "16x16/characters/hi_char_player_flashlight_interact_left.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_interact_left_00.png",
+        "16x16/characters/hi_char_player_flashlight_interact_left_01.png",
+        "16x16/characters/hi_char_player_flashlight_interact_left_02.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 10,
+      "duration_seconds_fraction": [
+        1,
+        10
+      ],
+      "duration_ms": 100.0,
+      "loop": false,
+      "order": [
+        "anticipate",
+        "reach",
+        "recover"
+      ],
+      "playback_after": "return to corresponding idle clip",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "0f6fbb3813474b5faebca5bacd4d071abb1ada7b9875078be06843cb2ddf7aa2",
+        "f8dd64d90048a688b06a63608cb73ff7d8cd3f1d013e02f1e5663f2472dcdca2",
+        "339e08d884456697d4ea5e604f3b51b4ea1f3a4a269bdb94bfc073fa14b7e6bc"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_interact_left.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_interact_left_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "gif_frame_ms": [
+        100,
+        100,
+        100
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_interact_left.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_interact_left_exact.png",
+      "gif_frame_durations_ms": [
+        100,
+        100,
+        100
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "flashlight",
+      "direction": "right",
+      "action": "run",
+      "file": "16x16/characters/hi_char_player_flashlight_run_right.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_run_right_00.png",
+        "16x16/characters/hi_char_player_flashlight_run_right_01.png",
+        "16x16/characters/hi_char_player_flashlight_run_right_02.png",
+        "16x16/characters/hi_char_player_flashlight_run_right_03.png",
+        "16x16/characters/hi_char_player_flashlight_run_right_04.png",
+        "16x16/characters/hi_char_player_flashlight_run_right_05.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 12,
+      "duration_seconds_fraction": [
+        1,
+        12
+      ],
+      "duration_ms": 83.33333333333333,
+      "loop": true,
+      "order": [
+        "pass_left",
+        "stride_left",
+        "recover_left",
+        "pass_right",
+        "stride_right",
+        "recover_right"
+      ],
+      "playback_after": "loop",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "c4b37feb1b7c258a2715156c29f4b7e1acfdb11658a714b2b2b65868602932a5",
+        "e455d9d58b3cc6cc3e70106c5252fa1a6da9d7ec8f9470e0b7542991da850482",
+        "4744b0d32aac6ac47fd27a50350dda1c42147675338829d5106b21061cfd4604",
+        "014f8bd06e3d343e9fd8c4b5ec709512c43d6835850a56f2c5a1ac54367d0a3f",
+        "9abd703c02b22d34b12af4a0ecb143f450be30315395b2941de284dc95b40344",
+        "3d0dad2b2d740367a31662c538255754b43897289285d107f167c772a586eaa0"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_run_right.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_run_right_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "gif_frame_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_run_right.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_run_right_exact.png",
+      "gif_frame_durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "flashlight",
+      "direction": "right",
+      "action": "interact",
+      "file": "16x16/characters/hi_char_player_flashlight_interact_right.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_interact_right_00.png",
+        "16x16/characters/hi_char_player_flashlight_interact_right_01.png",
+        "16x16/characters/hi_char_player_flashlight_interact_right_02.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 10,
+      "duration_seconds_fraction": [
+        1,
+        10
+      ],
+      "duration_ms": 100.0,
+      "loop": false,
+      "order": [
+        "anticipate",
+        "reach",
+        "recover"
+      ],
+      "playback_after": "return to corresponding idle clip",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "6b695e3271f70a8e4433912c4e095fc1553f2c41a0fb5963858bd0439998ace0",
+        "151eaa921c34dfc6b2b3e838adf2b5999e6798cb153782317945332580497736",
+        "d13aab5351bb50c83071ba53e811379a81f116db2ad20a5ce25ae62772538f3d"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_interact_right.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_interact_right_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "gif_frame_ms": [
+        100,
+        100,
+        100
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_interact_right.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_interact_right_exact.png",
+      "gif_frame_durations_ms": [
+        100,
+        100,
+        100
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "flashlight",
+      "direction": "up",
+      "action": "run",
+      "file": "16x16/characters/hi_char_player_flashlight_run_up.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_run_up_00.png",
+        "16x16/characters/hi_char_player_flashlight_run_up_01.png",
+        "16x16/characters/hi_char_player_flashlight_run_up_02.png",
+        "16x16/characters/hi_char_player_flashlight_run_up_03.png",
+        "16x16/characters/hi_char_player_flashlight_run_up_04.png",
+        "16x16/characters/hi_char_player_flashlight_run_up_05.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 12,
+      "duration_seconds_fraction": [
+        1,
+        12
+      ],
+      "duration_ms": 83.33333333333333,
+      "loop": true,
+      "order": [
+        "pass_left",
+        "stride_left",
+        "recover_left",
+        "pass_right",
+        "stride_right",
+        "recover_right"
+      ],
+      "playback_after": "loop",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "9d859d58081a74e2e072f9cd29353d195f3b6eaf505399fd8895fed172870d66",
+        "557d26272c2bca446e3b03b268d5706ee03aec3a4749178a2206dd00e0a20e4f",
+        "154e0caeb1a0e87ec3f5198d2c97de2746d3d7b36ab43ada0d2636f7e26b34f0",
+        "8d8c42c063b43cc5d31cefdc6895602315bb5eaee1558fe474a3aba493b3047c",
+        "dd1216ba03fc2047cfeecad7c13a850fa79b46bac1246fc8f0ad6a242034d45e",
+        "984f9e4cdeb1f35dadaaef84e33fbf895738dfa614c1b32131c6b2bffc48e018"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_run_up.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_run_up_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          12
+        ]
+      ],
+      "gif_frame_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_run_up.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_run_up_exact.png",
+      "gif_frame_durations_ms": [
+        80,
+        90,
+        80,
+        80,
+        90,
+        80
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    },
+    {
+      "mode": "flashlight",
+      "direction": "up",
+      "action": "interact",
+      "file": "16x16/characters/hi_char_player_flashlight_interact_up.png",
+      "frames": [
+        "16x16/characters/hi_char_player_flashlight_interact_up_00.png",
+        "16x16/characters/hi_char_player_flashlight_interact_up_01.png",
+        "16x16/characters/hi_char_player_flashlight_interact_up_02.png"
+      ],
+      "frame_size": [
+        16,
+        32
+      ],
+      "fps": 10,
+      "duration_seconds_fraction": [
+        1,
+        10
+      ],
+      "duration_ms": 100.0,
+      "loop": false,
+      "order": [
+        "anticipate",
+        "reach",
+        "recover"
+      ],
+      "playback_after": "return to corresponding idle clip",
+      "pivot": [
+        8,
+        32
+      ],
+      "frame_sha256": [
+        "ea4a8f6e2ad9f8168510507b0a6953c6f86f73feeb0911474069bdd490a7fc54",
+        "b0d722f70475a748b06200b7bd6dea7c99d3189ff8add8341c611689f73f0a17",
+        "eb7ef323bd9b8650fbda13f5d29cf7bfd1eed70e4c74298e26f0f6df90f617b4"
+      ],
+      "preview_gif": "previews/4x/hi_preview_player_flashlight_interact_up.gif",
+      "preview_apng": "previews/4x/hi_preview_player_flashlight_interact_up_exact.png",
+      "apng_frame_delay_fractions": [
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          10
+        ]
+      ],
+      "gif_frame_ms": [
+        100,
+        100,
+        100
+      ],
+      "preview_native_gif": "previews/native/hi_preview_player_flashlight_interact_up.gif",
+      "preview_native_apng": "previews/native/hi_preview_player_flashlight_interact_up_exact.png",
+      "gif_frame_durations_ms": [
+        100,
+        100,
+        100
+      ],
+      "gif_timing_note": "GIF frame boundaries round to 10ms ticks; APNG retains exact rational 1/fps seconds."
+    }
+  ]
+}

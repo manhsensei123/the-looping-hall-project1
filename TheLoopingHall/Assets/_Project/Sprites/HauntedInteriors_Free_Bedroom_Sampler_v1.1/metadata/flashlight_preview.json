@@ -1,0 +1,2958 @@
+{
+  "size": [
+    320,
+    320
+  ],
+  "cell_size": [
+    160,
+    160
+  ],
+  "direction_order": [
+    "down",
+    "left",
+    "right",
+    "up"
+  ],
+  "records": [
+    {
+      "direction": "down",
+      "cell_xy": [
+        0,
+        0
+      ],
+      "player_xy": [
+        64,
+        56
+      ],
+      "beam_xy": [
+        34,
+        73
+      ],
+      "lens_world": [
+        66,
+        81
+      ],
+      "placements": [
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            144
+          ]
+        },
+        {
+          "file": "16x16/effects/hi_fx_flashlight_cone_down.png",
+          "xy": [
+            34,
+            73
+          ]
+        },
+        {
+          "file": "16x16/characters/hi_char_player_flashlight_idle_down_00.png",
+          "xy": [
+            64,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "direction": "left",
+      "cell_xy": [
+        160,
+        0
+      ],
+      "player_xy": [
+        64,
+        56
+      ],
+      "beam_xy": [
+        9,
+        43
+      ],
+      "lens_world": [
+        64,
+        75
+      ],
+      "placements": [
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            144
+          ]
+        },
+        {
+          "file": "16x16/effects/hi_fx_flashlight_cone_left.png",
+          "xy": [
+            9,
+            43
+          ]
+        },
+        {
+          "file": "16x16/characters/hi_char_player_flashlight_idle_left_00.png",
+          "xy": [
+            64,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "direction": "right",
+      "cell_xy": [
+        0,
+        160
+      ],
+      "player_xy": [
+        64,
+        56
+      ],
+      "beam_xy": [
+        71,
+        44
+      ],
+      "lens_world": [
+        79,
+        75
+      ],
+      "placements": [
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            144
+          ]
+        },
+        {
+          "file": "16x16/effects/hi_fx_flashlight_cone_right.png",
+          "xy": [
+            71,
+            44
+          ]
+        },
+        {
+          "file": "16x16/characters/hi_char_player_flashlight_idle_right_00.png",
+          "xy": [
+            64,
+            56
+          ]
+        }
+      ]
+    },
+    {
+      "direction": "up",
+      "cell_xy": [
+        160,
+        160
+      ],
+      "player_xy": [
+        64,
+        56
+      ],
+      "beam_xy": [
+        47,
+        15
+      ],
+      "lens_world": [
+        78,
+        70
+      ],
+      "placements": [
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            0
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            16
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            32
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            48
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            64
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            80
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            96
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            112
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            128
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            0,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            16,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            32,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            48,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            64,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            80,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            96,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            112,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            128,
+            144
+          ]
+        },
+        {
+          "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "xy": [
+            144,
+            144
+          ]
+        },
+        {
+          "file": "16x16/effects/hi_fx_flashlight_cone_up.png",
+          "xy": [
+            47,
+            15
+          ]
+        },
+        {
+          "file": "16x16/characters/hi_char_player_flashlight_idle_up_00.png",
+          "xy": [
+            64,
+            56
+          ]
+        }
+      ]
+    }
+  ]
+}

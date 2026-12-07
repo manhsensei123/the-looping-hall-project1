@@ -1,0 +1,28 @@
+HAUNTED INTERIORS — SAMPLER MZ EXPORT NOTES
+Structural image checks passed. Live import/playtest has not been performed.
+
+The seven sampler tile layouts contain only the included bedroom assets.
+Choose hi_mz_sampler_a2_clean.png OR hi_mz_sampler_a2_worn.png for A2.
+Use hi_mz_sampler_a4_walls.png for A4, hi_mz_sampler_a5.png for A5, and the
+supplied B / C / D files in their corresponding slots. A1 / A3 / E are not needed.
+A5 includes both clean and worn wood variants for manual placement. Many slots
+are intentionally empty: original full-pack slot coordinates and IDs are retained.
+metadata/mz_exports.json lists each source rectangle and its tile IDs. Passage
+and star settings must be configured for your game; PNGs do not encode them.
+
+The $!hi_mz_player_move.png and flashlight equivalent have three columns:
+step-left, stand, step-right. Their four rows are Down, Left, Right, Up.
+Frame size is 48x96, sheet 144x384. $ means one character; ! preserves zero
+vertical shift. Held-idle sheets repeat the neutral pose in all three columns.
+They do not provide the player's animated two-frame idle or full run/interact.
+All original clips are preserved in scaled_native/characters/ with their original
+timings and frame orders in metadata/player_animations.json. Full clip playback
+requires your project's animation logic; no runtime plugin is included.
+
+Flashlight cones are picture assets. Native attachment is:
+beam top-left = player frame top-left + lens pixel - beam anchor.
+metadata/flashlight_attachment.json gives all four direction coordinates and
+source-frame checks. Multiply all coordinates by 3 for the exact scaled export.
+The 1x alignment board demonstrates placement; rendering remains project-specific.
+Keep sampling nearest-neighbor and positions integral. This sampler is an asset
+download, not a tested ready-to-play MZ project.

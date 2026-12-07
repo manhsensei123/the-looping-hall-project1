@@ -1,0 +1,8053 @@
+{
+  "bedroom_normal": {
+    "size": [
+      256,
+      192
+    ],
+    "background": "#2D2738",
+    "placements": [
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          0,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          16,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          32,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          48,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          64,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          80,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          96,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          112,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          128,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          144,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          160,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          176,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          192,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          208,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          224,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          240,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          0,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          16,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          32,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          48,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          64,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          80,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          96,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          112,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          128,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          144,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          160,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          176,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          192,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          208,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          224,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          240,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          0,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          16,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          32,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          48,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          64,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          80,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          96,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          112,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          128,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          144,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          160,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          176,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          192,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          208,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          224,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          240,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          0,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          16,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          32,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          48,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          64,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          80,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          96,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          112,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          128,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          144,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          160,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          176,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          192,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          208,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          224,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          240,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          0,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          16,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          32,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          48,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          64,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          80,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          96,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          112,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          128,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          144,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          160,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          176,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          192,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          208,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          224,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          240,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          0,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          16,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          32,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          48,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          64,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          80,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          96,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          112,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          128,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          144,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          160,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          176,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          192,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          208,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          224,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          240,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          0,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          16,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          32,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          48,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          64,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          80,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          96,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          112,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          128,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          144,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          160,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          176,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          192,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          208,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          224,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          240,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          0,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          16,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          32,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          48,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          64,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          80,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          96,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          112,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          128,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          144,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          160,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          176,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          192,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          208,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          224,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          240,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          0,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          16,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          32,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          48,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          64,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          80,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          96,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          112,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          128,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          144,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          160,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          176,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          192,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          208,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          224,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          240,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          0,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          16,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          32,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          48,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          64,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          80,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          96,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          112,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          128,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          144,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          160,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          176,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          192,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          208,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          224,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          240,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          0,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          16,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          32,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          48,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          64,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          80,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          96,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          112,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          128,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          144,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          160,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          176,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          192,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          208,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          224,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          240,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          0,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          16,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          32,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          48,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          64,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          80,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          96,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          112,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          128,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          144,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          160,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          176,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          192,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          208,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          224,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          240,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          16,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          16,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          16,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          32,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          32,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          32,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          48,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          48,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          48,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          64,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          64,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          64,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          80,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          80,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          80,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          96,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          96,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          96,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          112,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          112,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          112,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          128,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          128,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          128,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          144,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          144,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          144,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          160,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          160,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          160,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          176,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          176,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          176,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          192,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          192,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          192,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          208,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          208,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          208,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          224,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          224,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          224,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          48
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          48
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          64
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          64
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          80
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          80
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          96
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          96
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          128
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          128
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          144
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          144
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          160
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          160
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          16,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          32,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          48,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          64,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          80,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          96,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          112,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          128,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          144,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          160,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          176,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          192,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          208,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          224,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_nw.png",
+        "xy": [
+          0,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_ne.png",
+        "xy": [
+          240,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_sw.png",
+        "xy": [
+          0,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_se.png",
+        "xy": [
+          240,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_window_night.png",
+        "xy": [
+          32,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_door_wood_closed.png",
+        "xy": [
+          208,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_rug.png",
+        "xy": [
+          88,
+          120
+        ],
+        "kind": "floor_decoration",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_bed_single_made.png",
+        "xy": [
+          32,
+          64
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_nightstand.png",
+        "xy": [
+          56,
+          80
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_lamp_table_on.png",
+        "xy": [
+          56,
+          56
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_wardrobe_closed.png",
+        "xy": [
+          192,
+          120
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_desk.png",
+        "xy": [
+          168,
+          64
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_tv_crt_off.png",
+        "xy": [
+          176,
+          55
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_chair.png",
+        "xy": [
+          176,
+          96
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_mirror_oval_normal.png",
+        "xy": [
+          144,
+          16
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_teddy_bear.png",
+        "xy": [
+          32,
+          128
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      }
+    ],
+    "player": {
+      "file": "16x16/characters/hi_char_player_idle_down_00.png",
+      "xy": [
+        128,
+        80
+      ]
+    }
+  },
+  "bedroom_disturbed": {
+    "size": [
+      256,
+      192
+    ],
+    "background": "#2D2738",
+    "placements": [
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          0,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          16,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          32,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          48,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          64,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          80,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          96,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          112,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          128,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          144,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          160,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          176,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          192,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          208,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          224,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          240,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          0,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          16,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          32,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          48,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          64,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          80,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          96,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          112,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          128,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          144,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          160,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          176,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          192,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          208,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          224,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          240,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          0,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          16,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          32,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          48,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          64,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          80,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          96,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          112,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          128,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          144,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          160,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          176,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          192,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          208,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          224,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          240,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          0,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          16,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          32,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          48,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          64,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          80,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          96,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          112,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          128,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          144,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          160,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          176,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          192,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          208,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          224,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          240,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          0,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          16,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          32,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          48,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          64,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          80,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          96,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          112,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          128,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          144,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          160,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          176,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          192,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          208,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          224,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          240,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          0,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          16,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          32,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          48,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          64,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          80,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          96,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          112,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          128,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          144,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          160,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          176,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          192,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          208,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          224,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          240,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          0,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          16,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          32,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          48,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          64,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          80,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          96,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          112,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          128,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          144,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          160,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          176,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          192,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          208,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          224,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          240,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          0,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          16,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          32,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          48,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          64,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          80,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          96,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          112,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          128,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          144,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          160,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          176,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          192,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          208,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          224,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          240,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          0,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          16,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          32,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          48,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          64,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          80,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          96,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          112,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          128,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          144,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          160,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          176,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          192,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          208,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          224,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          240,
+          128
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          0,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          16,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          32,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          48,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          64,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          80,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          96,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          112,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          128,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          144,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          160,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          176,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          192,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          208,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          224,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          240,
+          144
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          0,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          16,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          32,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          48,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          64,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          80,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          96,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          112,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          128,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          144,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          160,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          176,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          192,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          208,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          224,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          240,
+          160
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          0,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          16,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          32,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          48,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          64,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          80,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          96,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          112,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          128,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          144,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          160,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          176,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xy": [
+          192,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xy": [
+          208,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xy": [
+          224,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xy": [
+          240,
+          176
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          16,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          16,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          16,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          32,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          32,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          32,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          48,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          48,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          48,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          64,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          64,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          64,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          80,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          80,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          80,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          96,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          96,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          96,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          112,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          112,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          112,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          128,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          128,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          128,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          144,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          144,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          144,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          160,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          160,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          160,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          176,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          176,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          176,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          192,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          192,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          192,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          208,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          208,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          208,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          224,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          224,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          224,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          48
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          48
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          64
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          64
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          80
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          80
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          96
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          96
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          128
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          128
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          144
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          144
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          160
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          240,
+          160
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          16,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          32,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          48,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          64,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          80,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          96,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          112,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          128,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          144,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          160,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          176,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          192,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          208,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          224,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_nw.png",
+        "xy": [
+          0,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_ne.png",
+        "xy": [
+          240,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_sw.png",
+        "xy": [
+          0,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_se.png",
+        "xy": [
+          240,
+          176
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_window_boarded.png",
+        "xy": [
+          32,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_door_wood_broken.png",
+        "xy": [
+          208,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_rug.png",
+        "xy": [
+          88,
+          120
+        ],
+        "kind": "floor_decoration",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_bed_single_unmade.png",
+        "xy": [
+          32,
+          64
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_nightstand.png",
+        "xy": [
+          56,
+          80
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_lamp_table_off.png",
+        "xy": [
+          56,
+          56
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_wardrobe_open.png",
+        "xy": [
+          192,
+          120
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_desk.png",
+        "xy": [
+          168,
+          64
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_tv_crt_static.png",
+        "xy": [
+          176,
+          55
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_chair.png",
+        "xy": [
+          176,
+          96
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_mirror_oval_cracked.png",
+        "xy": [
+          144,
+          16
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_teddy_bear.png",
+        "xy": [
+          32,
+          128
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      }
+    ],
+    "player": {
+      "file": "16x16/characters/hi_char_player_idle_down_00.png",
+      "xy": [
+        128,
+        80
+      ]
+    }
+  },
+  "bedroom_walk": {
+    "base": "bedroom_normal",
+    "size": [
+      256,
+      192
+    ],
+    "records": [
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_00.png",
+        "xy": [
+          96,
+          72
+        ],
+        "start_ms": 0,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_01.png",
+        "xy": [
+          102,
+          72
+        ],
+        "start_ms": 125,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_02.png",
+        "xy": [
+          108,
+          72
+        ],
+        "start_ms": 250,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_03.png",
+        "xy": [
+          114,
+          72
+        ],
+        "start_ms": 375,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_00.png",
+        "xy": [
+          120,
+          72
+        ],
+        "start_ms": 500,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_01.png",
+        "xy": [
+          126,
+          72
+        ],
+        "start_ms": 625,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_02.png",
+        "xy": [
+          132,
+          72
+        ],
+        "start_ms": 750,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_03.png",
+        "xy": [
+          138,
+          72
+        ],
+        "start_ms": 875,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_00.png",
+        "xy": [
+          144,
+          72
+        ],
+        "start_ms": 1000,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_01.png",
+        "xy": [
+          144,
+          78
+        ],
+        "start_ms": 1125,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_02.png",
+        "xy": [
+          144,
+          84
+        ],
+        "start_ms": 1250,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_03.png",
+        "xy": [
+          144,
+          90
+        ],
+        "start_ms": 1375,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_00.png",
+        "xy": [
+          144,
+          96
+        ],
+        "start_ms": 1500,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_01.png",
+        "xy": [
+          144,
+          102
+        ],
+        "start_ms": 1625,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_02.png",
+        "xy": [
+          144,
+          108
+        ],
+        "start_ms": 1750,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_03.png",
+        "xy": [
+          144,
+          114
+        ],
+        "start_ms": 1875,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_00.png",
+        "xy": [
+          144,
+          120
+        ],
+        "start_ms": 2000,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_01.png",
+        "xy": [
+          138,
+          120
+        ],
+        "start_ms": 2125,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_02.png",
+        "xy": [
+          132,
+          120
+        ],
+        "start_ms": 2250,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_03.png",
+        "xy": [
+          126,
+          120
+        ],
+        "start_ms": 2375,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_00.png",
+        "xy": [
+          120,
+          120
+        ],
+        "start_ms": 2500,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_01.png",
+        "xy": [
+          114,
+          120
+        ],
+        "start_ms": 2625,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_02.png",
+        "xy": [
+          108,
+          120
+        ],
+        "start_ms": 2750,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_03.png",
+        "xy": [
+          102,
+          120
+        ],
+        "start_ms": 2875,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_00.png",
+        "xy": [
+          96,
+          120
+        ],
+        "start_ms": 3000,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_01.png",
+        "xy": [
+          96,
+          114
+        ],
+        "start_ms": 3125,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_02.png",
+        "xy": [
+          96,
+          108
+        ],
+        "start_ms": 3250,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_03.png",
+        "xy": [
+          96,
+          102
+        ],
+        "start_ms": 3375,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_00.png",
+        "xy": [
+          96,
+          96
+        ],
+        "start_ms": 3500,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_01.png",
+        "xy": [
+          96,
+          90
+        ],
+        "start_ms": 3625,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_02.png",
+        "xy": [
+          96,
+          84
+        ],
+        "start_ms": 3750,
+        "duration_ms": 125
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_03.png",
+        "xy": [
+          96,
+          78
+        ],
+        "start_ms": 3875,
+        "duration_ms": 125
+      }
+    ]
+  },
+  "props_contact": {
+    "size": [
+      256,
+      144
+    ],
+    "background": "#2D2738",
+    "placements": [
+      {
+        "file": "16x16/props/hi_prop_bed_single_made.png",
+        "xy": [
+          20,
+          8
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_bed_single_unmade.png",
+        "xy": [
+          20,
+          40
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_nightstand.png",
+        "xy": [
+          68,
+          24
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_lamp_table_on.png",
+        "xy": [
+          116,
+          8
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_lamp_table_off.png",
+        "xy": [
+          116,
+          40
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_wardrobe_closed.png",
+        "xy": [
+          156,
+          8
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_wardrobe_open.png",
+        "xy": [
+          156,
+          40
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_desk.png",
+        "xy": [
+          204,
+          8
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_chair.png",
+        "xy": [
+          20,
+          92
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_tv_crt_off.png",
+        "xy": [
+          68,
+          92
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_tv_crt_static.png",
+        "xy": [
+          68,
+          124
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_mirror_oval_normal.png",
+        "xy": [
+          116,
+          76
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_mirror_oval_cracked.png",
+        "xy": [
+          116,
+          108
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_teddy_bear.png",
+        "xy": [
+          164,
+          92
+        ]
+      },
+      {
+        "file": "16x16/props/hi_prop_rug.png",
+        "xy": [
+          196,
+          76
+        ]
+      }
+    ]
+  },
+  "player_actions": {
+    "size": [
+      320,
+      304
+    ],
+    "background": "#2D2738",
+    "placements": [
+      {
+        "file": "16x16/characters/hi_char_player_idle_down_00.png",
+        "xy": [
+          8,
+          12
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_idle_left_00.png",
+        "xy": [
+          86,
+          12
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_idle_right_00.png",
+        "xy": [
+          164,
+          12
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_idle_up_00.png",
+        "xy": [
+          242,
+          12
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_00.png",
+        "xy": [
+          8,
+          48
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_00.png",
+        "xy": [
+          86,
+          48
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_00.png",
+        "xy": [
+          164,
+          48
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_00.png",
+        "xy": [
+          242,
+          48
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_run_down_00.png",
+        "xy": [
+          8,
+          84
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_run_left_00.png",
+        "xy": [
+          86,
+          84
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_run_right_00.png",
+        "xy": [
+          164,
+          84
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_run_up_00.png",
+        "xy": [
+          242,
+          84
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_interact_down_00.png",
+        "xy": [
+          8,
+          120
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_interact_left_00.png",
+        "xy": [
+          86,
+          120
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_interact_right_00.png",
+        "xy": [
+          164,
+          120
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_interact_up_00.png",
+        "xy": [
+          242,
+          120
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_idle_down_00.png",
+        "xy": [
+          8,
+          156
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_idle_left_00.png",
+        "xy": [
+          86,
+          156
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_idle_right_00.png",
+        "xy": [
+          164,
+          156
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_idle_up_00.png",
+        "xy": [
+          242,
+          156
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_down_00.png",
+        "xy": [
+          8,
+          192
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_left_00.png",
+        "xy": [
+          86,
+          192
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_right_00.png",
+        "xy": [
+          164,
+          192
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_up_00.png",
+        "xy": [
+          242,
+          192
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_run_down_00.png",
+        "xy": [
+          8,
+          228
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_run_left_00.png",
+        "xy": [
+          86,
+          228
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_run_right_00.png",
+        "xy": [
+          164,
+          228
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_run_up_00.png",
+        "xy": [
+          242,
+          228
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_interact_down_00.png",
+        "xy": [
+          8,
+          264
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_interact_left_00.png",
+        "xy": [
+          86,
+          264
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_interact_right_00.png",
+        "xy": [
+          164,
+          264
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_interact_up_00.png",
+        "xy": [
+          242,
+          264
+        ]
+      }
+    ],
+    "note": "One first-frame sample per action/mode/direction; full clips are separate."
+  },
+  "player_walk_contact": {
+    "size": [
+      288,
+      72
+    ],
+    "background": "#2D2738",
+    "placements": [
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_00.png",
+        "xy": [
+          0,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_01.png",
+        "xy": [
+          16,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_02.png",
+        "xy": [
+          32,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_down_03.png",
+        "xy": [
+          48,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_00.png",
+        "xy": [
+          72,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_01.png",
+        "xy": [
+          88,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_02.png",
+        "xy": [
+          104,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_left_03.png",
+        "xy": [
+          120,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_00.png",
+        "xy": [
+          144,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_01.png",
+        "xy": [
+          160,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_02.png",
+        "xy": [
+          176,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_right_03.png",
+        "xy": [
+          192,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_00.png",
+        "xy": [
+          216,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_01.png",
+        "xy": [
+          232,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_02.png",
+        "xy": [
+          248,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_walk_up_03.png",
+        "xy": [
+          264,
+          4
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_down_00.png",
+        "xy": [
+          0,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_down_01.png",
+        "xy": [
+          16,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_down_02.png",
+        "xy": [
+          32,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_down_03.png",
+        "xy": [
+          48,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_left_00.png",
+        "xy": [
+          72,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_left_01.png",
+        "xy": [
+          88,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_left_02.png",
+        "xy": [
+          104,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_left_03.png",
+        "xy": [
+          120,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_right_00.png",
+        "xy": [
+          144,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_right_01.png",
+        "xy": [
+          160,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_right_02.png",
+        "xy": [
+          176,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_right_03.png",
+        "xy": [
+          192,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_up_00.png",
+        "xy": [
+          216,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_up_01.png",
+        "xy": [
+          232,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_up_02.png",
+        "xy": [
+          248,
+          40
+        ]
+      },
+      {
+        "file": "16x16/characters/hi_char_player_flashlight_walk_up_03.png",
+        "xy": [
+          264,
+          40
+        ]
+      }
+    ]
+  },
+  "wall_test": {
+    "size": [
+      256,
+      96
+    ],
+    "background": "#2D2738",
+    "placements": [
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          16,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          16,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          16,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          32,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          32,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          32,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          48,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          48,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          48,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          64,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          64,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          64,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          80,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          80,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          80,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          96,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          96,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          96,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_nw.png",
+        "xy": [
+          0,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_ne.png",
+        "xy": [
+          112,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_sw.png",
+        "xy": [
+          0,
+          48
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          16,
+          48
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_inner_ne.png",
+        "xy": [
+          32,
+          48
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          32,
+          64
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_end_down.png",
+        "xy": [
+          32,
+          80
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_junction_t_s.png",
+        "xy": [
+          64,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          64,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_end_down.png",
+        "xy": [
+          64,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          144,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          144,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          144,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          160,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          160,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          160,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          176,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          176,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          176,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          192,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          192,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          192,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          208,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          208,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          208,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xy": [
+          224,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xy": [
+          224,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          224,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_nw.png",
+        "xy": [
+          128,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_ne.png",
+        "xy": [
+          240,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          128,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          128,
+          32
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_sw.png",
+        "xy": [
+          128,
+          48
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          144,
+          48
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_inner_ne.png",
+        "xy": [
+          160,
+          48
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          160,
+          64
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_end_down.png",
+        "xy": [
+          160,
+          80
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_junction_t_s.png",
+        "xy": [
+          192,
+          0
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          192,
+          16
+        ]
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_end_down.png",
+        "xy": [
+          192,
+          32
+        ]
+      }
+    ]
+  },
+  "cover_bedroom": {
+    "size": [
+      208,
+      128
+    ],
+    "background": "#2D2738",
+    "placements": [
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          0,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          16,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          32,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          48,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          64,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          80,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          96,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          112,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          128,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          144,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          160,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          176,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          192,
+          0
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          0,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          16,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          32,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          48,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          64,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          80,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          96,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          112,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          128,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          144,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          160,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          176,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          192,
+          16
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          0,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          16,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          32,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          48,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          64,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          80,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          96,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          112,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          128,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          144,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          160,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          176,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          192,
+          32
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          0,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          16,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          32,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          48,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          64,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          80,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          96,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          112,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          128,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          144,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          160,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          176,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          192,
+          48
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          0,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          16,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          32,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          48,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          64,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          80,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          96,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          112,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          128,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          144,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          160,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          176,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          192,
+          64
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          0,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          16,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          32,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          48,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          64,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          80,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          96,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          112,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          128,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          144,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          160,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          176,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          192,
+          80
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          0,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          16,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          32,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          48,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          64,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          80,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          96,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          112,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          128,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          144,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          160,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          176,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          192,
+          96
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          0,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          16,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          32,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          48,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          64,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          80,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          96,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          112,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          128,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xy": [
+          144,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xy": [
+          160,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xy": [
+          176,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xy": [
+          192,
+          112
+        ],
+        "kind": "floor",
+        "clip_to_canvas": true
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          16,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          16,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          16,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          32,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          32,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          32,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          48,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          48,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          48,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          64,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          64,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          64,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          80,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          80,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          80,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          96,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          96,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          96,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          112,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          112,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          112,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          128,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          128,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          128,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          144,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          144,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          144,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          160,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          160,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          160,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xy": [
+          176,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xy": [
+          176,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          176,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          192,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          192,
+          32
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          48
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          192,
+          48
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          64
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          192,
+          64
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          80
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          192,
+          80
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          0,
+          96
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xy": [
+          192,
+          96
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          16,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          32,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          48,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          64,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          80,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          96,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          112,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          128,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          144,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          160,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xy": [
+          176,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_nw.png",
+        "xy": [
+          0,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_ne.png",
+        "xy": [
+          192,
+          0
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_sw.png",
+        "xy": [
+          0,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_wall_top_corner_outer_se.png",
+        "xy": [
+          192,
+          112
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_window_night.png",
+        "xy": [
+          32,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/tilesets/hi_tile_door_wood_closed.png",
+        "xy": [
+          160,
+          16
+        ],
+        "kind": "architecture",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_rug.png",
+        "xy": [
+          64,
+          78
+        ],
+        "kind": "floor_decoration",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_bed_single_made.png",
+        "xy": [
+          20,
+          52
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_nightstand.png",
+        "xy": [
+          44,
+          68
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_lamp_table_on.png",
+        "xy": [
+          44,
+          44
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_wardrobe_closed.png",
+        "xy": [
+          160,
+          52
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_desk.png",
+        "xy": [
+          128,
+          56
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_tv_crt_off.png",
+        "xy": [
+          136,
+          47
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_chair.png",
+        "xy": [
+          136,
+          88
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_mirror_oval_normal.png",
+        "xy": [
+          104,
+          16
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      },
+      {
+        "file": "16x16/props/hi_prop_teddy_bear.png",
+        "xy": [
+          24,
+          96
+        ],
+        "kind": "prop",
+        "clip_to_canvas": false
+      }
+    ],
+    "player": {
+      "file": "16x16/characters/hi_char_player_idle_down_00.png",
+      "xy": [
+        112,
+        80
+      ]
+    }
+  }
+}

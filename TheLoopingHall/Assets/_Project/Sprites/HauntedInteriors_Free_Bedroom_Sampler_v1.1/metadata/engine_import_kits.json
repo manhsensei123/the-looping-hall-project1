@@ -1,0 +1,28 @@
+{
+  "package_version": "1.1",
+  "Godot": {
+    "file": "engine_imports/HauntedInteriors_Free_Sampler_Godot_v1.0.zip",
+    "tested_version": "4.7.2-stable",
+    "platform": "Windows",
+    "renderer": "Compatibility",
+    "sample": "BedroomSample"
+  },
+  "Unity": {
+    "file": "engine_imports/HauntedInteriorsSampler_Unity_v1.0.unitypackage",
+    "tested_version": "6000.2.8f1",
+    "platform": "Windows",
+    "renderer": "Built-in",
+    "color_space": "Gamma",
+    "sample": "BedroomSample"
+  },
+  "MZ": {
+    "live_import_playtest_performed": false,
+    "scope": "Structurally checked PNG exports; read the edition import guide."
+  },
+  "limits": [
+    "Other engine versions/platforms and Unity URP/HDRP are untested.",
+    "Standalone builds are untested.",
+    "Terrain connections, gameplay, UI logic and lighting occlusion require integration.",
+    "Furniture collision footprints are simple and editable."
+  ]
+}

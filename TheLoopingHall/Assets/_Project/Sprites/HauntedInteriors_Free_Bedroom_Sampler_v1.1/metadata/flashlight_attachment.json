@@ -1,0 +1,604 @@
+{
+  "directions": {
+    "down": {
+      "lens": [
+        2,
+        25
+      ],
+      "beam_anchor": [
+        32,
+        8
+      ],
+      "beam_top_left_relative_to_player": [
+        -30,
+        17
+      ]
+    },
+    "left": {
+      "lens": [
+        0,
+        19
+      ],
+      "beam_anchor": [
+        55,
+        32
+      ],
+      "beam_top_left_relative_to_player": [
+        -55,
+        -13
+      ]
+    },
+    "right": {
+      "lens": [
+        15,
+        19
+      ],
+      "beam_anchor": [
+        8,
+        31
+      ],
+      "beam_top_left_relative_to_player": [
+        7,
+        -12
+      ]
+    },
+    "up": {
+      "lens": [
+        14,
+        14
+      ],
+      "beam_anchor": [
+        31,
+        55
+      ],
+      "beam_top_left_relative_to_player": [
+        -17,
+        -41
+      ]
+    }
+  },
+  "formula": "beam_top_left = player_top_left + lens_pixel - beam_anchor",
+  "frame_checks": [
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_idle_down_00.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "d526437b8407bb6f745a4164615dca7146ba3f2a1f33f972d479800ed89e948a"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_idle_down_01.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "f6a8f871b6d363420d38f183fb0e8cb12b0a81ca73c74beb81cd785b85929c96"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_down_00.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "d526437b8407bb6f745a4164615dca7146ba3f2a1f33f972d479800ed89e948a"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_down_01.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "f3472ca9c0dbaf15cff857c3a2d19349ad3a182d70372f14d3feeec6d2a72289"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_down_02.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "d526437b8407bb6f745a4164615dca7146ba3f2a1f33f972d479800ed89e948a"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_down_03.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "a6917a69c9f5ab3df3300ba8f2f84ed1a5d3f1658d5321122a985ae107ed9cdb"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_idle_left_00.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "c545ee96083f084584f5f330a882b5cede0ca0bfec882c961a2c6c4d842ae7f2"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_idle_left_01.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "49576f9cdea600930967c89efe8355a329a44243b10b5ebc30e060baa9edbb92"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_left_00.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "c545ee96083f084584f5f330a882b5cede0ca0bfec882c961a2c6c4d842ae7f2"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_left_01.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "b654fef4f39deadb311ed93466a8185ac7816a4a45852a1cef35de777b95e873"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_left_02.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "c545ee96083f084584f5f330a882b5cede0ca0bfec882c961a2c6c4d842ae7f2"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_left_03.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "88d4fad47cc78ec3515bb780a1beb36aea4fe2f867e2ba746a68aab8d03f912f"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_idle_right_00.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "af8dc44f6a82143f5698416fb86cbee3449a47d6045e5f92bd2d77cd7c048b2f"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_idle_right_01.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "713f51dd37feb0261757409fef37f4aeca1c6b90096a241b656d4d37a76bfe0d"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_right_00.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "af8dc44f6a82143f5698416fb86cbee3449a47d6045e5f92bd2d77cd7c048b2f"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_right_01.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "9d98f94cb19b58d22120626990940320c4f2ede4ff53e0e7317dfa2d6acc7ef0"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_right_02.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "af8dc44f6a82143f5698416fb86cbee3449a47d6045e5f92bd2d77cd7c048b2f"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_right_03.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "b1af37e66269b289b3e0096406c52278344e3a121256d016e8cc453d559f9394"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_idle_up_00.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "27facdb45fe7fbe2f73ff795847b6f61744b4010ddee5954128feccda7e178e7"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_idle_up_01.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "28975cbe0aaeb242b26b207f28be59c48c938e1a7e1793cb70cda5917aeaa225"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_up_00.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "27facdb45fe7fbe2f73ff795847b6f61744b4010ddee5954128feccda7e178e7"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_up_01.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "033f3569bca7ecb655330458845ae7b3bb668c1682b2cdacabe364cc86059478"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_up_02.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "27facdb45fe7fbe2f73ff795847b6f61744b4010ddee5954128feccda7e178e7"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_walk_up_03.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "bdff36099fee1a2f23740d287fd0b806e551665cd431e32da26f4944864b6eee"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_down_00.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "462111637db436edabbf627a1c31c31270c79f0be6b6610be7e1318d9079d123"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_down_01.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "6a06a7ef41fb2b2bb5f4510c84156c939f120b23e9bbfa44101af86815134c7e"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_down_02.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "ecc06b3214d4159b6cecdc2cf0bcd083526d881d285437f96bf6def971e208f9"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_down_03.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "4439d3a0cb49c7ce5b531ba1138b3f1c3c40be1fa40c0d497204a4447f9db0ec"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_down_04.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "7b1873d516dbad6d1ba955f8e62ce134600eefb5e549a7e2ee8a3c4dc9f1b56b"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_down_05.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "f8abae972c96dcae81e86aff53578b97b7bc7bbae32b0befef79c90d2fe68190"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_down_00.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "927d4e0240f21a873ffd46f8cce220003876aa6942bae34fe6be1b7e80d46446"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_down_01.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "8497fb713e7fd5128dc5c179ff02f4b1a7aabcbde7fe0705e49c52a5dce2cd5d"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_down_02.png",
+      "direction": "down",
+      "lens": [
+        2,
+        25
+      ],
+      "sha256": "eb1f3bc7ce4f9c35aa8ded7fdfca538f602b1b3c69b838e533c461a2246bf666"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_left_00.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "d0a03b61d029f14651063a91b6f0d8c020b86c7436a5ccb7ba4ec809d1917615"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_left_01.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "99458862bc3d55620455a1e2bd3de2d395d20187962a7215306e73f69059add2"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_left_02.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "de1e400a0e311afa076ca959015b90c770c80573e3fb7fb728d136cf236ef723"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_left_03.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "f7bd757e976a87132830165d28bd2a2fbe2fceccc08ee7f849e018d80ae3a6de"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_left_04.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "6561d0f9faa27e2ad2609ca3c8d27c8d11877f2315a03729bff57b5bc221b38a"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_left_05.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "c6d0df2869f0a2d77c70a31fc879f6f85093e470718c3bf77a5f091858a50e0c"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_left_00.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "0f6fbb3813474b5faebca5bacd4d071abb1ada7b9875078be06843cb2ddf7aa2"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_left_01.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "f8dd64d90048a688b06a63608cb73ff7d8cd3f1d013e02f1e5663f2472dcdca2"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_left_02.png",
+      "direction": "left",
+      "lens": [
+        0,
+        19
+      ],
+      "sha256": "339e08d884456697d4ea5e604f3b51b4ea1f3a4a269bdb94bfc073fa14b7e6bc"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_right_00.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "c4b37feb1b7c258a2715156c29f4b7e1acfdb11658a714b2b2b65868602932a5"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_right_01.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "e455d9d58b3cc6cc3e70106c5252fa1a6da9d7ec8f9470e0b7542991da850482"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_right_02.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "4744b0d32aac6ac47fd27a50350dda1c42147675338829d5106b21061cfd4604"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_right_03.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "014f8bd06e3d343e9fd8c4b5ec709512c43d6835850a56f2c5a1ac54367d0a3f"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_right_04.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "9abd703c02b22d34b12af4a0ecb143f450be30315395b2941de284dc95b40344"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_right_05.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "3d0dad2b2d740367a31662c538255754b43897289285d107f167c772a586eaa0"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_right_00.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "6b695e3271f70a8e4433912c4e095fc1553f2c41a0fb5963858bd0439998ace0"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_right_01.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "151eaa921c34dfc6b2b3e838adf2b5999e6798cb153782317945332580497736"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_right_02.png",
+      "direction": "right",
+      "lens": [
+        15,
+        19
+      ],
+      "sha256": "d13aab5351bb50c83071ba53e811379a81f116db2ad20a5ce25ae62772538f3d"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_up_00.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "9d859d58081a74e2e072f9cd29353d195f3b6eaf505399fd8895fed172870d66"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_up_01.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "557d26272c2bca446e3b03b268d5706ee03aec3a4749178a2206dd00e0a20e4f"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_up_02.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "154e0caeb1a0e87ec3f5198d2c97de2746d3d7b36ab43ada0d2636f7e26b34f0"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_up_03.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "8d8c42c063b43cc5d31cefdc6895602315bb5eaee1558fe474a3aba493b3047c"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_up_04.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "dd1216ba03fc2047cfeecad7c13a850fa79b46bac1246fc8f0ad6a242034d45e"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_run_up_05.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "984f9e4cdeb1f35dadaaef84e33fbf895738dfa614c1b32131c6b2bffc48e018"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_up_00.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "ea4a8f6e2ad9f8168510507b0a6953c6f86f73feeb0911474069bdd490a7fc54"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_up_01.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "b0d722f70475a748b06200b7bd6dea7c99d3189ff8add8341c611689f73f0a17"
+    },
+    {
+      "file": "16x16/characters/hi_char_player_flashlight_interact_up_02.png",
+      "direction": "up",
+      "lens": [
+        14,
+        14
+      ],
+      "sha256": "eb7ef323bd9b8650fbda13f5d29cf7bfd1eed70e4c74298e26f0f6df90f617b4"
+    }
+  ],
+  "runtime_attachment_tested": false
+}

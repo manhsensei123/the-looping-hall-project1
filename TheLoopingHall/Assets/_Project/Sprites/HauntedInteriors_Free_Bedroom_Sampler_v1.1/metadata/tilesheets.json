@@ -1,0 +1,871 @@
+{
+  "16x16/tilesets/hi_tileset_sampler_floors.png": {
+    "size": [
+      128,
+      16
+    ],
+    "regions": [
+      {
+        "source": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+        "xywh": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+        "xywh": [
+          16,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+        "xywh": [
+          32,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+        "xywh": [
+          48,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+        "xywh": [
+          64,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+        "xywh": [
+          80,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+        "xywh": [
+          96,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+        "xywh": [
+          112,
+          0,
+          16,
+          16
+        ]
+      }
+    ]
+  },
+  "16x16/tilesets/hi_tileset_sampler_wall_faces.png": {
+    "size": [
+      96,
+      32
+    ],
+    "regions": [
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_left.png",
+        "xywh": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+        "xywh": [
+          16,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_right.png",
+        "xywh": [
+          32,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_left.png",
+        "xywh": [
+          0,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+        "xywh": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_right.png",
+        "xywh": [
+          32,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_left.png",
+        "xywh": [
+          48,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+        "xywh": [
+          64,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_right.png",
+        "xywh": [
+          80,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_left.png",
+        "xywh": [
+          48,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+        "xywh": [
+          64,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_right.png",
+        "xywh": [
+          80,
+          16,
+          16,
+          16
+        ]
+      }
+    ]
+  },
+  "16x16/tilesets/hi_tileset_sampler_doors_windows.png": {
+    "size": [
+      144,
+      32
+    ],
+    "regions": [
+      {
+        "source": "16x16/tilesets/hi_tile_door_wood_closed.png",
+        "xywh": [
+          0,
+          0,
+          16,
+          32
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_door_wood_open.png",
+        "xywh": [
+          16,
+          0,
+          16,
+          32
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_door_wood_broken.png",
+        "xywh": [
+          32,
+          0,
+          16,
+          32
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_window_day.png",
+        "xywh": [
+          48,
+          0,
+          32,
+          32
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_window_night.png",
+        "xywh": [
+          80,
+          0,
+          32,
+          32
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_window_boarded.png",
+        "xywh": [
+          112,
+          0,
+          32,
+          32
+        ]
+      }
+    ]
+  },
+  "16x16/tilesets/hi_tileset_wall_tops.png": {
+    "size": [
+      256,
+      80
+    ],
+    "regions": [
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_00.png",
+        "xywh": [
+          0,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_01.png",
+        "xywh": [
+          16,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_02.png",
+        "xywh": [
+          32,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_03.png",
+        "xywh": [
+          48,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_04.png",
+        "xywh": [
+          64,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_05.png",
+        "xywh": [
+          80,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_06.png",
+        "xywh": [
+          96,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_07.png",
+        "xywh": [
+          112,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_08.png",
+        "xywh": [
+          128,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_09.png",
+        "xywh": [
+          144,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_10.png",
+        "xywh": [
+          160,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_11.png",
+        "xywh": [
+          176,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_12.png",
+        "xywh": [
+          192,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_13.png",
+        "xywh": [
+          208,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_14.png",
+        "xywh": [
+          224,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_15.png",
+        "xywh": [
+          240,
+          0,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_16.png",
+        "xywh": [
+          0,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_17.png",
+        "xywh": [
+          16,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_18.png",
+        "xywh": [
+          32,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_19.png",
+        "xywh": [
+          48,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_20.png",
+        "xywh": [
+          64,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_21.png",
+        "xywh": [
+          80,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_22.png",
+        "xywh": [
+          96,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_23.png",
+        "xywh": [
+          112,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_24.png",
+        "xywh": [
+          128,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_25.png",
+        "xywh": [
+          144,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_26.png",
+        "xywh": [
+          160,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_27.png",
+        "xywh": [
+          176,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_28.png",
+        "xywh": [
+          192,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_29.png",
+        "xywh": [
+          208,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_30.png",
+        "xywh": [
+          224,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_31.png",
+        "xywh": [
+          240,
+          16,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_32.png",
+        "xywh": [
+          0,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_33.png",
+        "xywh": [
+          16,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_34.png",
+        "xywh": [
+          32,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_35.png",
+        "xywh": [
+          48,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_36.png",
+        "xywh": [
+          64,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_37.png",
+        "xywh": [
+          80,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_38.png",
+        "xywh": [
+          96,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_39.png",
+        "xywh": [
+          112,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_40.png",
+        "xywh": [
+          128,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_41.png",
+        "xywh": [
+          144,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_42.png",
+        "xywh": [
+          160,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_43.png",
+        "xywh": [
+          176,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_44.png",
+        "xywh": [
+          192,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_45.png",
+        "xywh": [
+          208,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_autotile_46.png",
+        "xywh": [
+          224,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_ne.png",
+        "xywh": [
+          240,
+          32,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_nw.png",
+        "xywh": [
+          0,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_se.png",
+        "xywh": [
+          16,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_sw.png",
+        "xywh": [
+          32,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_ne.png",
+        "xywh": [
+          48,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_nw.png",
+        "xywh": [
+          64,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_se.png",
+        "xywh": [
+          80,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_sw.png",
+        "xywh": [
+          96,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_end_down.png",
+        "xywh": [
+          112,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_end_left.png",
+        "xywh": [
+          128,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_end_right.png",
+        "xywh": [
+          144,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_end_up.png",
+        "xywh": [
+          160,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_island.png",
+        "xywh": [
+          176,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_junction_cross.png",
+        "xywh": [
+          192,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_junction_t_e.png",
+        "xywh": [
+          208,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_junction_t_n.png",
+        "xywh": [
+          224,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_junction_t_s.png",
+        "xywh": [
+          240,
+          48,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_junction_t_w.png",
+        "xywh": [
+          0,
+          64,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+        "xywh": [
+          16,
+          64,
+          16,
+          16
+        ]
+      },
+      {
+        "source": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+        "xywh": [
+          32,
+          64,
+          16,
+          16
+        ]
+      }
+    ]
+  }
+}

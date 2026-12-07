@@ -1,0 +1,485 @@
+{
+ "tile": 16,
+ "assets": {
+  "hospital/floor-overlays/decayed/floor-debris-01.png": {
+   "sheet": "16x16/sheets/hospital-floor-overlays-decayed.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/floor-overlays/decayed/floor-debris-01.png"
+  },
+  "hospital/floor-overlays/horror/floor-horror-01.png": {
+   "sheet": "16x16/sheets/hospital-floor-overlays-horror.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/floor-overlays/horror/floor-horror-01.png"
+  },
+  "hospital/floor-overlays/horror/floor-horror-02.png": {
+   "sheet": "16x16/sheets/hospital-floor-overlays-horror.png",
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/floor-overlays/horror/floor-horror-02.png"
+  },
+  "hospital/furniture/bedside-tables/clean/bedside-table-01.png": {
+   "sheet": "16x16/sheets/hospital-furniture-bedside-tables-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/bedside-tables/clean/bedside-table-01.png"
+  },
+  "hospital/furniture/chairs/clean/chair-01.png": {
+   "sheet": "16x16/sheets/hospital-furniture-chairs-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/chairs/clean/chair-01.png"
+  },
+  "hospital/furniture/desks/clean/desk-01.png": {
+   "sheet": "16x16/sheets/hospital-furniture-desks-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/desks/clean/desk-01.png"
+  },
+  "hospital/furniture/filing-cabinets/decayed/filing-cabinet-04.png": {
+   "sheet": "16x16/sheets/hospital-furniture-filing-cabinets-decayed.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/filing-cabinets/decayed/filing-cabinet-04.png"
+  },
+  "hospital/furniture/gurneys/decayed/gurney-02.png": {
+   "sheet": "16x16/sheets/hospital-furniture-gurneys-decayed.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/gurneys/decayed/gurney-02.png"
+  },
+  "hospital/furniture/hospital-beds/clean/hospital-bed-01.png": {
+   "sheet": "16x16/sheets/hospital-furniture-hospital-beds-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/hospital-beds/clean/hospital-bed-01.png"
+  },
+  "hospital/furniture/hospital-beds/decayed/hospital-bed-02.png": {
+   "sheet": "16x16/sheets/hospital-furniture-hospital-beds-decayed.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/hospital-beds/decayed/hospital-bed-02.png"
+  },
+  "hospital/furniture/hospital-beds/horror/hospital-bed-07.png": {
+   "sheet": "16x16/sheets/hospital-furniture-hospital-beds-horror.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/hospital-beds/horror/hospital-bed-07.png"
+  },
+  "hospital/furniture/iv-stands/clean/iv-stand-01.png": {
+   "sheet": "16x16/sheets/hospital-furniture-iv-stands-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/iv-stands/clean/iv-stand-01.png"
+  },
+  "hospital/furniture/iv-stands/horror/iv-stand-03.png": {
+   "sheet": "16x16/sheets/hospital-furniture-iv-stands-horror.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/iv-stands/horror/iv-stand-03.png"
+  },
+  "hospital/furniture/medicine-cabinets/clean/medicine-cabinet-01.png": {
+   "sheet": "16x16/sheets/hospital-furniture-medicine-cabinets-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/medicine-cabinets/clean/medicine-cabinet-01.png"
+  },
+  "hospital/furniture/wheelchairs/clean/wheelchair-01.png": {
+   "sheet": "16x16/sheets/hospital-furniture-wheelchairs-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/wheelchairs/clean/wheelchair-01.png"
+  },
+  "hospital/furniture/wheelchairs/horror/wheelchair-03.png": {
+   "sheet": "16x16/sheets/hospital-furniture-wheelchairs-horror.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/furniture/wheelchairs/horror/wheelchair-03.png"
+  },
+  "hospital/set-pieces/bodies/body-01.png": {
+   "sheet": "16x16/sheets/hospital-set-pieces-bodies.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/set-pieces/bodies/body-01.png"
+  },
+  "hospital/set-pieces/bones/bones-01.png": {
+   "sheet": "16x16/sheets/hospital-set-pieces-bones.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/set-pieces/bones/bones-01.png"
+  },
+  "hospital/wall-overlays/decayed/wall-horror-16.png": {
+   "sheet": "16x16/sheets/hospital-wall-overlays-decayed.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/wall-overlays/decayed/wall-horror-16.png"
+  },
+  "hospital/wall-overlays/horror/wall-horror-01.png": {
+   "sheet": "16x16/sheets/hospital-wall-overlays-horror.png",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/hospital/wall-overlays/horror/wall-horror-01.png"
+  },
+  "hospital/wall-props/doors/clean/door-01.png": {
+   "sheet": "16x16/sheets/hospital-wall-props-doors-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/wall-props/doors/clean/door-01.png"
+  },
+  "hospital/wall-props/doors/horror/door-06.png": {
+   "sheet": "16x16/sheets/hospital-wall-props-doors-horror.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/wall-props/doors/horror/door-06.png"
+  },
+  "hospital/wall-props/sinks/clean/sink-01.png": {
+   "sheet": "16x16/sheets/hospital-wall-props-sinks-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 48,
+   "file": "16x16/hospital/wall-props/sinks/clean/sink-01.png"
+  },
+  "hospital/wall-props/wall-decor/clean/wall-decor-01.png": {
+   "sheet": "16x16/sheets/hospital-wall-props-wall-decor-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/hospital/wall-props/wall-decor/clean/wall-decor-01.png"
+  },
+  "hospital/wall-props/windows/clean/window-05.png": {
+   "sheet": "16x16/sheets/hospital-wall-props-windows-clean.png",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/hospital/wall-props/windows/clean/window-05.png"
+  },
+  "hospital/wall-props/windows/decayed/window-02.png": {
+   "sheet": "16x16/sheets/hospital-wall-props-windows-decayed.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/hospital/wall-props/windows/decayed/window-02.png"
+  },
+  "room-builder/band/bone/band_bottom.png": {
+   "sheet": "16x16/sheets/room-builder-band-bone.png",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/band/bone/band_bottom.png"
+  },
+  "room-builder/band/bone/corner_bottom_left.png": {
+   "sheet": "16x16/sheets/room-builder-band-bone.png",
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/band/bone/corner_bottom_left.png"
+  },
+  "room-builder/band/bone/corner_bottom_right.png": {
+   "sheet": "16x16/sheets/room-builder-band-bone.png",
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/band/bone/corner_bottom_right.png"
+  },
+  "room-builder/band/bone/partition_bottom.png": {
+   "sheet": "16x16/sheets/room-builder-band-bone.png",
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/band/bone/partition_bottom.png"
+  },
+  "room-builder/band/bone/void.png": {
+   "sheet": "16x16/sheets/room-builder-band-bone.png",
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/band/bone/void.png"
+  },
+  "room-builder/doormats/doormat-01.png": {
+   "sheet": "16x16/sheets/room-builder-doormats.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 16,
+   "file": "16x16/room-builder/doormats/doormat-01.png"
+  },
+  "room-builder/floors/hospital/floor.png": {
+   "sheet": "16x16/sheets/room-builder-floors-hospital.png",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/floors/hospital/floor.png"
+  },
+  "room-builder/floors/hospital/floor_alt.png": {
+   "sheet": "16x16/sheets/room-builder-floors-hospital.png",
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/floors/hospital/floor_alt.png"
+  },
+  "room-builder/floors/hospital/floor_damaged.png": {
+   "sheet": "16x16/sheets/room-builder-floors-hospital.png",
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/floors/hospital/floor_damaged.png"
+  },
+  "room-builder/floors/hospital/floor_shadow.png": {
+   "sheet": "16x16/sheets/room-builder-floors-hospital.png",
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/floors/hospital/floor_shadow.png"
+  },
+  "room-builder/stairs/concrete/stairs_down.png": {
+   "sheet": "16x16/sheets/room-builder-stairs-concrete.png",
+   "x": 0,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/room-builder/stairs/concrete/stairs_down.png"
+  },
+  "room-builder/stairs/concrete/stairs_down_horror.png": {
+   "sheet": "16x16/sheets/room-builder-stairs-concrete.png",
+   "x": 32,
+   "y": 0,
+   "w": 32,
+   "h": 32,
+   "file": "16x16/room-builder/stairs/concrete/stairs_down_horror.png"
+  },
+  "room-builder/stairs/concrete/stairs_up.png": {
+   "sheet": "16x16/sheets/room-builder-stairs-concrete.png",
+   "x": 64,
+   "y": 0,
+   "w": 32,
+   "h": 64,
+   "file": "16x16/room-builder/stairs/concrete/stairs_up.png"
+  },
+  "room-builder/stairs/concrete/stairs_up_horror.png": {
+   "sheet": "16x16/sheets/room-builder-stairs-concrete.png",
+   "x": 96,
+   "y": 0,
+   "w": 32,
+   "h": 64,
+   "file": "16x16/room-builder/stairs/concrete/stairs_up_horror.png"
+  },
+  "room-builder/walls/tiles/corner_left.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/corner_left.png"
+  },
+  "room-builder/walls/tiles/corner_right.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/corner_right.png"
+  },
+  "room-builder/walls/tiles/doorway_left.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/walls/tiles/doorway_left.png"
+  },
+  "room-builder/walls/tiles/doorway_right.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/walls/tiles/doorway_right.png"
+  },
+  "room-builder/walls/tiles/partition.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/partition.png"
+  },
+  "room-builder/walls/tiles/partition_door_left.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/partition_door_left.png"
+  },
+  "room-builder/walls/tiles/partition_door_right.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 96,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/partition_door_right.png"
+  },
+  "room-builder/walls/tiles/partition_end_bottom.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 112,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/walls/tiles/partition_end_bottom.png"
+  },
+  "room-builder/walls/tiles/partition_end_top.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 128,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/walls/tiles/partition_end_top.png"
+  },
+  "room-builder/walls/tiles/side_left.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 144,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/walls/tiles/side_left.png"
+  },
+  "room-builder/walls/tiles/side_partition.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 160,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/walls/tiles/side_partition.png"
+  },
+  "room-builder/walls/tiles/side_right.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 176,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "file": "16x16/room-builder/walls/tiles/side_right.png"
+  },
+  "room-builder/walls/tiles/wall.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 192,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/wall.png"
+  },
+  "room-builder/walls/tiles/wall_cracked.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 208,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/wall_cracked.png"
+  },
+  "room-builder/walls/tiles/wall_damaged.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 224,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/wall_damaged.png"
+  },
+  "room-builder/walls/tiles/wall_end_left.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 240,
+   "y": 0,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/wall_end_left.png"
+  },
+  "room-builder/walls/tiles/wall_end_right.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 0,
+   "y": 32,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/wall_end_right.png"
+  },
+  "room-builder/walls/tiles/wall_holed.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 16,
+   "y": 32,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/wall_holed.png"
+  },
+  "room-builder/walls/tiles/wall_mouldy.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 32,
+   "y": 32,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/wall_mouldy.png"
+  },
+  "room-builder/walls/tiles/wall_stained.png": {
+   "sheet": "16x16/sheets/room-builder-walls-tiles.png",
+   "x": 48,
+   "y": 32,
+   "w": 16,
+   "h": 32,
+   "file": "16x16/room-builder/walls/tiles/wall_stained.png"
+  }
+ }
+}
