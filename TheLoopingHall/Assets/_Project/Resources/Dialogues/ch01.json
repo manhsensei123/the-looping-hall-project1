@@ -1,0 +1,51 @@
+{
+  "chapterId": "ch01",
+  "startNodeId": "n1",
+  "nodes": [
+    {
+      "id": "n1",
+      "speaker": "Hệ Thống",
+      "text": "Hành lang này dường như chẳng có điểm kết thúc. Đèn pin của bạn vẫn còn pin chứ?",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": [
+        {
+          "text": "Kiểm tra kỹ lối đi trước khi bước tiếp.",
+          "nextNodeId": "n2_calm",
+          "dHp": 0,
+          "dSanity": 2,
+          "dBattery": -2,
+          "dStamina": -3,
+          "dTrust": 0,
+          "dTruth": 1
+        },
+        {
+          "text": "Chạy nhanh qua hành lang tối.",
+          "nextNodeId": "n2_panic",
+          "dHp": 0,
+          "dSanity": -8,
+          "dBattery": 0,
+          "dStamina": -15,
+          "dTrust": 1,
+          "dTruth": 0
+        }
+      ]
+    },
+    {
+      "id": "n2_calm",
+      "speaker": "Giọng Nói Vang Vọng",
+      "text": "Ngươi để ý từng vết xước trên tường... nhưng ngươi có chắc ngươi chưa từng đi qua đây lần nào không?",
+      "minSanity": 40,
+      "maxSanity": 100,
+      "choices": []
+    },
+    {
+      "id": "n2_panic",
+      "speaker": "Bóng Tối",
+      "text": "CÀNG CHẠY NHANH, CÀNG QUAY VỀ CHỖ CŨ...",
+      "minSanity": 0,
+      "maxSanity": 39,
+      "choices": []
+    }
+  ]
+}
