@@ -1,0 +1,703 @@
+[gd_resource type="TileSet" load_steps=63 format=3]
+
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-floor-overlays-decayed.png" id="1_hospital_floor_overlays_decayed"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-floor-overlays-horror.png" id="2_hospital_floor_overlays_horror"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-bedside-tables-clean.png" id="3_hospital_furniture_bedside_tables_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-chairs-clean.png" id="4_hospital_furniture_chairs_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-desks-clean.png" id="5_hospital_furniture_desks_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-filing-cabinets-decayed.png" id="6_hospital_furniture_filing_cabinets_decayed"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-gurneys-decayed.png" id="7_hospital_furniture_gurneys_decayed"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-hospital-beds-clean.png" id="8_hospital_furniture_hospital_beds_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-hospital-beds-decayed.png" id="9_hospital_furniture_hospital_beds_decayed"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-hospital-beds-horror.png" id="10_hospital_furniture_hospital_beds_horror"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-iv-stands-clean.png" id="11_hospital_furniture_iv_stands_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-iv-stands-horror.png" id="12_hospital_furniture_iv_stands_horror"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-medicine-cabinets-clean.png" id="13_hospital_furniture_medicine_cabinets_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-wheelchairs-clean.png" id="14_hospital_furniture_wheelchairs_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-furniture-wheelchairs-horror.png" id="15_hospital_furniture_wheelchairs_horror"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-set-pieces-bodies.png" id="16_hospital_set_pieces_bodies"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-set-pieces-bones.png" id="17_hospital_set_pieces_bones"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-wall-overlays-decayed.png" id="18_hospital_wall_overlays_decayed"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-wall-overlays-horror.png" id="19_hospital_wall_overlays_horror"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-wall-props-doors-clean.png" id="20_hospital_wall_props_doors_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-wall-props-doors-horror.png" id="21_hospital_wall_props_doors_horror"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-wall-props-sinks-clean.png" id="22_hospital_wall_props_sinks_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-wall-props-wall-decor-clean.png" id="23_hospital_wall_props_wall_decor_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-wall-props-windows-clean.png" id="24_hospital_wall_props_windows_clean"]
+[ext_resource type="Texture2D" path="../16x16/sheets/hospital-wall-props-windows-decayed.png" id="25_hospital_wall_props_windows_decayed"]
+[ext_resource type="Texture2D" path="../16x16/sheets/room-builder-band-bone.png" id="26_room_builder_band_bone"]
+[ext_resource type="Texture2D" path="../16x16/sheets/room-builder-doormats.png" id="27_room_builder_doormats"]
+[ext_resource type="Texture2D" path="../16x16/sheets/room-builder-floors-hospital.png" id="28_room_builder_floors_hospital"]
+[ext_resource type="Texture2D" path="../16x16/sheets/room-builder-stairs-concrete.png" id="29_room_builder_stairs_concrete"]
+[ext_resource type="Texture2D" path="../16x16/sheets/room-builder-walls-tiles.png" id="30_room_builder_walls_tiles"]
+[ext_resource type="Texture2D" path="../16x16/sheets/border-autotile.png" id="31_border_autotile"]
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_floor_overlays_decayed"]
+resource_name = "hospital-floor-overlays-decayed"
+texture = ExtResource("1_hospital_floor_overlays_decayed")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_floor_overlays_horror"]
+resource_name = "hospital-floor-overlays-horror"
+texture = ExtResource("2_hospital_floor_overlays_horror")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+2:0/size_in_atlas = Vector2i(2, 2)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_bedside_tables_clean"]
+resource_name = "hospital-furniture-bedside-tables-clean"
+texture = ExtResource("3_hospital_furniture_bedside_tables_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_chairs_clean"]
+resource_name = "hospital-furniture-chairs-clean"
+texture = ExtResource("4_hospital_furniture_chairs_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_desks_clean"]
+resource_name = "hospital-furniture-desks-clean"
+texture = ExtResource("5_hospital_furniture_desks_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_filing_cabinets_decayed"]
+resource_name = "hospital-furniture-filing-cabinets-decayed"
+texture = ExtResource("6_hospital_furniture_filing_cabinets_decayed")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_gurneys_decayed"]
+resource_name = "hospital-furniture-gurneys-decayed"
+texture = ExtResource("7_hospital_furniture_gurneys_decayed")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_hospital_beds_clean"]
+resource_name = "hospital-furniture-hospital-beds-clean"
+texture = ExtResource("8_hospital_furniture_hospital_beds_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_hospital_beds_decayed"]
+resource_name = "hospital-furniture-hospital-beds-decayed"
+texture = ExtResource("9_hospital_furniture_hospital_beds_decayed")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_hospital_beds_horror"]
+resource_name = "hospital-furniture-hospital-beds-horror"
+texture = ExtResource("10_hospital_furniture_hospital_beds_horror")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_iv_stands_clean"]
+resource_name = "hospital-furniture-iv-stands-clean"
+texture = ExtResource("11_hospital_furniture_iv_stands_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_iv_stands_horror"]
+resource_name = "hospital-furniture-iv-stands-horror"
+texture = ExtResource("12_hospital_furniture_iv_stands_horror")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_medicine_cabinets_clean"]
+resource_name = "hospital-furniture-medicine-cabinets-clean"
+texture = ExtResource("13_hospital_furniture_medicine_cabinets_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_wheelchairs_clean"]
+resource_name = "hospital-furniture-wheelchairs-clean"
+texture = ExtResource("14_hospital_furniture_wheelchairs_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_furniture_wheelchairs_horror"]
+resource_name = "hospital-furniture-wheelchairs-horror"
+texture = ExtResource("15_hospital_furniture_wheelchairs_horror")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_set_pieces_bodies"]
+resource_name = "hospital-set-pieces-bodies"
+texture = ExtResource("16_hospital_set_pieces_bodies")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_set_pieces_bones"]
+resource_name = "hospital-set-pieces-bones"
+texture = ExtResource("17_hospital_set_pieces_bones")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_wall_overlays_decayed"]
+resource_name = "hospital-wall-overlays-decayed"
+texture = ExtResource("18_hospital_wall_overlays_decayed")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_wall_overlays_horror"]
+resource_name = "hospital-wall-overlays-horror"
+texture = ExtResource("19_hospital_wall_overlays_horror")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(1, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_wall_props_doors_clean"]
+resource_name = "hospital-wall-props-doors-clean"
+texture = ExtResource("20_hospital_wall_props_doors_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_wall_props_doors_horror"]
+resource_name = "hospital-wall-props-doors-horror"
+texture = ExtResource("21_hospital_wall_props_doors_horror")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_wall_props_sinks_clean"]
+resource_name = "hospital-wall-props-sinks-clean"
+texture = ExtResource("22_hospital_wall_props_sinks_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 3)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -16)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_wall_props_wall_decor_clean"]
+resource_name = "hospital-wall-props-wall-decor-clean"
+texture = ExtResource("23_hospital_wall_props_wall_decor_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(1, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_wall_props_windows_clean"]
+resource_name = "hospital-wall-props-windows-clean"
+texture = ExtResource("24_hospital_wall_props_windows_clean")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(1, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_hospital_wall_props_windows_decayed"]
+resource_name = "hospital-wall-props-windows-decayed"
+texture = ExtResource("25_hospital_wall_props_windows_decayed")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_room_builder_band_bone"]
+resource_name = "room-builder-band-bone"
+texture = ExtResource("26_room_builder_band_bone")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="src_room_builder_doormats"]
+resource_name = "room-builder-doormats"
+texture = ExtResource("27_room_builder_doormats")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 1)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, 0)
+
+[sub_resource type="TileSetAtlasSource" id="src_room_builder_floors_hospital"]
+resource_name = "room-builder-floors-hospital"
+texture = ExtResource("28_room_builder_floors_hospital")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="src_room_builder_stairs_concrete"]
+resource_name = "room-builder-stairs-concrete"
+texture = ExtResource("29_room_builder_stairs_concrete")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(2, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+2:0/size_in_atlas = Vector2i(2, 2)
+2:0/0 = 0
+2:0/0/texture_origin = Vector2i(-8, -8)
+4:0/size_in_atlas = Vector2i(2, 4)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(-8, -24)
+6:0/size_in_atlas = Vector2i(2, 4)
+6:0/0 = 0
+6:0/0/texture_origin = Vector2i(-8, -24)
+
+[sub_resource type="TileSetAtlasSource" id="src_room_builder_walls_tiles"]
+resource_name = "room-builder-walls-tiles"
+texture = ExtResource("30_room_builder_walls_tiles")
+texture_region_size = Vector2i(16, 16)
+0:0/size_in_atlas = Vector2i(1, 2)
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, -8)
+1:0/size_in_atlas = Vector2i(1, 2)
+1:0/0 = 0
+1:0/0/texture_origin = Vector2i(0, -8)
+2:0/0 = 0
+3:0/0 = 0
+4:0/size_in_atlas = Vector2i(1, 2)
+4:0/0 = 0
+4:0/0/texture_origin = Vector2i(0, -8)
+5:0/size_in_atlas = Vector2i(1, 2)
+5:0/0 = 0
+5:0/0/texture_origin = Vector2i(0, -8)
+6:0/size_in_atlas = Vector2i(1, 2)
+6:0/0 = 0
+6:0/0/texture_origin = Vector2i(0, -8)
+7:0/0 = 0
+8:0/0 = 0
+9:0/0 = 0
+10:0/0 = 0
+11:0/0 = 0
+12:0/size_in_atlas = Vector2i(1, 2)
+12:0/0 = 0
+12:0/0/texture_origin = Vector2i(0, -8)
+13:0/size_in_atlas = Vector2i(1, 2)
+13:0/0 = 0
+13:0/0/texture_origin = Vector2i(0, -8)
+14:0/size_in_atlas = Vector2i(1, 2)
+14:0/0 = 0
+14:0/0/texture_origin = Vector2i(0, -8)
+15:0/size_in_atlas = Vector2i(1, 2)
+15:0/0 = 0
+15:0/0/texture_origin = Vector2i(0, -8)
+0:2/size_in_atlas = Vector2i(1, 2)
+0:2/0 = 0
+0:2/0/texture_origin = Vector2i(0, -8)
+1:2/size_in_atlas = Vector2i(1, 2)
+1:2/0 = 0
+1:2/0/texture_origin = Vector2i(0, -8)
+2:2/size_in_atlas = Vector2i(1, 2)
+2:2/0 = 0
+2:2/0/texture_origin = Vector2i(0, -8)
+3:2/size_in_atlas = Vector2i(1, 2)
+3:2/0 = 0
+3:2/0/texture_origin = Vector2i(0, -8)
+
+[sub_resource type="TileSetAtlasSource" id="src_border_autotile"]
+resource_name = "border-autotile"
+texture = ExtResource("31_border_autotile")
+texture_region_size = Vector2i(16, 16)
+0:0/0 = 0
+0:0/0/terrain_set = 0
+0:0/0/terrain = 0
+1:0/0 = 0
+1:0/0/terrain_set = 0
+1:0/0/terrain = 0
+1:0/0/terrains_peering_bit/top_side = 0
+2:0/0 = 0
+2:0/0/terrain_set = 0
+2:0/0/terrain = 0
+2:0/0/terrains_peering_bit/right_side = 0
+3:0/0 = 0
+3:0/0/terrain_set = 0
+3:0/0/terrain = 0
+3:0/0/terrains_peering_bit/top_side = 0
+3:0/0/terrains_peering_bit/right_side = 0
+4:0/0 = 0
+4:0/0/terrain_set = 0
+4:0/0/terrain = 0
+4:0/0/terrains_peering_bit/top_side = 0
+4:0/0/terrains_peering_bit/top_right_corner = 0
+4:0/0/terrains_peering_bit/right_side = 0
+5:0/0 = 0
+5:0/0/terrain_set = 0
+5:0/0/terrain = 0
+5:0/0/terrains_peering_bit/bottom_side = 0
+6:0/0 = 0
+6:0/0/terrain_set = 0
+6:0/0/terrain = 0
+6:0/0/terrains_peering_bit/top_side = 0
+6:0/0/terrains_peering_bit/bottom_side = 0
+7:0/0 = 0
+7:0/0/terrain_set = 0
+7:0/0/terrain = 0
+7:0/0/terrains_peering_bit/right_side = 0
+7:0/0/terrains_peering_bit/bottom_side = 0
+8:0/0 = 0
+8:0/0/terrain_set = 0
+8:0/0/terrain = 0
+8:0/0/terrains_peering_bit/top_side = 0
+8:0/0/terrains_peering_bit/right_side = 0
+8:0/0/terrains_peering_bit/bottom_side = 0
+9:0/0 = 0
+9:0/0/terrain_set = 0
+9:0/0/terrain = 0
+9:0/0/terrains_peering_bit/top_side = 0
+9:0/0/terrains_peering_bit/top_right_corner = 0
+9:0/0/terrains_peering_bit/right_side = 0
+9:0/0/terrains_peering_bit/bottom_side = 0
+10:0/0 = 0
+10:0/0/terrain_set = 0
+10:0/0/terrain = 0
+10:0/0/terrains_peering_bit/right_side = 0
+10:0/0/terrains_peering_bit/bottom_right_corner = 0
+10:0/0/terrains_peering_bit/bottom_side = 0
+11:0/0 = 0
+11:0/0/terrain_set = 0
+11:0/0/terrain = 0
+11:0/0/terrains_peering_bit/top_side = 0
+11:0/0/terrains_peering_bit/right_side = 0
+11:0/0/terrains_peering_bit/bottom_right_corner = 0
+11:0/0/terrains_peering_bit/bottom_side = 0
+12:0/0 = 0
+12:0/0/terrain_set = 0
+12:0/0/terrain = 0
+12:0/0/terrains_peering_bit/top_side = 0
+12:0/0/terrains_peering_bit/top_right_corner = 0
+12:0/0/terrains_peering_bit/right_side = 0
+12:0/0/terrains_peering_bit/bottom_right_corner = 0
+12:0/0/terrains_peering_bit/bottom_side = 0
+13:0/0 = 0
+13:0/0/terrain_set = 0
+13:0/0/terrain = 0
+13:0/0/terrains_peering_bit/left_side = 0
+14:0/0 = 0
+14:0/0/terrain_set = 0
+14:0/0/terrain = 0
+14:0/0/terrains_peering_bit/top_side = 0
+14:0/0/terrains_peering_bit/left_side = 0
+15:0/0 = 0
+15:0/0/terrain_set = 0
+15:0/0/terrain = 0
+15:0/0/terrains_peering_bit/right_side = 0
+15:0/0/terrains_peering_bit/left_side = 0
+0:1/0 = 0
+0:1/0/terrain_set = 0
+0:1/0/terrain = 0
+0:1/0/terrains_peering_bit/top_side = 0
+0:1/0/terrains_peering_bit/right_side = 0
+0:1/0/terrains_peering_bit/left_side = 0
+1:1/0 = 0
+1:1/0/terrain_set = 0
+1:1/0/terrain = 0
+1:1/0/terrains_peering_bit/top_side = 0
+1:1/0/terrains_peering_bit/top_right_corner = 0
+1:1/0/terrains_peering_bit/right_side = 0
+1:1/0/terrains_peering_bit/left_side = 0
+2:1/0 = 0
+2:1/0/terrain_set = 0
+2:1/0/terrain = 0
+2:1/0/terrains_peering_bit/bottom_side = 0
+2:1/0/terrains_peering_bit/left_side = 0
+3:1/0 = 0
+3:1/0/terrain_set = 0
+3:1/0/terrain = 0
+3:1/0/terrains_peering_bit/top_side = 0
+3:1/0/terrains_peering_bit/bottom_side = 0
+3:1/0/terrains_peering_bit/left_side = 0
+4:1/0 = 0
+4:1/0/terrain_set = 0
+4:1/0/terrain = 0
+4:1/0/terrains_peering_bit/right_side = 0
+4:1/0/terrains_peering_bit/bottom_side = 0
+4:1/0/terrains_peering_bit/left_side = 0
+5:1/0 = 0
+5:1/0/terrain_set = 0
+5:1/0/terrain = 0
+5:1/0/terrains_peering_bit/top_side = 0
+5:1/0/terrains_peering_bit/right_side = 0
+5:1/0/terrains_peering_bit/bottom_side = 0
+5:1/0/terrains_peering_bit/left_side = 0
+6:1/0 = 0
+6:1/0/terrain_set = 0
+6:1/0/terrain = 0
+6:1/0/terrains_peering_bit/top_side = 0
+6:1/0/terrains_peering_bit/top_right_corner = 0
+6:1/0/terrains_peering_bit/right_side = 0
+6:1/0/terrains_peering_bit/bottom_side = 0
+6:1/0/terrains_peering_bit/left_side = 0
+7:1/0 = 0
+7:1/0/terrain_set = 0
+7:1/0/terrain = 0
+7:1/0/terrains_peering_bit/right_side = 0
+7:1/0/terrains_peering_bit/bottom_right_corner = 0
+7:1/0/terrains_peering_bit/bottom_side = 0
+7:1/0/terrains_peering_bit/left_side = 0
+8:1/0 = 0
+8:1/0/terrain_set = 0
+8:1/0/terrain = 0
+8:1/0/terrains_peering_bit/top_side = 0
+8:1/0/terrains_peering_bit/right_side = 0
+8:1/0/terrains_peering_bit/bottom_right_corner = 0
+8:1/0/terrains_peering_bit/bottom_side = 0
+8:1/0/terrains_peering_bit/left_side = 0
+9:1/0 = 0
+9:1/0/terrain_set = 0
+9:1/0/terrain = 0
+9:1/0/terrains_peering_bit/top_side = 0
+9:1/0/terrains_peering_bit/top_right_corner = 0
+9:1/0/terrains_peering_bit/right_side = 0
+9:1/0/terrains_peering_bit/bottom_right_corner = 0
+9:1/0/terrains_peering_bit/bottom_side = 0
+9:1/0/terrains_peering_bit/left_side = 0
+10:1/0 = 0
+10:1/0/terrain_set = 0
+10:1/0/terrain = 0
+10:1/0/terrains_peering_bit/bottom_side = 0
+10:1/0/terrains_peering_bit/bottom_left_corner = 0
+10:1/0/terrains_peering_bit/left_side = 0
+11:1/0 = 0
+11:1/0/terrain_set = 0
+11:1/0/terrain = 0
+11:1/0/terrains_peering_bit/top_side = 0
+11:1/0/terrains_peering_bit/bottom_side = 0
+11:1/0/terrains_peering_bit/bottom_left_corner = 0
+11:1/0/terrains_peering_bit/left_side = 0
+12:1/0 = 0
+12:1/0/terrain_set = 0
+12:1/0/terrain = 0
+12:1/0/terrains_peering_bit/right_side = 0
+12:1/0/terrains_peering_bit/bottom_side = 0
+12:1/0/terrains_peering_bit/bottom_left_corner = 0
+12:1/0/terrains_peering_bit/left_side = 0
+13:1/0 = 0
+13:1/0/terrain_set = 0
+13:1/0/terrain = 0
+13:1/0/terrains_peering_bit/top_side = 0
+13:1/0/terrains_peering_bit/right_side = 0
+13:1/0/terrains_peering_bit/bottom_side = 0
+13:1/0/terrains_peering_bit/bottom_left_corner = 0
+13:1/0/terrains_peering_bit/left_side = 0
+14:1/0 = 0
+14:1/0/terrain_set = 0
+14:1/0/terrain = 0
+14:1/0/terrains_peering_bit/top_side = 0
+14:1/0/terrains_peering_bit/top_right_corner = 0
+14:1/0/terrains_peering_bit/right_side = 0
+14:1/0/terrains_peering_bit/bottom_side = 0
+14:1/0/terrains_peering_bit/bottom_left_corner = 0
+14:1/0/terrains_peering_bit/left_side = 0
+15:1/0 = 0
+15:1/0/terrain_set = 0
+15:1/0/terrain = 0
+15:1/0/terrains_peering_bit/right_side = 0
+15:1/0/terrains_peering_bit/bottom_right_corner = 0
+15:1/0/terrains_peering_bit/bottom_side = 0
+15:1/0/terrains_peering_bit/bottom_left_corner = 0
+15:1/0/terrains_peering_bit/left_side = 0
+0:2/0 = 0
+0:2/0/terrain_set = 0
+0:2/0/terrain = 0
+0:2/0/terrains_peering_bit/top_side = 0
+0:2/0/terrains_peering_bit/right_side = 0
+0:2/0/terrains_peering_bit/bottom_right_corner = 0
+0:2/0/terrains_peering_bit/bottom_side = 0
+0:2/0/terrains_peering_bit/bottom_left_corner = 0
+0:2/0/terrains_peering_bit/left_side = 0
+1:2/0 = 0
+1:2/0/terrain_set = 0
+1:2/0/terrain = 0
+1:2/0/terrains_peering_bit/top_side = 0
+1:2/0/terrains_peering_bit/top_right_corner = 0
+1:2/0/terrains_peering_bit/right_side = 0
+1:2/0/terrains_peering_bit/bottom_right_corner = 0
+1:2/0/terrains_peering_bit/bottom_side = 0
+1:2/0/terrains_peering_bit/bottom_left_corner = 0
+1:2/0/terrains_peering_bit/left_side = 0
+2:2/0 = 0
+2:2/0/terrain_set = 0
+2:2/0/terrain = 0
+2:2/0/terrains_peering_bit/top_side = 0
+2:2/0/terrains_peering_bit/left_side = 0
+2:2/0/terrains_peering_bit/top_left_corner = 0
+3:2/0 = 0
+3:2/0/terrain_set = 0
+3:2/0/terrain = 0
+3:2/0/terrains_peering_bit/top_side = 0
+3:2/0/terrains_peering_bit/right_side = 0
+3:2/0/terrains_peering_bit/left_side = 0
+3:2/0/terrains_peering_bit/top_left_corner = 0
+4:2/0 = 0
+4:2/0/terrain_set = 0
+4:2/0/terrain = 0
+4:2/0/terrains_peering_bit/top_side = 0
+4:2/0/terrains_peering_bit/top_right_corner = 0
+4:2/0/terrains_peering_bit/right_side = 0
+4:2/0/terrains_peering_bit/left_side = 0
+4:2/0/terrains_peering_bit/top_left_corner = 0
+5:2/0 = 0
+5:2/0/terrain_set = 0
+5:2/0/terrain = 0
+5:2/0/terrains_peering_bit/top_side = 0
+5:2/0/terrains_peering_bit/bottom_side = 0
+5:2/0/terrains_peering_bit/left_side = 0
+5:2/0/terrains_peering_bit/top_left_corner = 0
+6:2/0 = 0
+6:2/0/terrain_set = 0
+6:2/0/terrain = 0
+6:2/0/terrains_peering_bit/top_side = 0
+6:2/0/terrains_peering_bit/right_side = 0
+6:2/0/terrains_peering_bit/bottom_side = 0
+6:2/0/terrains_peering_bit/left_side = 0
+6:2/0/terrains_peering_bit/top_left_corner = 0
+7:2/0 = 0
+7:2/0/terrain_set = 0
+7:2/0/terrain = 0
+7:2/0/terrains_peering_bit/top_side = 0
+7:2/0/terrains_peering_bit/top_right_corner = 0
+7:2/0/terrains_peering_bit/right_side = 0
+7:2/0/terrains_peering_bit/bottom_side = 0
+7:2/0/terrains_peering_bit/left_side = 0
+7:2/0/terrains_peering_bit/top_left_corner = 0
+8:2/0 = 0
+8:2/0/terrain_set = 0
+8:2/0/terrain = 0
+8:2/0/terrains_peering_bit/top_side = 0
+8:2/0/terrains_peering_bit/right_side = 0
+8:2/0/terrains_peering_bit/bottom_right_corner = 0
+8:2/0/terrains_peering_bit/bottom_side = 0
+8:2/0/terrains_peering_bit/left_side = 0
+8:2/0/terrains_peering_bit/top_left_corner = 0
+9:2/0 = 0
+9:2/0/terrain_set = 0
+9:2/0/terrain = 0
+9:2/0/terrains_peering_bit/top_side = 0
+9:2/0/terrains_peering_bit/top_right_corner = 0
+9:2/0/terrains_peering_bit/right_side = 0
+9:2/0/terrains_peering_bit/bottom_right_corner = 0
+9:2/0/terrains_peering_bit/bottom_side = 0
+9:2/0/terrains_peering_bit/left_side = 0
+9:2/0/terrains_peering_bit/top_left_corner = 0
+10:2/0 = 0
+10:2/0/terrain_set = 0
+10:2/0/terrain = 0
+10:2/0/terrains_peering_bit/top_side = 0
+10:2/0/terrains_peering_bit/bottom_side = 0
+10:2/0/terrains_peering_bit/bottom_left_corner = 0
+10:2/0/terrains_peering_bit/left_side = 0
+10:2/0/terrains_peering_bit/top_left_corner = 0
+11:2/0 = 0
+11:2/0/terrain_set = 0
+11:2/0/terrain = 0
+11:2/0/terrains_peering_bit/top_side = 0
+11:2/0/terrains_peering_bit/right_side = 0
+11:2/0/terrains_peering_bit/bottom_side = 0
+11:2/0/terrains_peering_bit/bottom_left_corner = 0
+11:2/0/terrains_peering_bit/left_side = 0
+11:2/0/terrains_peering_bit/top_left_corner = 0
+12:2/0 = 0
+12:2/0/terrain_set = 0
+12:2/0/terrain = 0
+12:2/0/terrains_peering_bit/top_side = 0
+12:2/0/terrains_peering_bit/top_right_corner = 0
+12:2/0/terrains_peering_bit/right_side = 0
+12:2/0/terrains_peering_bit/bottom_side = 0
+12:2/0/terrains_peering_bit/bottom_left_corner = 0
+12:2/0/terrains_peering_bit/left_side = 0
+12:2/0/terrains_peering_bit/top_left_corner = 0
+13:2/0 = 0
+13:2/0/terrain_set = 0
+13:2/0/terrain = 0
+13:2/0/terrains_peering_bit/top_side = 0
+13:2/0/terrains_peering_bit/right_side = 0
+13:2/0/terrains_peering_bit/bottom_right_corner = 0
+13:2/0/terrains_peering_bit/bottom_side = 0
+13:2/0/terrains_peering_bit/bottom_left_corner = 0
+13:2/0/terrains_peering_bit/left_side = 0
+13:2/0/terrains_peering_bit/top_left_corner = 0
+14:2/0 = 0
+14:2/0/terrain_set = 0
+14:2/0/terrain = 0
+14:2/0/terrains_peering_bit/top_side = 0
+14:2/0/terrains_peering_bit/top_right_corner = 0
+14:2/0/terrains_peering_bit/right_side = 0
+14:2/0/terrains_peering_bit/bottom_right_corner = 0
+14:2/0/terrains_peering_bit/bottom_side = 0
+14:2/0/terrains_peering_bit/bottom_left_corner = 0
+14:2/0/terrains_peering_bit/left_side = 0
+14:2/0/terrains_peering_bit/top_left_corner = 0
+
+[resource]
+resource_name = "dread-rooms"
+tile_size = Vector2i(16, 16)
+terrain_set_0/mode = 0
+terrain_set_0/terrain_0/name = "Ceiling (wall-top border)"
+terrain_set_0/terrain_0/color = Color(0.91, 0.89, 0.84, 1)
+sources/0 = SubResource("src_hospital_floor_overlays_decayed")
+sources/1 = SubResource("src_hospital_floor_overlays_horror")
+sources/2 = SubResource("src_hospital_furniture_bedside_tables_clean")
+sources/3 = SubResource("src_hospital_furniture_chairs_clean")
+sources/4 = SubResource("src_hospital_furniture_desks_clean")
+sources/5 = SubResource("src_hospital_furniture_filing_cabinets_decayed")
+sources/6 = SubResource("src_hospital_furniture_gurneys_decayed")
+sources/7 = SubResource("src_hospital_furniture_hospital_beds_clean")
+sources/8 = SubResource("src_hospital_furniture_hospital_beds_decayed")
+sources/9 = SubResource("src_hospital_furniture_hospital_beds_horror")
+sources/10 = SubResource("src_hospital_furniture_iv_stands_clean")
+sources/11 = SubResource("src_hospital_furniture_iv_stands_horror")
+sources/12 = SubResource("src_hospital_furniture_medicine_cabinets_clean")
+sources/13 = SubResource("src_hospital_furniture_wheelchairs_clean")
+sources/14 = SubResource("src_hospital_furniture_wheelchairs_horror")
+sources/15 = SubResource("src_hospital_set_pieces_bodies")
+sources/16 = SubResource("src_hospital_set_pieces_bones")
+sources/17 = SubResource("src_hospital_wall_overlays_decayed")
+sources/18 = SubResource("src_hospital_wall_overlays_horror")
+sources/19 = SubResource("src_hospital_wall_props_doors_clean")
+sources/20 = SubResource("src_hospital_wall_props_doors_horror")
+sources/21 = SubResource("src_hospital_wall_props_sinks_clean")
+sources/22 = SubResource("src_hospital_wall_props_wall_decor_clean")
+sources/23 = SubResource("src_hospital_wall_props_windows_clean")
+sources/24 = SubResource("src_hospital_wall_props_windows_decayed")
+sources/25 = SubResource("src_room_builder_band_bone")
+sources/26 = SubResource("src_room_builder_doormats")
+sources/27 = SubResource("src_room_builder_floors_hospital")
+sources/28 = SubResource("src_room_builder_stairs_concrete")
+sources/29 = SubResource("src_room_builder_walls_tiles")
+sources/30 = SubResource("src_border_autotile")

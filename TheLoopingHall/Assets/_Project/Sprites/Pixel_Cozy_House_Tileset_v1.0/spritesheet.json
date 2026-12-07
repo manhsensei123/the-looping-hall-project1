@@ -1,0 +1,766 @@
+{
+ "meta": {
+  "name": "Pixel Top-down Cozy House Tileset",
+  "tile_size": 16,
+  "image": "spritesheet.png",
+  "count": 108
+ },
+ "frames": {
+  "wood_floor_oak_1": {
+   "x": 0,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "wood_floor_oak_2": {
+   "x": 16,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "wood_floor_walnut_1": {
+   "x": 32,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "wood_floor_walnut_2": {
+   "x": 48,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "wood_floor_pine_1": {
+   "x": 64,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "wood_floor_pine_2": {
+   "x": 80,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "wood_floor_dark_1": {
+   "x": 96,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "wood_floor_dark_2": {
+   "x": 112,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "wood_floor_birch_1": {
+   "x": 128,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "wood_floor_birch_2": {
+   "x": 144,
+   "y": 0,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "parquet": {
+   "x": 0,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "tile_checker_bw": {
+   "x": 16,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "tile_checker_red": {
+   "x": 32,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "tile_bath_blue": {
+   "x": 48,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "tile_kitchen_green": {
+   "x": 64,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "stone_flagstone": {
+   "x": 80,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "carpet_red": {
+   "x": 96,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "carpet_blue": {
+   "x": 112,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "carpet_green": {
+   "x": 128,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "carpet_purple": {
+   "x": 144,
+   "y": 16,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "carpet_beige": {
+   "x": 0,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "floors"
+  },
+  "grass_1": {
+   "x": 16,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "outdoor"
+  },
+  "grass_2": {
+   "x": 32,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "outdoor"
+  },
+  "dirt_path": {
+   "x": 48,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "outdoor"
+  },
+  "cobble_path": {
+   "x": 64,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "outdoor"
+  },
+  "doormat": {
+   "x": 80,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "outdoor"
+  },
+  "wall_face_cream": {
+   "x": 96,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "walls"
+  },
+  "wall_face_blue": {
+   "x": 112,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "walls"
+  },
+  "wall_face_pink": {
+   "x": 128,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "walls"
+  },
+  "wall_face_stripe_green": {
+   "x": 144,
+   "y": 32,
+   "w": 16,
+   "h": 16,
+   "category": "walls"
+  },
+  "wall_face_wood_panel": {
+   "x": 0,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "walls"
+  },
+  "wall_face_brick": {
+   "x": 16,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "walls"
+  },
+  "wall_top_dark": {
+   "x": 32,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "walls"
+  },
+  "wall_top_light": {
+   "x": 48,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "walls"
+  },
+  "wall_top_brick": {
+   "x": 64,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "walls"
+  },
+  "roof_tile_red": {
+   "x": 80,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "roof"
+  },
+  "roof_tile_blue": {
+   "x": 96,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "roof"
+  },
+  "roof_thatch": {
+   "x": 112,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "roof"
+  },
+  "bed_blue": {
+   "x": 128,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "bed_red": {
+   "x": 144,
+   "y": 48,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "bed_green": {
+   "x": 0,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "bed_single_orange": {
+   "x": 16,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "sofa_red": {
+   "x": 32,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "sofa_blue": {
+   "x": 48,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "sofa_green": {
+   "x": 64,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "armchair_brown": {
+   "x": 80,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "armchair_pink": {
+   "x": 96,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "table_round": {
+   "x": 112,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "table_wood": {
+   "x": 128,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "table_round_white": {
+   "x": 144,
+   "y": 64,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "dining_table_set": {
+   "x": 0,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "chair_wood": {
+   "x": 16,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "stool": {
+   "x": 32,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "bookshelf": {
+   "x": 48,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "wardrobe": {
+   "x": 64,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "dresser": {
+   "x": 80,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "desk_computer": {
+   "x": 96,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "tv_stand": {
+   "x": 112,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "fridge": {
+   "x": 128,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "stove": {
+   "x": 144,
+   "y": 80,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "kitchen_sink": {
+   "x": 0,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "kitchen_counter": {
+   "x": 16,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "bathtub": {
+   "x": 32,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "toilet": {
+   "x": 48,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "washbasin": {
+   "x": 64,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "piano": {
+   "x": 80,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "fireplace": {
+   "x": 96,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "potted_plant": {
+   "x": 112,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "potted_plant_dark": {
+   "x": 128,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "cactus_pot": {
+   "x": 144,
+   "y": 96,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "flower_vase": {
+   "x": 0,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "floor_lamp_top": {
+   "x": 16,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "nightstand_lamp": {
+   "x": 32,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "rug_red": {
+   "x": 48,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "rug_blue": {
+   "x": 64,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "rug_round_purple": {
+   "x": 80,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "cat_orange": {
+   "x": 96,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "cat_gray": {
+   "x": 112,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "cat_black": {
+   "x": 128,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "dog_brown": {
+   "x": 144,
+   "y": 112,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "pet_bowl": {
+   "x": 0,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "box_wood": {
+   "x": 16,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "chest_toy": {
+   "x": 32,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "barrel": {
+   "x": 48,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "furniture"
+  },
+  "door_wood": {
+   "x": 64,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "doors"
+  },
+  "door_white": {
+   "x": 80,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "doors"
+  },
+  "door_blue": {
+   "x": 96,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "doors"
+  },
+  "door_red": {
+   "x": 112,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "doors"
+  },
+  "window": {
+   "x": 128,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "doors"
+  },
+  "window_curtains": {
+   "x": 144,
+   "y": 128,
+   "w": 16,
+   "h": 16,
+   "category": "doors"
+  },
+  "stairs_down": {
+   "x": 0,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "doors"
+  },
+  "painting_landscape": {
+   "x": 16,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "wall_decor"
+  },
+  "painting_sunset": {
+   "x": 32,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "wall_decor"
+  },
+  "wall_clock": {
+   "x": 48,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "wall_decor"
+  },
+  "mirror": {
+   "x": 64,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "wall_decor"
+  },
+  "wall_shelf": {
+   "x": 80,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "wall_decor"
+  },
+  "wall_sconce": {
+   "x": 96,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "wall_decor"
+  },
+  "book_red": {
+   "x": 112,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "items"
+  },
+  "book_blue": {
+   "x": 128,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "items"
+  },
+  "coffee_cup": {
+   "x": 144,
+   "y": 144,
+   "w": 16,
+   "h": 16,
+   "category": "items"
+  },
+  "pie": {
+   "x": 0,
+   "y": 160,
+   "w": 16,
+   "h": 16,
+   "category": "items"
+  },
+  "teapot": {
+   "x": 16,
+   "y": 160,
+   "w": 16,
+   "h": 16,
+   "category": "items"
+  },
+  "house_key": {
+   "x": 32,
+   "y": 160,
+   "w": 16,
+   "h": 16,
+   "category": "items"
+  },
+  "kid_boy": {
+   "x": 48,
+   "y": 160,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "kid_girl": {
+   "x": 64,
+   "y": 160,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "mom": {
+   "x": 80,
+   "y": 160,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "dad": {
+   "x": 96,
+   "y": 160,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  },
+  "grandma": {
+   "x": 112,
+   "y": 160,
+   "w": 16,
+   "h": 16,
+   "category": "characters"
+  }
+ }
+}

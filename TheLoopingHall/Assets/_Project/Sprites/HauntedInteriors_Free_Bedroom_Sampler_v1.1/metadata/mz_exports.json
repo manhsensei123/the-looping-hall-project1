@@ -1,0 +1,7378 @@
+{
+  "scale": 3,
+  "scaled_native_files": [
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_all.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_all.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_down_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_down_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_down_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_down_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_left_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_left_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_left_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_left_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_right_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_right_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_right_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_right_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_up_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_up_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_idle_up_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_idle_up_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_all.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_all.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_down_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_down_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_down_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_down_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_down_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_down_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_left_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_left_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_left_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_left_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_left_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_left_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_right_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_right_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_right_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_right_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_right_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_right_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_up_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_up_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_up_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_up_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_interact_up_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_interact_up_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_all.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_all.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_down_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_down_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_down_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_down_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_down_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_down_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_down_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_down_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_down_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_down_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_down_05.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_down_05.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_left_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_left_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_left_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_left_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_left_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_left_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_left_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_left_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_left_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_left_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_left_05.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_left_05.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_right_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_right_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_right_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_right_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_right_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_right_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_right_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_right_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_right_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_right_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_right_05.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_right_05.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_up_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_up_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_up_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_up_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_up_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_up_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_up_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_up_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_up_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_up_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_run_up_05.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_run_up_05.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_all.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_all.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_down_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_down_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_down_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_down_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_down_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_down_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_down_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_down_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_left_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_left_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_left_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_left_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_left_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_left_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_left_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_left_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_right_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_right_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_right_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_right_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_right_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_right_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_right_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_right_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_up_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_up_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_up_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_up_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_up_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_up_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_flashlight_walk_up_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_flashlight_walk_up_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_all.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_all.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_down_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_down_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_down_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_down_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_left_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_left_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_left_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_left_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_right_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_right_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_right_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_right_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_up_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_up_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_idle_up_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_idle_up_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_all.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_all.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_down_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_down_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_down_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_down_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_down_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_down_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_left_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_left_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_left_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_left_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_left_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_left_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_right_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_right_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_right_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_right_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_right_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_right_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_up_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_up_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_up_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_up_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_interact_up_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_interact_up_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_all.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_all.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_down_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_down_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_down_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_down_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_down_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_down_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_down_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_down_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_down_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_down_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_down_05.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_down_05.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_left_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_left_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_left_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_left_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_left_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_left_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_left_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_left_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_left_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_left_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_left_05.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_left_05.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_right_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_right_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_right_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_right_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_right_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_right_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_right_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_right_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_right_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_right_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_right_05.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_right_05.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_up_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_up_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_up_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_up_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_up_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_up_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_up_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_up_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_up_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_up_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_run_up_05.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_run_up_05.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_all.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_all.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_down_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_down_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_down_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_down_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_down_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_down_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_down_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_down_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_left_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_left_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_left_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_left_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_left_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_left_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_left_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_left_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_right_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_right_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_right_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_right_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_right_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_right_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_right_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_right_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_up_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_up_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_up_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_up_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_up_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_up_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/characters/hi_char_player_walk_up_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/characters/hi_char_player_walk_up_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/effects/hi_fx_flashlight_cone_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/effects/hi_fx_flashlight_cone_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/effects/hi_fx_flashlight_cone_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/effects/hi_fx_flashlight_cone_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/effects/hi_fx_flashlight_cone_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/effects/hi_fx_flashlight_cone_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/effects/hi_fx_flashlight_cone_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/effects/hi_fx_flashlight_cone_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_bed_single_made.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_bed_single_made.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_bed_single_unmade.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_bed_single_unmade.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_chair.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_chair.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_desk.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_desk.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_lamp_table_off.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_lamp_table_off.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_lamp_table_on.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_lamp_table_on.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_mirror_oval_cracked.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_mirror_oval_cracked.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_mirror_oval_normal.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_mirror_oval_normal.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_nightstand.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_nightstand.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_rug.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_rug.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_teddy_bear.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_teddy_bear.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_tv_crt_off.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_tv_crt_off.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_tv_crt_static.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_tv_crt_static.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_wardrobe_closed.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_wardrobe_closed.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/props/hi_prop_wardrobe_open.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/props/hi_prop_wardrobe_open.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_broken.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_broken.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_closed.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_closed.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_closing_front.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_closing_front.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_closing_front_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_closing_front_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_closing_front_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_closing_front_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_closing_front_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_closing_front_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_closing_front_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_closing_front_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_open.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_open.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_opening_front.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_opening_front.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_opening_front_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_opening_front_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_opening_front_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_opening_front_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_opening_front_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_opening_front_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_door_wood_opening_front_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_door_wood_opening_front_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_floor_wood_clean_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_floor_wood_clean_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_floor_wood_clean_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_floor_wood_clean_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_floor_wood_worn_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_floor_wood_worn_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_floor_wood_worn_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_floor_wood_worn_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_00.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_00.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_01.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_01.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_02.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_02.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_03.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_03.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_04.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_04.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_05.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_05.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_06.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_06.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_07.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_07.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_08.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_08.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_09.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_09.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_10.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_10.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_11.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_11.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_12.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_12.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_13.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_13.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_14.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_14.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_15.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_15.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_16.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_16.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_17.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_17.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_18.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_18.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_19.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_19.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_20.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_20.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_21.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_21.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_22.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_22.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_23.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_23.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_24.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_24.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_25.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_25.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_26.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_26.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_27.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_27.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_28.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_28.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_29.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_29.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_30.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_30.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_31.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_31.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_32.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_32.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_33.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_33.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_34.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_34.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_35.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_35.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_36.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_36.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_37.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_37.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_38.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_38.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_39.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_39.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_40.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_40.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_41.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_41.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_42.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_42.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_43.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_43.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_44.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_44.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_45.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_45.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_46.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_autotile_46.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_ne.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_corner_inner_ne.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_nw.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_corner_inner_nw.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_se.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_corner_inner_se.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_sw.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_corner_inner_sw.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_ne.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_corner_outer_ne.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_nw.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_corner_outer_nw.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_se.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_corner_outer_se.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_sw.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_corner_outer_sw.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_end_down.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_end_down.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_end_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_end_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_end_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_end_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_end_up.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_end_up.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_island.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_island.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_cross.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_junction_cross.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_t_e.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_junction_t_e.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_t_n.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_junction_t_n.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_t_s.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_junction_t_s.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_t_w.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_junction_t_w.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_straight_h.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_top_straight_v.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_intact_face_lower_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_intact_face_lower_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_left.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_intact_face_upper_left.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_right.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_wall_wallpaper_intact_face_upper_right.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_window_boarded.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_window_boarded.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_window_day.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_window_day.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tile_window_night.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tile_window_night.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tileset_sampler_doors_windows.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tileset_sampler_doors_windows.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tileset_sampler_floors.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tileset_sampler_floors.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tileset_sampler_wall_faces.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tileset_sampler_wall_faces.png",
+      "scale": 3
+    },
+    {
+      "source": "16x16/tilesets/hi_tileset_wall_tops.png",
+      "file": "48x48_RPGMakerMZ/scaled_native/tilesets/hi_tileset_wall_tops.png",
+      "scale": 3
+    }
+  ],
+  "layouts": [
+    {
+      "file": "48x48_RPGMakerMZ/tilesets/hi_mz_sampler_a5.png",
+      "size": [
+        384,
+        768
+      ],
+      "source_regions": "tile_source_mappings"
+    },
+    {
+      "file": "48x48_RPGMakerMZ/tilesets/hi_mz_sampler_b.png",
+      "size": [
+        768,
+        768
+      ],
+      "source_regions": "tile_source_mappings"
+    },
+    {
+      "file": "48x48_RPGMakerMZ/tilesets/hi_mz_sampler_c.png",
+      "size": [
+        768,
+        768
+      ],
+      "source_regions": "tile_source_mappings"
+    },
+    {
+      "file": "48x48_RPGMakerMZ/tilesets/hi_mz_sampler_d.png",
+      "size": [
+        768,
+        768
+      ],
+      "source_regions": "tile_source_mappings"
+    },
+    {
+      "file": "48x48_RPGMakerMZ/tilesets/hi_mz_sampler_a2_clean.png",
+      "size": [
+        768,
+        576
+      ],
+      "slots": [
+        {
+          "source": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+          "slot": 28,
+          "native_xy": [
+            128,
+            144
+          ],
+          "mz_kind": 44
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+          "slot": 29,
+          "native_xy": [
+            160,
+            144
+          ],
+          "mz_kind": 45
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+          "slot": 30,
+          "native_xy": [
+            192,
+            144
+          ],
+          "mz_kind": 46
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+          "slot": 31,
+          "native_xy": [
+            224,
+            144
+          ],
+          "mz_kind": 47
+        }
+      ]
+    },
+    {
+      "file": "48x48_RPGMakerMZ/tilesets/hi_mz_sampler_a2_worn.png",
+      "size": [
+        768,
+        576
+      ],
+      "slots": [
+        {
+          "source": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+          "slot": 28,
+          "native_xy": [
+            128,
+            144
+          ],
+          "mz_kind": 44
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+          "slot": 29,
+          "native_xy": [
+            160,
+            144
+          ],
+          "mz_kind": 45
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+          "slot": 30,
+          "native_xy": [
+            192,
+            144
+          ],
+          "mz_kind": 46
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+          "slot": 31,
+          "native_xy": [
+            224,
+            144
+          ],
+          "mz_kind": 47
+        }
+      ]
+    },
+    {
+      "file": "48x48_RPGMakerMZ/tilesets/hi_mz_sampler_a4_walls.png",
+      "size": [
+        768,
+        720
+      ],
+      "slots": [
+        {
+          "style": "wallpaper",
+          "state": "intact",
+          "column": 2,
+          "band": 1,
+          "quarter_sources": [
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_left.png",
+              "source_crop": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                0,
+                0
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+              "source_crop": [
+                8,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                8,
+                0
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+              "source_crop": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                16,
+                0
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_right.png",
+              "source_crop": [
+                8,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                24,
+                0
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_left.png",
+              "source_crop": [
+                0,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                0,
+                8
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+              "source_crop": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                8,
+                8
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+              "source_crop": [
+                0,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                16,
+                8
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_right.png",
+              "source_crop": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                24,
+                8
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_left.png",
+              "source_crop": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                0,
+                16
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+              "source_crop": [
+                8,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                8,
+                16
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+              "source_crop": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                16,
+                16
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_right.png",
+              "source_crop": [
+                8,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                24,
+                16
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_left.png",
+              "source_crop": [
+                0,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                0,
+                24
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+              "source_crop": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                8,
+                24
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+              "source_crop": [
+                0,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                16,
+                24
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_right.png",
+              "source_crop": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                24,
+                24
+              ]
+            }
+          ],
+          "A3_native_xy": [
+            64,
+            96
+          ],
+          "A4_top_native_xy": [
+            64,
+            80
+          ],
+          "A4_face_native_xy": [
+            64,
+            128
+          ]
+        },
+        {
+          "style": "wallpaper",
+          "state": "damaged",
+          "column": 3,
+          "band": 1,
+          "quarter_sources": [
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_left.png",
+              "source_crop": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                0,
+                0
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+              "source_crop": [
+                8,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                8,
+                0
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+              "source_crop": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                16,
+                0
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_right.png",
+              "source_crop": [
+                8,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                24,
+                0
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_left.png",
+              "source_crop": [
+                0,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                0,
+                8
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+              "source_crop": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                8,
+                8
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+              "source_crop": [
+                0,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                16,
+                8
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_right.png",
+              "source_crop": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                24,
+                8
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_left.png",
+              "source_crop": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                0,
+                16
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+              "source_crop": [
+                8,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                8,
+                16
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+              "source_crop": [
+                0,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                16,
+                16
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_right.png",
+              "source_crop": [
+                8,
+                0,
+                8,
+                8
+              ],
+              "destination": [
+                24,
+                16
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_left.png",
+              "source_crop": [
+                0,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                0,
+                24
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+              "source_crop": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                8,
+                24
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+              "source_crop": [
+                0,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                16,
+                24
+              ]
+            },
+            {
+              "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_right.png",
+              "source_crop": [
+                8,
+                8,
+                8,
+                8
+              ],
+              "destination": [
+                24,
+                24
+              ]
+            }
+          ],
+          "A3_native_xy": [
+            96,
+            96
+          ],
+          "A4_top_native_xy": [
+            96,
+            80
+          ],
+          "A4_face_native_xy": [
+            96,
+            128
+          ]
+        }
+      ],
+      "walltop_quarter_sources": [
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_00.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_00.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_00.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_00.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_01.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_01.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_01.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_01.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_02.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_02.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_02.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_02.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_03.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_03.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_03.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_03.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_04.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_04.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_04.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_04.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_05.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_05.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_05.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_05.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_06.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_06.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_06.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_06.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_07.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_07.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_07.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_07.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_08.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_08.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_08.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_08.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_09.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_09.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_09.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_09.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_10.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_10.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_10.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_10.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_11.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_11.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_11.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_11.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_12.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_12.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_12.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            0,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_12.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_13.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_13.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_13.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_13.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_14.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_14.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_14.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_14.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_15.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_15.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_15.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_15.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_16.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_16.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_16.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_16.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_17.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_17.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_17.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_17.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_18.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_18.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_18.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_18.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_19.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_19.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_19.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_19.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_20.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_20.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_20.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_20.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_21.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_21.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_21.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_21.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_22.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_22.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_22.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_22.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_23.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_23.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_23.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_23.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_24.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_24.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_24.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_24.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_25.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_25.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_25.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_25.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_26.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_26.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_26.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_26.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_27.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_27.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_27.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_27.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_28.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_28.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_28.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_28.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_29.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_29.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_29.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_29.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_30.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_30.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_30.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_30.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_31.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_31.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            16
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_31.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_31.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_32.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_32.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_32.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_32.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_33.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_33.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_33.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_33.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_34.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_34.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_34.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_34.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_35.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_35.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_35.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_35.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_36.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_36.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_36.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_36.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            40
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_37.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_37.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_37.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_37.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_38.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_38.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_38.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_38.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_39.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_39.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_39.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_39.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_40.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_40.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_40.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_40.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_41.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_41.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_41.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_41.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_42.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_42.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_42.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_42.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_43.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_43.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_43.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_43.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_44.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_44.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_44.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_44.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            8
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_45.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_45.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            24,
+            0
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_45.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_45.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_46.png",
+          "source_crop": [
+            0,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_46.png",
+          "source_crop": [
+            8,
+            0,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            32
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_46.png",
+          "source_crop": [
+            0,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            16,
+            24
+          ]
+        },
+        {
+          "source": "16x16/tilesets/hi_tile_wall_top_autotile_46.png",
+          "source_crop": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "destination": [
+            8,
+            24
+          ]
+        }
+      ]
+    }
+  ],
+  "tile_source_mappings": [
+    {
+      "sheet": "hi_mz_sampler_a5.png",
+      "source": "16x16/tilesets/hi_tile_floor_wood_clean_01.png",
+      "native_xy": [
+        0,
+        112
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        1592
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_a5.png",
+      "source": "16x16/tilesets/hi_tile_floor_wood_clean_02.png",
+      "native_xy": [
+        16,
+        112
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        1593
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_a5.png",
+      "source": "16x16/tilesets/hi_tile_floor_wood_clean_03.png",
+      "native_xy": [
+        32,
+        112
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        1594
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_a5.png",
+      "source": "16x16/tilesets/hi_tile_floor_wood_clean_04.png",
+      "native_xy": [
+        48,
+        112
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        1595
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_a5.png",
+      "source": "16x16/tilesets/hi_tile_floor_wood_worn_01.png",
+      "native_xy": [
+        64,
+        112
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        1596
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_a5.png",
+      "source": "16x16/tilesets/hi_tile_floor_wood_worn_02.png",
+      "native_xy": [
+        80,
+        112
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        1597
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_a5.png",
+      "source": "16x16/tilesets/hi_tile_floor_wood_worn_03.png",
+      "native_xy": [
+        96,
+        112
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        1598
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_a5.png",
+      "source": "16x16/tilesets/hi_tile_floor_wood_worn_04.png",
+      "native_xy": [
+        112,
+        112
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        1599
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_b.png",
+      "source": "16x16/props/hi_prop_rug.png",
+      "native_xy": [
+        16,
+        0
+      ],
+      "native_size": [
+        48,
+        32
+      ],
+      "tile_ids": [
+        1,
+        2,
+        3,
+        9,
+        10,
+        11
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_b.png",
+      "source": "16x16/props/hi_prop_desk.png",
+      "native_xy": [
+        96,
+        64
+      ],
+      "native_size": [
+        32,
+        32
+      ],
+      "tile_ids": [
+        38,
+        39,
+        46,
+        47
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_b.png",
+      "source": "16x16/props/hi_prop_wardrobe_closed.png",
+      "native_xy": [
+        128,
+        192
+      ],
+      "native_size": [
+        32,
+        32
+      ],
+      "tile_ids": [
+        224,
+        225,
+        232,
+        233
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_b.png",
+      "source": "16x16/props/hi_prop_wardrobe_open.png",
+      "native_xy": [
+        160,
+        192
+      ],
+      "native_size": [
+        32,
+        32
+      ],
+      "tile_ids": [
+        226,
+        227,
+        234,
+        235
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_b.png",
+      "source": "16x16/tilesets/hi_tile_window_boarded.png",
+      "native_xy": [
+        160,
+        224
+      ],
+      "native_size": [
+        32,
+        32
+      ],
+      "tile_ids": [
+        242,
+        243,
+        250,
+        251
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/tilesets/hi_tile_window_day.png",
+      "native_xy": [
+        32,
+        0
+      ],
+      "native_size": [
+        32,
+        32
+      ],
+      "tile_ids": [
+        258,
+        259,
+        266,
+        267
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/tilesets/hi_tile_window_night.png",
+      "native_xy": [
+        64,
+        0
+      ],
+      "native_size": [
+        32,
+        32
+      ],
+      "tile_ids": [
+        260,
+        261,
+        268,
+        269
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_bed_single_made.png",
+      "native_xy": [
+        144,
+        0
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "tile_ids": [
+        385,
+        393
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_bed_single_unmade.png",
+      "native_xy": [
+        160,
+        0
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "tile_ids": [
+        386,
+        394
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_lamp_table_off.png",
+      "native_xy": [
+        144,
+        32
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "tile_ids": [
+        401,
+        409
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_lamp_table_on.png",
+      "native_xy": [
+        160,
+        32
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "tile_ids": [
+        402,
+        410
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_mirror_oval_cracked.png",
+      "native_xy": [
+        224,
+        32
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "tile_ids": [
+        406,
+        414
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_mirror_oval_normal.png",
+      "native_xy": [
+        240,
+        32
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "tile_ids": [
+        407,
+        415
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/tilesets/hi_tile_door_wood_broken.png",
+      "native_xy": [
+        144,
+        96
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "tile_ids": [
+        433,
+        441
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/tilesets/hi_tile_door_wood_closed.png",
+      "native_xy": [
+        160,
+        96
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "tile_ids": [
+        434,
+        442
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/tilesets/hi_tile_door_wood_open.png",
+      "native_xy": [
+        176,
+        96
+      ],
+      "native_size": [
+        16,
+        32
+      ],
+      "tile_ids": [
+        435,
+        443
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_chair.png",
+      "native_xy": [
+        16,
+        160
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        337
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_nightstand.png",
+      "native_xy": [
+        48,
+        176
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        347
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_teddy_bear.png",
+      "native_xy": [
+        208,
+        176
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        477
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_tv_crt_off.png",
+      "native_xy": [
+        16,
+        192
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        353
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_c.png",
+      "source": "16x16/props/hi_prop_tv_crt_static.png",
+      "native_xy": [
+        32,
+        192
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        354
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_00.png",
+      "native_xy": [
+        16,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        513
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_01.png",
+      "native_xy": [
+        32,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        514
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_02.png",
+      "native_xy": [
+        48,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        515
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_03.png",
+      "native_xy": [
+        64,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        516
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_04.png",
+      "native_xy": [
+        80,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        517
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_05.png",
+      "native_xy": [
+        96,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        518
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_06.png",
+      "native_xy": [
+        112,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        519
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_07.png",
+      "native_xy": [
+        128,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        640
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_08.png",
+      "native_xy": [
+        144,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        641
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_09.png",
+      "native_xy": [
+        160,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        642
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_10.png",
+      "native_xy": [
+        176,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        643
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_11.png",
+      "native_xy": [
+        192,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        644
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_12.png",
+      "native_xy": [
+        208,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        645
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_13.png",
+      "native_xy": [
+        224,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        646
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_14.png",
+      "native_xy": [
+        240,
+        0
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        647
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_15.png",
+      "native_xy": [
+        0,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        520
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_16.png",
+      "native_xy": [
+        16,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        521
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_17.png",
+      "native_xy": [
+        32,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        522
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_18.png",
+      "native_xy": [
+        48,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        523
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_19.png",
+      "native_xy": [
+        64,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        524
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_20.png",
+      "native_xy": [
+        80,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        525
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_21.png",
+      "native_xy": [
+        96,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        526
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_22.png",
+      "native_xy": [
+        112,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        527
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_23.png",
+      "native_xy": [
+        128,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        648
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_24.png",
+      "native_xy": [
+        144,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        649
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_25.png",
+      "native_xy": [
+        160,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        650
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_26.png",
+      "native_xy": [
+        176,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        651
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_27.png",
+      "native_xy": [
+        192,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        652
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_28.png",
+      "native_xy": [
+        208,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        653
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_29.png",
+      "native_xy": [
+        224,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        654
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_30.png",
+      "native_xy": [
+        240,
+        16
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        655
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_31.png",
+      "native_xy": [
+        0,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        528
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_32.png",
+      "native_xy": [
+        16,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        529
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_33.png",
+      "native_xy": [
+        32,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        530
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_34.png",
+      "native_xy": [
+        48,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        531
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_35.png",
+      "native_xy": [
+        64,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        532
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_36.png",
+      "native_xy": [
+        80,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        533
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_37.png",
+      "native_xy": [
+        96,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        534
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_38.png",
+      "native_xy": [
+        112,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        535
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_39.png",
+      "native_xy": [
+        128,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        656
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_40.png",
+      "native_xy": [
+        144,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        657
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_41.png",
+      "native_xy": [
+        160,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        658
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_42.png",
+      "native_xy": [
+        176,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        659
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_43.png",
+      "native_xy": [
+        192,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        660
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_44.png",
+      "native_xy": [
+        208,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        661
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_45.png",
+      "native_xy": [
+        224,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        662
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_autotile_46.png",
+      "native_xy": [
+        240,
+        32
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        663
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_ne.png",
+      "native_xy": [
+        0,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        536
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_nw.png",
+      "native_xy": [
+        16,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        537
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_se.png",
+      "native_xy": [
+        32,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        538
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_inner_sw.png",
+      "native_xy": [
+        48,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        539
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_ne.png",
+      "native_xy": [
+        64,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        540
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_nw.png",
+      "native_xy": [
+        80,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        541
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_se.png",
+      "native_xy": [
+        96,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        542
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_corner_outer_sw.png",
+      "native_xy": [
+        112,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        543
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_end_down.png",
+      "native_xy": [
+        128,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        664
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_end_left.png",
+      "native_xy": [
+        144,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        665
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_end_right.png",
+      "native_xy": [
+        160,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        666
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_end_up.png",
+      "native_xy": [
+        176,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        667
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_island.png",
+      "native_xy": [
+        192,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        668
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_cross.png",
+      "native_xy": [
+        208,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        669
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_t_e.png",
+      "native_xy": [
+        224,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        670
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_t_n.png",
+      "native_xy": [
+        240,
+        48
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        671
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_t_s.png",
+      "native_xy": [
+        0,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        544
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_junction_t_w.png",
+      "native_xy": [
+        16,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        545
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_straight_h.png",
+      "native_xy": [
+        32,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        546
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_top_straight_v.png",
+      "native_xy": [
+        48,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        547
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_left.png",
+      "native_xy": [
+        64,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        548
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_mid.png",
+      "native_xy": [
+        80,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        549
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_lower_right.png",
+      "native_xy": [
+        96,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        550
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_left.png",
+      "native_xy": [
+        112,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        551
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_mid.png",
+      "native_xy": [
+        128,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        672
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_damaged_face_upper_right.png",
+      "native_xy": [
+        144,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        673
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_left.png",
+      "native_xy": [
+        160,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        674
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_mid.png",
+      "native_xy": [
+        176,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        675
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_lower_right.png",
+      "native_xy": [
+        192,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        676
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_left.png",
+      "native_xy": [
+        208,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        677
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_mid.png",
+      "native_xy": [
+        224,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        678
+      ]
+    },
+    {
+      "sheet": "hi_mz_sampler_d.png",
+      "source": "16x16/tilesets/hi_tile_wall_wallpaper_intact_face_upper_right.png",
+      "native_xy": [
+        240,
+        64
+      ],
+      "native_size": [
+        16,
+        16
+      ],
+      "tile_ids": [
+        679
+      ]
+    }
+  ],
+  "standard_characters": [
+    {
+      "file": "48x48_RPGMakerMZ/characters/$!hi_mz_player_move.png",
+      "cells": [
+        {
+          "source": "16x16/characters/hi_char_player_walk_down_01.png",
+          "row": 0,
+          "column": 0,
+          "native_frame_index": 1
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_down_00.png",
+          "row": 0,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_down_03.png",
+          "row": 0,
+          "column": 2,
+          "native_frame_index": 3
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_left_01.png",
+          "row": 1,
+          "column": 0,
+          "native_frame_index": 1
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_left_00.png",
+          "row": 1,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_left_03.png",
+          "row": 1,
+          "column": 2,
+          "native_frame_index": 3
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_right_01.png",
+          "row": 2,
+          "column": 0,
+          "native_frame_index": 1
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_right_00.png",
+          "row": 2,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_right_03.png",
+          "row": 2,
+          "column": 2,
+          "native_frame_index": 3
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_up_01.png",
+          "row": 3,
+          "column": 0,
+          "native_frame_index": 1
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_up_00.png",
+          "row": 3,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_walk_up_03.png",
+          "row": 3,
+          "column": 2,
+          "native_frame_index": 3
+        }
+      ],
+      "frame_size": [
+        48,
+        96
+      ],
+      "native_action": "walk",
+      "native_frame_indices": [
+        1,
+        0,
+        3
+      ],
+      "MZ_runtime_fps_not_embedded": true
+    },
+    {
+      "file": "48x48_RPGMakerMZ/characters/$!hi_mz_player_idle.png",
+      "cells": [
+        {
+          "source": "16x16/characters/hi_char_player_idle_down_00.png",
+          "row": 0,
+          "column": 0,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_down_00.png",
+          "row": 0,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_down_00.png",
+          "row": 0,
+          "column": 2,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_left_00.png",
+          "row": 1,
+          "column": 0,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_left_00.png",
+          "row": 1,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_left_00.png",
+          "row": 1,
+          "column": 2,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_right_00.png",
+          "row": 2,
+          "column": 0,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_right_00.png",
+          "row": 2,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_right_00.png",
+          "row": 2,
+          "column": 2,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_up_00.png",
+          "row": 3,
+          "column": 0,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_up_00.png",
+          "row": 3,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_idle_up_00.png",
+          "row": 3,
+          "column": 2,
+          "native_frame_index": 0
+        }
+      ],
+      "frame_size": [
+        48,
+        96
+      ],
+      "native_action": "idle",
+      "native_frame_indices": [
+        0,
+        0,
+        0
+      ],
+      "MZ_runtime_fps_not_embedded": true
+    },
+    {
+      "file": "48x48_RPGMakerMZ/characters/$!hi_mz_player_flashlight_move.png",
+      "cells": [
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_down_01.png",
+          "row": 0,
+          "column": 0,
+          "native_frame_index": 1
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_down_00.png",
+          "row": 0,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_down_03.png",
+          "row": 0,
+          "column": 2,
+          "native_frame_index": 3
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_left_01.png",
+          "row": 1,
+          "column": 0,
+          "native_frame_index": 1
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_left_00.png",
+          "row": 1,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_left_03.png",
+          "row": 1,
+          "column": 2,
+          "native_frame_index": 3
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_right_01.png",
+          "row": 2,
+          "column": 0,
+          "native_frame_index": 1
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_right_00.png",
+          "row": 2,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_right_03.png",
+          "row": 2,
+          "column": 2,
+          "native_frame_index": 3
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_up_01.png",
+          "row": 3,
+          "column": 0,
+          "native_frame_index": 1
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_up_00.png",
+          "row": 3,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_walk_up_03.png",
+          "row": 3,
+          "column": 2,
+          "native_frame_index": 3
+        }
+      ],
+      "frame_size": [
+        48,
+        96
+      ],
+      "native_action": "walk",
+      "native_frame_indices": [
+        1,
+        0,
+        3
+      ],
+      "MZ_runtime_fps_not_embedded": true
+    },
+    {
+      "file": "48x48_RPGMakerMZ/characters/$!hi_mz_player_flashlight_idle.png",
+      "cells": [
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_down_00.png",
+          "row": 0,
+          "column": 0,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_down_00.png",
+          "row": 0,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_down_00.png",
+          "row": 0,
+          "column": 2,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_left_00.png",
+          "row": 1,
+          "column": 0,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_left_00.png",
+          "row": 1,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_left_00.png",
+          "row": 1,
+          "column": 2,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_right_00.png",
+          "row": 2,
+          "column": 0,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_right_00.png",
+          "row": 2,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_right_00.png",
+          "row": 2,
+          "column": 2,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_up_00.png",
+          "row": 3,
+          "column": 0,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_up_00.png",
+          "row": 3,
+          "column": 1,
+          "native_frame_index": 0
+        },
+        {
+          "source": "16x16/characters/hi_char_player_flashlight_idle_up_00.png",
+          "row": 3,
+          "column": 2,
+          "native_frame_index": 0
+        }
+      ],
+      "frame_size": [
+        48,
+        96
+      ],
+      "native_action": "idle",
+      "native_frame_indices": [
+        0,
+        0,
+        0
+      ],
+      "MZ_runtime_fps_not_embedded": true
+    }
+  ],
+  "engine_shape_to_generic_mask": [
+    255,
+    127,
+    253,
+    125,
+    247,
+    119,
+    245,
+    117,
+    223,
+    95,
+    221,
+    93,
+    215,
+    87,
+    213,
+    85,
+    31,
+    29,
+    23,
+    21,
+    124,
+    116,
+    92,
+    84,
+    241,
+    209,
+    113,
+    81,
+    199,
+    71,
+    197,
+    69,
+    17,
+    68,
+    28,
+    20,
+    112,
+    80,
+    193,
+    65,
+    7,
+    5,
+    16,
+    4,
+    1,
+    64,
+    0,
+    255
+  ],
+  "floor_quarter_coordinates": {
+    "0": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "1": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "4": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "5": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "7": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        5
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "16": [
+      [
+        0,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "17": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "20": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "21": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "23": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "28": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "29": [
+      [
+        0,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "31": [
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "64": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "65": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "68": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "69": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "71": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "80": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "81": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "84": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "85": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "87": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "92": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "93": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "95": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "112": [
+      [
+        2,
+        2
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "113": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "116": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "117": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "119": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "124": [
+      [
+        2,
+        2
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "125": [
+      [
+        2,
+        0
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "127": [
+      [
+        2,
+        0
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "193": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        3,
+        5
+      ]
+    ],
+    "197": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "199": [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        5
+      ],
+      [
+        1,
+        5
+      ]
+    ],
+    "209": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "213": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "215": [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "221": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "223": [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        1
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "241": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        3
+      ]
+    ],
+    "245": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "247": [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        3,
+        1
+      ]
+    ],
+    "253": [
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        0
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ],
+    "255": [
+      [
+        2,
+        4
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        3
+      ]
+    ]
+  },
+  "live_tested": false,
+  "note": "Bedroom-only filtered regions; original tile IDs retained. Blank slots contain no paid-only assets."
+}

@@ -1,0 +1,41 @@
+AFTER HOURS - Modern Horror Tileset [16x16]
+ASSET LICENSE v1.0
+
+Licensor: Derek Do ("pixeldoddy", https://pixeldoddy.itch.io)
+Licensee: the person or team who downloaded this pack from the official itch.io page.
+
+1. WHAT YOU CAN DO
+   a. Use the assets in any number of commercial or non-commercial video games and other interactive
+      projects, including game-jam entries, on any platform.
+   b. Edit, recolour, crop, combine and otherwise modify the assets for those projects.
+   c. Show the assets as part of your project in trailers, screenshots, store pages, devlogs and other
+      promotion of that project.
+   d. Share the pack inside your team while you work on the same project(s).
+   e. If a jam or platform requires a public source repository, you may include the files your game
+      needs in that repository, provided the README states that the art is (c) Derek Do, is NOT covered by the
+      repository's open-source licence, and may not be reused.
+   Credit ("Art: After Hours by Derek Do") is appreciated but not required.
+
+2. WHAT YOU CAN'T DO
+   a. Resell, redistribute, sublicense, give away or share the assets, original or modified, as stand-alone
+      files or as part of another asset pack, tileset, template, sprite collection or game-making kit.
+   b. Upload the assets to asset stores, sprite/texture libraries or "free assets" sites.
+   c. Use the assets to train, fine-tune or evaluate machine-learning / AI models or datasets.
+   d. Use the assets as part of a logo, trademark or service mark.
+   e. Claim you created the original assets.
+
+3. FREE SAMPLE
+   The free sample is covered by the same terms.
+
+4. NO WARRANTY
+   The assets are provided "as is", without warranty of any kind. The licensor is not liable for any claim or
+   damages arising from their use.
+
+5. TERMINATION
+   This licence ends automatically if you break its terms. Projects already released in line with the terms
+   may stay released.
+
+How it was made: the art was drawn in code by an AI assistant (Python placing every pixel from character grids on a
+fixed palette). No image-generation model was used and no existing artwork was traced or copied.
+Questions: https://pixeldoddy.itch.io
+(c) 2026 Derek Do. All rights reserved except as granted above.

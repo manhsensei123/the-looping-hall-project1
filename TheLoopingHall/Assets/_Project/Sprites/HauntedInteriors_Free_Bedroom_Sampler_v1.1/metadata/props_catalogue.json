@@ -1,0 +1,146 @@
+{
+  "prop_families": 10,
+  "individual_states": 15,
+  "families": [
+    {
+      "family_id": 1,
+      "name": "bed_single",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_bed_single_made.png",
+          "sha256": "01c1d9e762436c4a5378fcbefe45f07eada79b7642b7308276dd729cccaf8166"
+        },
+        {
+          "file": "16x16/props/hi_prop_bed_single_unmade.png",
+          "sha256": "20293b07363b34a9c6f8e1a3c7d0e74c68a02bc8c47d5912a79cf4c85d9d17fd"
+        }
+      ]
+    },
+    {
+      "family_id": 2,
+      "name": "nightstand",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_nightstand.png",
+          "sha256": "931ddb34e5ed4d56535a9b2493d731cbcb61c61a40ffa72e2a5c9b0f6925571e"
+        }
+      ]
+    },
+    {
+      "family_id": 3,
+      "name": "lamp_table",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_lamp_table_on.png",
+          "sha256": "95944889c34c622429c134350c1efecf0529d3370f4343a937e9c75ffa8c0d37"
+        },
+        {
+          "file": "16x16/props/hi_prop_lamp_table_off.png",
+          "sha256": "9689fc1db34a052c807d39fdbb48a11909e03ca4c647e068cb221726f41e51e0"
+        }
+      ]
+    },
+    {
+      "family_id": 4,
+      "name": "wardrobe",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_wardrobe_closed.png",
+          "sha256": "e1b1b157579910f6972c36fdc1cf29d3efefc0240ca846a3de929989ac9bec68"
+        },
+        {
+          "file": "16x16/props/hi_prop_wardrobe_open.png",
+          "sha256": "9e307c921f0e8959277b3415186dfb7934ac8f9289b3e682acf107a113d58e8d"
+        }
+      ]
+    },
+    {
+      "family_id": 5,
+      "name": "desk",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_desk.png",
+          "sha256": "ac6d9a6aa9026dfb15a4530e9fd8566e034a5f3411026c01c0e066d6c5da1399"
+        }
+      ]
+    },
+    {
+      "family_id": 6,
+      "name": "chair",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_chair.png",
+          "sha256": "85fa5b55f26cb1cc915b1ea39475faff2a8b5e1a8889613a3c299e9590bc05de"
+        }
+      ]
+    },
+    {
+      "family_id": 7,
+      "name": "tv_crt",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_tv_crt_off.png",
+          "sha256": "a65828116078fd18686ea0bb5a0b96f0e2e00ed80ef2c17a968fc46f75d62717"
+        },
+        {
+          "file": "16x16/props/hi_prop_tv_crt_static.png",
+          "sha256": "d4015886c51086ed35dabaa8fd9672de80422f3cdf1ddef0518aa1c93aa6a709"
+        }
+      ]
+    },
+    {
+      "family_id": 8,
+      "name": "mirror_oval",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_mirror_oval_normal.png",
+          "sha256": "f210d3d6c82c867fc62068e0e6f07990057f8f4f4eae271181dc9d23617fd9fc"
+        },
+        {
+          "file": "16x16/props/hi_prop_mirror_oval_cracked.png",
+          "sha256": "3daabebd701ca6ca2ad45e357222e4a17d1be4097a10b006281b80d6a9d24e31"
+        }
+      ]
+    },
+    {
+      "family_id": 9,
+      "name": "teddy_bear",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_teddy_bear.png",
+          "sha256": "616832a55cb892c6cc480ff0d76269315c4cf8dc03135d097867a780ae9d550c"
+        }
+      ]
+    },
+    {
+      "family_id": 10,
+      "name": "rug",
+      "location": "house",
+      "batch": "gate1",
+      "files": [
+        {
+          "file": "16x16/props/hi_prop_rug.png",
+          "sha256": "a2814d057450e548e5e2b187986058344ca24d562a3a72b93db17c0d12895046"
+        }
+      ]
+    }
+  ]
+}

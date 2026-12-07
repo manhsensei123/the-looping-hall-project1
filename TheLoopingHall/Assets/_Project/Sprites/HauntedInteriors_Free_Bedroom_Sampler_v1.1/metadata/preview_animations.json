@@ -1,0 +1,972 @@
+[
+  {
+    "name": "hi_preview_player_idle_down",
+    "source_frames": [
+      "16x16/characters/hi_char_player_idle_down_00.png",
+      "16x16/characters/hi_char_player_idle_down_01.png"
+    ],
+    "fps": 2,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_idle_down_exact.png",
+    "native_gif": "previews/native/hi_preview_player_idle_down.gif",
+    "4x_apng": "previews/4x/hi_preview_player_idle_down_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_idle_down.gif",
+    "GIF_durations_ms": [
+      500,
+      500
+    ],
+    "exact_delay_fraction": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "hi_preview_player_walk_down",
+    "source_frames": [
+      "16x16/characters/hi_char_player_walk_down_00.png",
+      "16x16/characters/hi_char_player_walk_down_01.png",
+      "16x16/characters/hi_char_player_walk_down_02.png",
+      "16x16/characters/hi_char_player_walk_down_03.png"
+    ],
+    "fps": 8,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_walk_down_exact.png",
+    "native_gif": "previews/native/hi_preview_player_walk_down.gif",
+    "4x_apng": "previews/4x/hi_preview_player_walk_down_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_walk_down.gif",
+    "GIF_durations_ms": [
+      120,
+      130,
+      130,
+      120
+    ],
+    "exact_delay_fraction": [
+      1,
+      8
+    ]
+  },
+  {
+    "name": "hi_preview_player_idle_left",
+    "source_frames": [
+      "16x16/characters/hi_char_player_idle_left_00.png",
+      "16x16/characters/hi_char_player_idle_left_01.png"
+    ],
+    "fps": 2,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_idle_left_exact.png",
+    "native_gif": "previews/native/hi_preview_player_idle_left.gif",
+    "4x_apng": "previews/4x/hi_preview_player_idle_left_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_idle_left.gif",
+    "GIF_durations_ms": [
+      500,
+      500
+    ],
+    "exact_delay_fraction": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "hi_preview_player_walk_left",
+    "source_frames": [
+      "16x16/characters/hi_char_player_walk_left_00.png",
+      "16x16/characters/hi_char_player_walk_left_01.png",
+      "16x16/characters/hi_char_player_walk_left_02.png",
+      "16x16/characters/hi_char_player_walk_left_03.png"
+    ],
+    "fps": 8,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_walk_left_exact.png",
+    "native_gif": "previews/native/hi_preview_player_walk_left.gif",
+    "4x_apng": "previews/4x/hi_preview_player_walk_left_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_walk_left.gif",
+    "GIF_durations_ms": [
+      120,
+      130,
+      130,
+      120
+    ],
+    "exact_delay_fraction": [
+      1,
+      8
+    ]
+  },
+  {
+    "name": "hi_preview_player_idle_right",
+    "source_frames": [
+      "16x16/characters/hi_char_player_idle_right_00.png",
+      "16x16/characters/hi_char_player_idle_right_01.png"
+    ],
+    "fps": 2,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_idle_right_exact.png",
+    "native_gif": "previews/native/hi_preview_player_idle_right.gif",
+    "4x_apng": "previews/4x/hi_preview_player_idle_right_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_idle_right.gif",
+    "GIF_durations_ms": [
+      500,
+      500
+    ],
+    "exact_delay_fraction": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "hi_preview_player_walk_right",
+    "source_frames": [
+      "16x16/characters/hi_char_player_walk_right_00.png",
+      "16x16/characters/hi_char_player_walk_right_01.png",
+      "16x16/characters/hi_char_player_walk_right_02.png",
+      "16x16/characters/hi_char_player_walk_right_03.png"
+    ],
+    "fps": 8,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_walk_right_exact.png",
+    "native_gif": "previews/native/hi_preview_player_walk_right.gif",
+    "4x_apng": "previews/4x/hi_preview_player_walk_right_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_walk_right.gif",
+    "GIF_durations_ms": [
+      120,
+      130,
+      130,
+      120
+    ],
+    "exact_delay_fraction": [
+      1,
+      8
+    ]
+  },
+  {
+    "name": "hi_preview_player_idle_up",
+    "source_frames": [
+      "16x16/characters/hi_char_player_idle_up_00.png",
+      "16x16/characters/hi_char_player_idle_up_01.png"
+    ],
+    "fps": 2,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_idle_up_exact.png",
+    "native_gif": "previews/native/hi_preview_player_idle_up.gif",
+    "4x_apng": "previews/4x/hi_preview_player_idle_up_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_idle_up.gif",
+    "GIF_durations_ms": [
+      500,
+      500
+    ],
+    "exact_delay_fraction": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "hi_preview_player_walk_up",
+    "source_frames": [
+      "16x16/characters/hi_char_player_walk_up_00.png",
+      "16x16/characters/hi_char_player_walk_up_01.png",
+      "16x16/characters/hi_char_player_walk_up_02.png",
+      "16x16/characters/hi_char_player_walk_up_03.png"
+    ],
+    "fps": 8,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_walk_up_exact.png",
+    "native_gif": "previews/native/hi_preview_player_walk_up.gif",
+    "4x_apng": "previews/4x/hi_preview_player_walk_up_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_walk_up.gif",
+    "GIF_durations_ms": [
+      120,
+      130,
+      130,
+      120
+    ],
+    "exact_delay_fraction": [
+      1,
+      8
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_idle_down",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_idle_down_00.png",
+      "16x16/characters/hi_char_player_flashlight_idle_down_01.png"
+    ],
+    "fps": 2,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_idle_down_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_idle_down.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_idle_down_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_idle_down.gif",
+    "GIF_durations_ms": [
+      500,
+      500
+    ],
+    "exact_delay_fraction": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_walk_down",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_walk_down_00.png",
+      "16x16/characters/hi_char_player_flashlight_walk_down_01.png",
+      "16x16/characters/hi_char_player_flashlight_walk_down_02.png",
+      "16x16/characters/hi_char_player_flashlight_walk_down_03.png"
+    ],
+    "fps": 8,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_walk_down_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_walk_down.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_walk_down_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_walk_down.gif",
+    "GIF_durations_ms": [
+      120,
+      130,
+      130,
+      120
+    ],
+    "exact_delay_fraction": [
+      1,
+      8
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_idle_left",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_idle_left_00.png",
+      "16x16/characters/hi_char_player_flashlight_idle_left_01.png"
+    ],
+    "fps": 2,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_idle_left_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_idle_left.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_idle_left_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_idle_left.gif",
+    "GIF_durations_ms": [
+      500,
+      500
+    ],
+    "exact_delay_fraction": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_walk_left",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_walk_left_00.png",
+      "16x16/characters/hi_char_player_flashlight_walk_left_01.png",
+      "16x16/characters/hi_char_player_flashlight_walk_left_02.png",
+      "16x16/characters/hi_char_player_flashlight_walk_left_03.png"
+    ],
+    "fps": 8,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_walk_left_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_walk_left.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_walk_left_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_walk_left.gif",
+    "GIF_durations_ms": [
+      120,
+      130,
+      130,
+      120
+    ],
+    "exact_delay_fraction": [
+      1,
+      8
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_idle_right",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_idle_right_00.png",
+      "16x16/characters/hi_char_player_flashlight_idle_right_01.png"
+    ],
+    "fps": 2,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_idle_right_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_idle_right.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_idle_right_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_idle_right.gif",
+    "GIF_durations_ms": [
+      500,
+      500
+    ],
+    "exact_delay_fraction": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_walk_right",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_walk_right_00.png",
+      "16x16/characters/hi_char_player_flashlight_walk_right_01.png",
+      "16x16/characters/hi_char_player_flashlight_walk_right_02.png",
+      "16x16/characters/hi_char_player_flashlight_walk_right_03.png"
+    ],
+    "fps": 8,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_walk_right_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_walk_right.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_walk_right_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_walk_right.gif",
+    "GIF_durations_ms": [
+      120,
+      130,
+      130,
+      120
+    ],
+    "exact_delay_fraction": [
+      1,
+      8
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_idle_up",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_idle_up_00.png",
+      "16x16/characters/hi_char_player_flashlight_idle_up_01.png"
+    ],
+    "fps": 2,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_idle_up_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_idle_up.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_idle_up_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_idle_up.gif",
+    "GIF_durations_ms": [
+      500,
+      500
+    ],
+    "exact_delay_fraction": [
+      1,
+      2
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_walk_up",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_walk_up_00.png",
+      "16x16/characters/hi_char_player_flashlight_walk_up_01.png",
+      "16x16/characters/hi_char_player_flashlight_walk_up_02.png",
+      "16x16/characters/hi_char_player_flashlight_walk_up_03.png"
+    ],
+    "fps": 8,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_walk_up_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_walk_up.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_walk_up_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_walk_up.gif",
+    "GIF_durations_ms": [
+      120,
+      130,
+      130,
+      120
+    ],
+    "exact_delay_fraction": [
+      1,
+      8
+    ]
+  },
+  {
+    "name": "hi_preview_player_run_down",
+    "source_frames": [
+      "16x16/characters/hi_char_player_run_down_00.png",
+      "16x16/characters/hi_char_player_run_down_01.png",
+      "16x16/characters/hi_char_player_run_down_02.png",
+      "16x16/characters/hi_char_player_run_down_03.png",
+      "16x16/characters/hi_char_player_run_down_04.png",
+      "16x16/characters/hi_char_player_run_down_05.png"
+    ],
+    "fps": 12,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_run_down_exact.png",
+    "native_gif": "previews/native/hi_preview_player_run_down.gif",
+    "4x_apng": "previews/4x/hi_preview_player_run_down_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_run_down.gif",
+    "GIF_durations_ms": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "exact_delay_fraction": [
+      1,
+      12
+    ]
+  },
+  {
+    "name": "hi_preview_player_interact_down",
+    "source_frames": [
+      "16x16/characters/hi_char_player_interact_down_00.png",
+      "16x16/characters/hi_char_player_interact_down_01.png",
+      "16x16/characters/hi_char_player_interact_down_02.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_interact_down_exact.png",
+    "native_gif": "previews/native/hi_preview_player_interact_down.gif",
+    "4x_apng": "previews/4x/hi_preview_player_interact_down_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_interact_down.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  },
+  {
+    "name": "hi_preview_player_run_left",
+    "source_frames": [
+      "16x16/characters/hi_char_player_run_left_00.png",
+      "16x16/characters/hi_char_player_run_left_01.png",
+      "16x16/characters/hi_char_player_run_left_02.png",
+      "16x16/characters/hi_char_player_run_left_03.png",
+      "16x16/characters/hi_char_player_run_left_04.png",
+      "16x16/characters/hi_char_player_run_left_05.png"
+    ],
+    "fps": 12,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_run_left_exact.png",
+    "native_gif": "previews/native/hi_preview_player_run_left.gif",
+    "4x_apng": "previews/4x/hi_preview_player_run_left_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_run_left.gif",
+    "GIF_durations_ms": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "exact_delay_fraction": [
+      1,
+      12
+    ]
+  },
+  {
+    "name": "hi_preview_player_interact_left",
+    "source_frames": [
+      "16x16/characters/hi_char_player_interact_left_00.png",
+      "16x16/characters/hi_char_player_interact_left_01.png",
+      "16x16/characters/hi_char_player_interact_left_02.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_interact_left_exact.png",
+    "native_gif": "previews/native/hi_preview_player_interact_left.gif",
+    "4x_apng": "previews/4x/hi_preview_player_interact_left_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_interact_left.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  },
+  {
+    "name": "hi_preview_player_run_right",
+    "source_frames": [
+      "16x16/characters/hi_char_player_run_right_00.png",
+      "16x16/characters/hi_char_player_run_right_01.png",
+      "16x16/characters/hi_char_player_run_right_02.png",
+      "16x16/characters/hi_char_player_run_right_03.png",
+      "16x16/characters/hi_char_player_run_right_04.png",
+      "16x16/characters/hi_char_player_run_right_05.png"
+    ],
+    "fps": 12,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_run_right_exact.png",
+    "native_gif": "previews/native/hi_preview_player_run_right.gif",
+    "4x_apng": "previews/4x/hi_preview_player_run_right_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_run_right.gif",
+    "GIF_durations_ms": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "exact_delay_fraction": [
+      1,
+      12
+    ]
+  },
+  {
+    "name": "hi_preview_player_interact_right",
+    "source_frames": [
+      "16x16/characters/hi_char_player_interact_right_00.png",
+      "16x16/characters/hi_char_player_interact_right_01.png",
+      "16x16/characters/hi_char_player_interact_right_02.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_interact_right_exact.png",
+    "native_gif": "previews/native/hi_preview_player_interact_right.gif",
+    "4x_apng": "previews/4x/hi_preview_player_interact_right_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_interact_right.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  },
+  {
+    "name": "hi_preview_player_run_up",
+    "source_frames": [
+      "16x16/characters/hi_char_player_run_up_00.png",
+      "16x16/characters/hi_char_player_run_up_01.png",
+      "16x16/characters/hi_char_player_run_up_02.png",
+      "16x16/characters/hi_char_player_run_up_03.png",
+      "16x16/characters/hi_char_player_run_up_04.png",
+      "16x16/characters/hi_char_player_run_up_05.png"
+    ],
+    "fps": 12,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_run_up_exact.png",
+    "native_gif": "previews/native/hi_preview_player_run_up.gif",
+    "4x_apng": "previews/4x/hi_preview_player_run_up_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_run_up.gif",
+    "GIF_durations_ms": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "exact_delay_fraction": [
+      1,
+      12
+    ]
+  },
+  {
+    "name": "hi_preview_player_interact_up",
+    "source_frames": [
+      "16x16/characters/hi_char_player_interact_up_00.png",
+      "16x16/characters/hi_char_player_interact_up_01.png",
+      "16x16/characters/hi_char_player_interact_up_02.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_interact_up_exact.png",
+    "native_gif": "previews/native/hi_preview_player_interact_up.gif",
+    "4x_apng": "previews/4x/hi_preview_player_interact_up_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_interact_up.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_run_down",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_run_down_00.png",
+      "16x16/characters/hi_char_player_flashlight_run_down_01.png",
+      "16x16/characters/hi_char_player_flashlight_run_down_02.png",
+      "16x16/characters/hi_char_player_flashlight_run_down_03.png",
+      "16x16/characters/hi_char_player_flashlight_run_down_04.png",
+      "16x16/characters/hi_char_player_flashlight_run_down_05.png"
+    ],
+    "fps": 12,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_run_down_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_run_down.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_run_down_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_run_down.gif",
+    "GIF_durations_ms": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "exact_delay_fraction": [
+      1,
+      12
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_interact_down",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_interact_down_00.png",
+      "16x16/characters/hi_char_player_flashlight_interact_down_01.png",
+      "16x16/characters/hi_char_player_flashlight_interact_down_02.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_interact_down_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_interact_down.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_interact_down_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_interact_down.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_run_left",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_run_left_00.png",
+      "16x16/characters/hi_char_player_flashlight_run_left_01.png",
+      "16x16/characters/hi_char_player_flashlight_run_left_02.png",
+      "16x16/characters/hi_char_player_flashlight_run_left_03.png",
+      "16x16/characters/hi_char_player_flashlight_run_left_04.png",
+      "16x16/characters/hi_char_player_flashlight_run_left_05.png"
+    ],
+    "fps": 12,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_run_left_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_run_left.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_run_left_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_run_left.gif",
+    "GIF_durations_ms": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "exact_delay_fraction": [
+      1,
+      12
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_interact_left",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_interact_left_00.png",
+      "16x16/characters/hi_char_player_flashlight_interact_left_01.png",
+      "16x16/characters/hi_char_player_flashlight_interact_left_02.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_interact_left_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_interact_left.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_interact_left_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_interact_left.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_run_right",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_run_right_00.png",
+      "16x16/characters/hi_char_player_flashlight_run_right_01.png",
+      "16x16/characters/hi_char_player_flashlight_run_right_02.png",
+      "16x16/characters/hi_char_player_flashlight_run_right_03.png",
+      "16x16/characters/hi_char_player_flashlight_run_right_04.png",
+      "16x16/characters/hi_char_player_flashlight_run_right_05.png"
+    ],
+    "fps": 12,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_run_right_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_run_right.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_run_right_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_run_right.gif",
+    "GIF_durations_ms": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "exact_delay_fraction": [
+      1,
+      12
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_interact_right",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_interact_right_00.png",
+      "16x16/characters/hi_char_player_flashlight_interact_right_01.png",
+      "16x16/characters/hi_char_player_flashlight_interact_right_02.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_interact_right_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_interact_right.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_interact_right_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_interact_right.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_run_up",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_run_up_00.png",
+      "16x16/characters/hi_char_player_flashlight_run_up_01.png",
+      "16x16/characters/hi_char_player_flashlight_run_up_02.png",
+      "16x16/characters/hi_char_player_flashlight_run_up_03.png",
+      "16x16/characters/hi_char_player_flashlight_run_up_04.png",
+      "16x16/characters/hi_char_player_flashlight_run_up_05.png"
+    ],
+    "fps": 12,
+    "loop": true,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_run_up_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_run_up.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_run_up_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_run_up.gif",
+    "GIF_durations_ms": [
+      80,
+      90,
+      80,
+      80,
+      90,
+      80
+    ],
+    "exact_delay_fraction": [
+      1,
+      12
+    ]
+  },
+  {
+    "name": "hi_preview_player_flashlight_interact_up",
+    "source_frames": [
+      "16x16/characters/hi_char_player_flashlight_interact_up_00.png",
+      "16x16/characters/hi_char_player_flashlight_interact_up_01.png",
+      "16x16/characters/hi_char_player_flashlight_interact_up_02.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_player_flashlight_interact_up_exact.png",
+    "native_gif": "previews/native/hi_preview_player_flashlight_interact_up.gif",
+    "4x_apng": "previews/4x/hi_preview_player_flashlight_interact_up_exact.png",
+    "4x_gif": "previews/4x/hi_preview_player_flashlight_interact_up.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  },
+  {
+    "name": "hi_preview_door_wood_opening_front",
+    "source_frames": [
+      "16x16/tilesets/hi_tile_door_wood_opening_front_00.png",
+      "16x16/tilesets/hi_tile_door_wood_opening_front_01.png",
+      "16x16/tilesets/hi_tile_door_wood_opening_front_02.png",
+      "16x16/tilesets/hi_tile_door_wood_opening_front_03.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_door_wood_opening_front_exact.png",
+    "native_gif": "previews/native/hi_preview_door_wood_opening_front.gif",
+    "4x_apng": "previews/4x/hi_preview_door_wood_opening_front_exact.png",
+    "4x_gif": "previews/4x/hi_preview_door_wood_opening_front.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  },
+  {
+    "name": "hi_preview_door_wood_closing_front",
+    "source_frames": [
+      "16x16/tilesets/hi_tile_door_wood_closing_front_00.png",
+      "16x16/tilesets/hi_tile_door_wood_closing_front_01.png",
+      "16x16/tilesets/hi_tile_door_wood_closing_front_02.png",
+      "16x16/tilesets/hi_tile_door_wood_closing_front_03.png"
+    ],
+    "fps": 10,
+    "loop": false,
+    "frame_size": [
+      16,
+      32
+    ],
+    "native_apng": "previews/native/hi_preview_door_wood_closing_front_exact.png",
+    "native_gif": "previews/native/hi_preview_door_wood_closing_front.gif",
+    "4x_apng": "previews/4x/hi_preview_door_wood_closing_front_exact.png",
+    "4x_gif": "previews/4x/hi_preview_door_wood_closing_front.gif",
+    "GIF_durations_ms": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "exact_delay_fraction": [
+      1,
+      10
+    ]
+  }
+]

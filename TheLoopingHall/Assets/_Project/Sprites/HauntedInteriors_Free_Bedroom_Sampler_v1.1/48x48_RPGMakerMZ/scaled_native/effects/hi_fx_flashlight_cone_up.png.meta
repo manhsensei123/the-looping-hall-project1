@@ -1,0 +1,1068 @@
+fileFormatVersion: 2
+guid: d2b96b07e1b26094c9b4464781bda5e9
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3115583175588234234
+    second: hi_fx_flashlight_cone_up_0
+  - first:
+      213: 5723257908367249319
+    second: hi_fx_flashlight_cone_up_1
+  - first:
+      213: -8462120153167336638
+    second: hi_fx_flashlight_cone_up_2
+  - first:
+      213: -573002656928518804
+    second: hi_fx_flashlight_cone_up_3
+  - first:
+      213: 4889690691791003172
+    second: hi_fx_flashlight_cone_up_4
+  - first:
+      213: -2745426887647428055
+    second: hi_fx_flashlight_cone_up_5
+  - first:
+      213: -1423253880207730321
+    second: hi_fx_flashlight_cone_up_6
+  - first:
+      213: -4165490445958700653
+    second: hi_fx_flashlight_cone_up_7
+  - first:
+      213: -7145201604900942026
+    second: hi_fx_flashlight_cone_up_8
+  - first:
+      213: -7442507177430224439
+    second: hi_fx_flashlight_cone_up_9
+  - first:
+      213: 7374667962727495677
+    second: hi_fx_flashlight_cone_up_10
+  - first:
+      213: -4436147031290957320
+    second: hi_fx_flashlight_cone_up_11
+  - first:
+      213: 7134712884700283283
+    second: hi_fx_flashlight_cone_up_12
+  - first:
+      213: 4574862087943510785
+    second: hi_fx_flashlight_cone_up_13
+  - first:
+      213: -6336790956874464114
+    second: hi_fx_flashlight_cone_up_14
+  - first:
+      213: 7017969675391649955
+    second: hi_fx_flashlight_cone_up_15
+  - first:
+      213: -235976136831809248
+    second: hi_fx_flashlight_cone_up_16
+  - first:
+      213: 2457696813104183580
+    second: hi_fx_flashlight_cone_up_17
+  - first:
+      213: 1296524879899716744
+    second: hi_fx_flashlight_cone_up_18
+  - first:
+      213: -7143863542931344223
+    second: hi_fx_flashlight_cone_up_19
+  - first:
+      213: 543351291607900527
+    second: hi_fx_flashlight_cone_up_20
+  - first:
+      213: -6387731141573641630
+    second: hi_fx_flashlight_cone_up_21
+  - first:
+      213: -174947047264658895
+    second: hi_fx_flashlight_cone_up_22
+  - first:
+      213: -2157722423847183291
+    second: hi_fx_flashlight_cone_up_23
+  - first:
+      213: -7908924728839459563
+    second: hi_fx_flashlight_cone_up_24
+  - first:
+      213: 6711362600833780427
+    second: hi_fx_flashlight_cone_up_25
+  - first:
+      213: -3588053577921346523
+    second: hi_fx_flashlight_cone_up_26
+  - first:
+      213: 2065850178119271714
+    second: hi_fx_flashlight_cone_up_27
+  - first:
+      213: 1652439278172779402
+    second: hi_fx_flashlight_cone_up_28
+  - first:
+      213: -4572097016594816807
+    second: hi_fx_flashlight_cone_up_29
+  - first:
+      213: 1385309226199717382
+    second: hi_fx_flashlight_cone_up_30
+  - first:
+      213: -3147442755535837529
+    second: hi_fx_flashlight_cone_up_31
+  - first:
+      213: -1349818823716992567
+    second: hi_fx_flashlight_cone_up_32
+  - first:
+      213: 734765863556679220
+    second: hi_fx_flashlight_cone_up_33
+  - first:
+      213: -2584022436225794044
+    second: hi_fx_flashlight_cone_up_34
+  - first:
+      213: -5085759774391669955
+    second: hi_fx_flashlight_cone_up_35
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationMethod: 0
+  spriteTessellationDetail: -1
+  spriteGeometrySubdivision: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_0
+      rect:
+        serializedVersion: 2
+        x: 14
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60c31eedb9933c4d0800000000000000
+      internalID: -3115583175588234234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_1
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7afcc2a9eb81d6f40800000000000000
+      internalID: 5723257908367249319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_2
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24b69cf0e82809a80800000000000000
+      internalID: -8462120153167336638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_3
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6dab629e194c08f0800000000000000
+      internalID: -573002656928518804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_4
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 42e9cb907cbabd340800000000000000
+      internalID: 4889690691791003172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_5
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92208f4aac846e9d0800000000000000
+      internalID: -2745426887647428055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_6
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f69950df2269f3ce0800000000000000
+      internalID: -1423253880207730321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_7
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391295552843136c0800000000000000
+      internalID: -4165490445958700653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_8
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63f045b4ff427dc90800000000000000
+      internalID: -7145201604900942026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_9
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c1f9fa7727e6b890800000000000000
+      internalID: -7442507177430224439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_10
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df773de7075185660800000000000000
+      internalID: 7374667962727495677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_11
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 167
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f1bf7c57c3af62c0800000000000000
+      internalID: -4436147031290957320
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_12
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 167
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39186fa3197930360800000000000000
+      internalID: 7134712884700283283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_13
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 155
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10b564094dc2d7f30800000000000000
+      internalID: 4574862087943510785
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_14
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e84079fc2323f08a0800000000000000
+      internalID: -6336790956874464114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_15
+      rect:
+        serializedVersion: 2
+        x: 50
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a8ce2aac36d46160800000000000000
+      internalID: 7017969675391649955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_16
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 029cbac24f4a9bcf0800000000000000
+      internalID: -235976136831809248
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_17
+      rect:
+        serializedVersion: 2
+        x: 74
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c193fa6ea3e7b1220800000000000000
+      internalID: 2457696813104183580
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_18
+      rect:
+        serializedVersion: 2
+        x: 86
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88ce0ec428e2ef110800000000000000
+      internalID: 1296524879899716744
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_19
+      rect:
+        serializedVersion: 2
+        x: 98
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1a4b6bf15f5ebdc90800000000000000
+      internalID: -7143863542931344223
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_20
+      rect:
+        serializedVersion: 2
+        x: 110
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f61e984fe1f5a8700800000000000000
+      internalID: 543351291607900527
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_21
+      rect:
+        serializedVersion: 2
+        x: 122
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26a7dc1de583a57a0800000000000000
+      internalID: -6387731141573641630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_22
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13a59416696729df0800000000000000
+      internalID: -174947047264658895
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_23
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c91ba33ea3e02e0800000000000000
+      internalID: -2157722423847183291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_24
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 155
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51da836ccdadd3290800000000000000
+      internalID: -7908924728839459563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_25
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 143
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bca0a852abc832d50800000000000000
+      internalID: 6711362600833780427
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_26
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 143
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 524cdecf74ca43ec0800000000000000
+      internalID: -3588053577921346523
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_27
+      rect:
+        serializedVersion: 2
+        x: 44
+        y: 23
+        width: 95
+        height: 131
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2250af9aacf5bac10800000000000000
+      internalID: 2065850178119271714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_28
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 143
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a83346cb4c4aee610800000000000000
+      internalID: 1652439278172779402
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_29
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 143
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9d02e37ccf5ac80c0800000000000000
+      internalID: -4572097016594816807
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_30
+      rect:
+        serializedVersion: 2
+        x: 32
+        y: 131
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60694bbc66b993310800000000000000
+      internalID: 1385309226199717382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_31
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 131
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a6e86d5d790254d0800000000000000
+      internalID: -3147442755535837529
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_32
+      rect:
+        serializedVersion: 2
+        x: 146
+        y: 131
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9c986357eea744de0800000000000000
+      internalID: -1349818823716992567
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_33
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 119
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4360162f8a9623a00800000000000000
+      internalID: 734765863556679220
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_34
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 119
+        width: 17
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4004f15f845b32cd0800000000000000
+      internalID: -2584022436225794044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: hi_fx_flashlight_cone_up_35
+      rect:
+        serializedVersion: 2
+        x: 134
+        y: 107
+        width: 11
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d3be9624e60cb69b0800000000000000
+      internalID: -5085759774391669955
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      hi_fx_flashlight_cone_up_0: -3115583175588234234
+      hi_fx_flashlight_cone_up_1: 5723257908367249319
+      hi_fx_flashlight_cone_up_10: 7374667962727495677
+      hi_fx_flashlight_cone_up_11: -4436147031290957320
+      hi_fx_flashlight_cone_up_12: 7134712884700283283
+      hi_fx_flashlight_cone_up_13: 4574862087943510785
+      hi_fx_flashlight_cone_up_14: -6336790956874464114
+      hi_fx_flashlight_cone_up_15: 7017969675391649955
+      hi_fx_flashlight_cone_up_16: -235976136831809248
+      hi_fx_flashlight_cone_up_17: 2457696813104183580
+      hi_fx_flashlight_cone_up_18: 1296524879899716744
+      hi_fx_flashlight_cone_up_19: -7143863542931344223
+      hi_fx_flashlight_cone_up_2: -8462120153167336638
+      hi_fx_flashlight_cone_up_20: 543351291607900527
+      hi_fx_flashlight_cone_up_21: -6387731141573641630
+      hi_fx_flashlight_cone_up_22: -174947047264658895
+      hi_fx_flashlight_cone_up_23: -2157722423847183291
+      hi_fx_flashlight_cone_up_24: -7908924728839459563
+      hi_fx_flashlight_cone_up_25: 6711362600833780427
+      hi_fx_flashlight_cone_up_26: -3588053577921346523
+      hi_fx_flashlight_cone_up_27: 2065850178119271714
+      hi_fx_flashlight_cone_up_28: 1652439278172779402
+      hi_fx_flashlight_cone_up_29: -4572097016594816807
+      hi_fx_flashlight_cone_up_3: -573002656928518804
+      hi_fx_flashlight_cone_up_30: 1385309226199717382
+      hi_fx_flashlight_cone_up_31: -3147442755535837529
+      hi_fx_flashlight_cone_up_32: -1349818823716992567
+      hi_fx_flashlight_cone_up_33: 734765863556679220
+      hi_fx_flashlight_cone_up_34: -2584022436225794044
+      hi_fx_flashlight_cone_up_35: -5085759774391669955
+      hi_fx_flashlight_cone_up_4: 4889690691791003172
+      hi_fx_flashlight_cone_up_5: -2745426887647428055
+      hi_fx_flashlight_cone_up_6: -1423253880207730321
+      hi_fx_flashlight_cone_up_7: -4165490445958700653
+      hi_fx_flashlight_cone_up_8: -7145201604900942026
+      hi_fx_flashlight_cone_up_9: -7442507177430224439
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
