@@ -32,8 +32,8 @@ namespace TheLoopingHall.Environment
         [SerializeField] private List<FluorescentLightController> hospitalLights = new List<FluorescentLightController>();
 
         [Header("Ambient Darkness Settings")]
-        [SerializeField] private float normalAmbientIntensity = 0.06f;
-        [SerializeField] private float blackoutAmbientIntensity = 0.012f;
+        [SerializeField] private float normalAmbientIntensity = 0.045f;
+        [SerializeField] private float blackoutAmbientIntensity = 0.008f;
         [SerializeField] private float defaultFlickerBeforeOffSeconds = 2.0f;
 
         [Header("Events (Optional Hooks for Audio / Sanity / Monster AI)")]
@@ -66,6 +66,11 @@ namespace TheLoopingHall.Environment
             if (globalAmbientLight != null && normalAmbientIntensity <= 0f)
             {
                 normalAmbientIntensity = globalAmbientLight.intensity;
+            }
+
+            if (GameManager.Instance != null)
+            {
+                GameManager.Instance.isInDarkness = (globalState == HospitalLightState.Blackout);
             }
         }
 
