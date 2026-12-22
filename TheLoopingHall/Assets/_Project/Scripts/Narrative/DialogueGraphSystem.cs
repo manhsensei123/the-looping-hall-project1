@@ -6,6 +6,8 @@ using UnityEngine;
 public class DialogueChoiceData
 {
     public string text;
+    public string distortedText;
+    public float distortBelowSanity = 40f;
     public string nextNodeId;
     public float dHp;
     public float dSanity;
@@ -45,6 +47,9 @@ public class DialogueGraphSystem : MonoBehaviour
     private Dictionary<string, DialogueNodeData> nodeLookup = new Dictionary<string, DialogueNodeData>();
     private DialogueNodeData currentNode;
 
+    public DialogueNodeData CurrentNode => currentNode;
+    public bool IsDialogueActive => currentNode != null;
+
     public event Action<DialogueNodeData> OnNodeDisplayed;
     public event Action OnDialogueEnded;
 
@@ -68,17 +73,17 @@ public class DialogueGraphSystem : MonoBehaviour
 
     public void StartChapter(string chapterId)
     {
-        TextAsset jsonFile = Resources.Load<TextAsset>($"Dialogues/{chapterId}");
-        if (jsonFile == null)
+        TextAsset dialogueAsset = Resources.Load<TextAsset>($"Dialogues/{chapterId}");
+        if (dialogueAsset == null)
         {
-            Debug.LogError($"[DialogueGraphSystem] Không tìm thấy file Resources/Dialogues/{chapterId}.json");
+            Debug.LogError($"[DialogueGraphSystem] Không tìm thấy file Resources/Dialogues/{chapterId} (.json hoặc .txt)");
             return;
         }
 
-        DialogueChapterData chapter = JsonUtility.FromJson<DialogueChapterData>(jsonFile.text);
+        DialogueChapterData chapter = ParseDialogueAsset(dialogueAsset.text, chapterId);
         if (chapter == null || chapter.nodes == null || chapter.nodes.Count == 0)
         {
-            Debug.LogError($"[DialogueGraphSystem] File {chapterId}.json rỗng hoặc sai định dạng.");
+            Debug.LogError($"[DialogueGraphSystem] File {chapterId} rỗng hoặc sai định dạng.");
             return;
         }
 
@@ -137,19 +142,82 @@ public class DialogueGraphSystem : MonoBehaviour
         OnNodeDisplayed?.Invoke(currentNode);
     }
 
+    private DialogueChapterData ParseDialogueAsset(string rawText, string chapterId)
+    {
+        if (string.IsNullOrWhiteSpace(rawText)) return null;
+
+        string trimmed = rawText.TrimStart();
+        if (trimmed.StartsWith("{"))
+        {
+            return JsonUtility.FromJson<DialogueChapterData>(rawText);
+        }
+
+        // Hỗ trợ fallback định dạng .txt đơn giản:
+        // NODE|id|speaker|text|minSanity|maxSanity
+        // CHOICE|text|nextNodeId|dHp|dSanity|dBattery|dStamina|dTrust|dTruth|distortedText
+        DialogueChapterData chapter = new DialogueChapterData { chapterId = chapterId };
+        DialogueNodeData activeNode = null;
+        string[] lines = rawText.Split(new[] { "\r\n", "\n" }, StringSplitOptions.RemoveEmptyEntries);
+
+        foreach (string rawLine in lines)
+        {
+            string line = rawLine.Trim();
+            if (string.IsNullOrEmpty(line) || line.StartsWith("#")) continue;
+
+            string[] parts = line.Split('|');
+            if (parts[0] == "NODE" && parts.Length >= 4)
+            {
+                activeNode = new DialogueNodeData
+                {
+                    id = parts[1].Trim(),
+                    speaker = parts[2].Trim(),
+                    text = parts[3].Trim(),
+                    minSanity = parts.Length > 4 && float.TryParse(parts[4], out float minS) ? minS : 0f,
+                    maxSanity = parts.Length > 5 && float.TryParse(parts[5], out float maxS) ? maxS : 100f
+                };
+                if (string.IsNullOrEmpty(chapter.startNodeId))
+                {
+                    chapter.startNodeId = activeNode.id;
+                }
+                chapter.nodes.Add(activeNode);
+            }
+            else if (parts[0] == "CHOICE" && activeNode != null && parts.Length >= 3)
+            {
+                DialogueChoiceData choice = new DialogueChoiceData
+                {
+                    text = parts[1].Trim(),
+                    nextNodeId = parts[2].Trim(),
+                    dHp = parts.Length > 3 && float.TryParse(parts[3], out float dHp) ? dHp : 0f,
+                    dSanity = parts.Length > 4 && float.TryParse(parts[4], out float dSan) ? dSan : 0f,
+                    dBattery = parts.Length > 5 && float.TryParse(parts[5], out float dBat) ? dBat : 0f,
+                    dStamina = parts.Length > 6 && float.TryParse(parts[6], out float dSta) ? dSta : 0f,
+                    dTrust = parts.Length > 7 && int.TryParse(parts[7], out int dTr) ? dTr : 0,
+                    dTruth = parts.Length > 8 && int.TryParse(parts[8], out int dTru) ? dTru : 0,
+                    distortedText = parts.Length > 9 ? parts[9].Trim() : string.Empty
+                };
+                activeNode.choices.Add(choice);
+            }
+        }
+
+        return chapter;
+    }
+
     private DialogueNodeData FindMatchingSanityNode(string baseId, float sanity)
     {
-        // Ví dụ: nếu đang đi tới nhánh panic/calm nhưng Sanity lại khác mức yêu cầu
+        if (string.IsNullOrEmpty(baseId)) return null;
+
+        int underscoreIdx = baseId.IndexOf('_');
+        string prefix = underscoreIdx > 0 ? baseId.Substring(0, underscoreIdx) : baseId;
+
         foreach (var kvp in nodeLookup)
         {
             var candidate = kvp.Value;
-            if (sanity >= candidate.minSanity && sanity <= candidate.maxSanity && candidate.id != "n1")
+            if (candidate.id == baseId) continue;
+
+            bool sameGroup = candidate.id.StartsWith(prefix + "_", StringComparison.Ordinal);
+            if (sameGroup && sanity >= candidate.minSanity && sanity <= candidate.maxSanity)
             {
-                if ((sanity < 40f && candidate.id.Contains("panic")) ||
-                    (sanity >= 40f && candidate.id.Contains("calm")))
-                {
-                    return candidate;
-                }
+                return candidate;
             }
         }
         return null;
