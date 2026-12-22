@@ -11,6 +11,8 @@
       "choices": [
         {
           "text": "Kiểm tra kỹ lối đi trước khi bước tiếp.",
+          "distortedText": "Đừng nhìn lại phía sau...",
+          "distortBelowSanity": 40,
           "nextNodeId": "n2_calm",
           "dHp": 0,
           "dSanity": 2,
@@ -21,6 +23,8 @@
         },
         {
           "text": "Chạy nhanh qua hành lang tối.",
+          "distortedText": "NÓ ĐANG ĐUỔI THEO BẠN!",
+          "distortBelowSanity": 40,
           "nextNodeId": "n2_panic",
           "dHp": 0,
           "dSanity": -8,
