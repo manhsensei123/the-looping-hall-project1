@@ -7,9 +7,10 @@ using UnityEngine.Rendering.Universal;
 namespace TheLoopingHall.Environment
 {
     /// <summary>
-    /// Interactive wall-mounted hospital light switch.
-    /// Strictly has 2 functions only: ON and OFF (instant toggle, no flickering).
-    /// Stand near the switch and press E to turn room (or entire hospital) lights ON or OFF.
+    /// Interactive wall-mounted room/corridor light switch.
+    /// Strictly has 2 functions: ON and OFF (instant, no flicker).
+    /// LOCKED when Hospital Main Power is OFF: cannot turn lights ON until the
+    /// MainPowerBreakerPanel is restored, displaying a red No-Power icon instead.
     /// </summary>
     public class HospitalLightSwitch : MonoBehaviour
     {
@@ -18,8 +19,7 @@ namespace TheLoopingHall.Environment
 
         [Header("Switch Identity & Target")]
         [SerializeField] private string switchId = "Switch_Room";
-        [Tooltip("Use 'ALL' for a master switch controlling the entire hospital, or a zone name (e.g. MainEntrance, OperatingRoom, PatientRoom_101).")]
-        [SerializeField] private string targetZoneName = "ALL";
+        [SerializeField] private string targetZoneName = "MainEntrance";
         [SerializeField] private bool isSwitchOn = true;
 
         [Header("Interaction")]
@@ -30,6 +30,8 @@ namespace TheLoopingHall.Environment
         [SerializeField] private SpriteRenderer switchRenderer;
         [SerializeField] private Sprite switchOnSprite;
         [SerializeField] private Sprite switchOffSprite;
+        [SerializeField] private Sprite promptKeyESprite;
+        [SerializeField] private Sprite promptNoPowerSprite;
         [SerializeField] private Light2D indicatorLight;
         [SerializeField] private Transform promptTransform;
         [SerializeField] private SpriteRenderer promptRenderer;
@@ -37,10 +39,12 @@ namespace TheLoopingHall.Environment
         [Header("Events")]
         public UnityEvent onSwitchedOn;
         public UnityEvent onSwitchedOff;
+        public UnityEvent onBlockedByNoPower;
 
         private Transform playerTransform;
         private Vector3 promptBaseLocalPos = new Vector3(0f, 0.82f, 0f);
         private bool subscribedToManager;
+        private float noPowerShakeTimer;
 
         public string SwitchId => switchId;
         public string TargetZoneName => targetZoneName;
@@ -65,6 +69,7 @@ namespace TheLoopingHall.Environment
             if (subscribedToManager && HospitalLightingManager.Instance != null)
             {
                 HospitalLightingManager.Instance.OnLightingEventTriggered -= HandleExternalLightingEvent;
+                HospitalLightingManager.Instance.OnMainPowerChanged -= HandleMainPowerChanged;
                 subscribedToManager = false;
             }
         }
@@ -72,6 +77,12 @@ namespace TheLoopingHall.Environment
         private void Update()
         {
             if (!subscribedToManager) TrySubscribeManager();
+
+            if (noPowerShakeTimer > 0f)
+            {
+                noPowerShakeTimer -= Time.deltaTime;
+            }
+
             if (!canPlayerInteract)
             {
                 if (promptRenderer != null && promptRenderer.enabled) promptRenderer.enabled = false;
@@ -88,13 +99,28 @@ namespace TheLoopingHall.Environment
             float distSq = ((Vector2)playerTransform.position - (Vector2)transform.position).sqrMagnitude;
             bool inRange = distSq <= interactionRadius * interactionRadius && IsClosestSwitchInRange(distSq);
 
+            bool hasMainPower = HasMainPower();
+
             if (promptRenderer != null)
             {
                 promptRenderer.enabled = inRange;
-                if (inRange && promptTransform != null)
+                if (inRange)
                 {
-                    float bob = Mathf.Sin(Time.time * 5.2f) * 0.06f;
-                    promptTransform.localPosition = promptBaseLocalPos + new Vector3(0f, bob, 0f);
+                    if (!hasMainPower && promptNoPowerSprite != null)
+                    {
+                        promptRenderer.sprite = promptNoPowerSprite;
+                    }
+                    else if (promptKeyESprite != null)
+                    {
+                        promptRenderer.sprite = promptKeyESprite;
+                    }
+
+                    if (promptTransform != null)
+                    {
+                        float bob = Mathf.Sin(Time.time * 5.2f) * 0.06f;
+                        float shakeX = noPowerShakeTimer > 0f ? Mathf.Sin(Time.time * 55f) * 0.08f : 0f;
+                        promptTransform.localPosition = promptBaseLocalPos + new Vector3(shakeX, bob, 0f);
+                    }
                 }
             }
 
@@ -104,8 +130,26 @@ namespace TheLoopingHall.Environment
             }
         }
 
+        private bool HasMainPower()
+        {
+            var mgr = HospitalLightingManager.Instance;
+            return mgr == null || mgr.IsMainPowerOn;
+        }
+
         private bool IsClosestSwitchInRange(float myDistSq)
         {
+            // Yield to MainPowerBreakerPanel if closer
+            var breakers = FindObjectsByType<MainPowerBreakerPanel>(FindObjectsSortMode.None);
+            for (int i = 0; i < breakers.Length; i++)
+            {
+                if (breakers[i] == null || !breakers[i].gameObject.activeInHierarchy) continue;
+                float dSq = ((Vector2)playerTransform.position - (Vector2)breakers[i].transform.position).sqrMagnitude;
+                if (dSq < myDistSq - 0.001f && dSq <= breakers[i].InteractionRadius * breakers[i].InteractionRadius)
+                {
+                    return false;
+                }
+            }
+
             var all = FindObjectsByType<HospitalLightSwitch>(FindObjectsSortMode.None);
             for (int i = 0; i < all.Length; i++)
             {
@@ -128,34 +172,47 @@ namespace TheLoopingHall.Environment
 
         public void SetSwitchState(bool turnOn, bool applyLighting = true)
         {
-            isSwitchOn = turnOn;
-            UpdateVisuals();
-
-            if (!applyLighting) return;
-
             HospitalLightingManager mgr = HospitalLightingManager.Instance != null
                 ? HospitalLightingManager.Instance
                 : FindFirstObjectByType<HospitalLightingManager>();
 
-            if (mgr == null) return;
+            // HARD POWER LOCK: When Main Power is OFF, room switches CANNOT turn lights ON!
+            if (mgr != null && !mgr.IsMainPowerOn)
+            {
+                isSwitchOn = false;
+                noPowerShakeTimer = 0.45f;
+                UpdateVisuals();
+                Debug.Log($"[HospitalLightSwitch] '{switchId}' has no power! Restore MainPowerBreakerPanel first.");
+                onBlockedByNoPower?.Invoke();
+                return;
+            }
 
-            bool isAll = string.IsNullOrWhiteSpace(targetZoneName) ||
-                         string.Equals(targetZoneName.Trim(), "ALL", StringComparison.OrdinalIgnoreCase);
-            string zone = isAll ? null : targetZoneName.Trim();
+            isSwitchOn = turnOn;
+            UpdateVisuals();
+
+            if (!applyLighting || mgr == null) return;
+
+            string zone = string.IsNullOrWhiteSpace(targetZoneName) ? "MainEntrance" : targetZoneName.Trim();
 
             if (isSwitchOn)
             {
-                if (isAll) mgr.RestoreAllLighting();
-                else mgr.RestoreZoneLighting(zone);
-                onSwitchedOn?.Invoke();
+                if (mgr.RestoreZoneLighting(zone))
+                {
+                    onSwitchedOn?.Invoke();
+                }
             }
             else
             {
                 // Instant clean OFF without flickering
-                if (isAll) mgr.TriggerBlackoutAll(sputterBeforeOff: false);
-                else mgr.TriggerZoneBlackout(zone, sputterBeforeOff: false);
+                mgr.TriggerZoneBlackout(zone, sputterBeforeOff: false);
                 onSwitchedOff?.Invoke();
             }
+        }
+
+        private void HandleMainPowerChanged(bool powerOn)
+        {
+            isSwitchOn = powerOn;
+            UpdateVisuals();
         }
 
         private void HandleExternalLightingEvent(string eventString)
@@ -182,7 +239,7 @@ namespace TheLoopingHall.Environment
                 isSwitchOn = false;
                 UpdateVisuals();
             }
-            else if (upper.Contains("RESTORE") || upper.Contains("NORMAL") || upper.Contains("ON"))
+            else if (HasMainPower() && (upper.Contains("RESTORE") || upper.Contains("NORMAL") || upper.Contains("ON")))
             {
                 isSwitchOn = true;
                 UpdateVisuals();
@@ -191,16 +248,29 @@ namespace TheLoopingHall.Environment
 
         private void UpdateVisuals()
         {
+            bool hasPower = HasMainPower();
+            bool effectiveOn = hasPower && isSwitchOn;
+
             if (switchRenderer != null)
             {
-                if (isSwitchOn && switchOnSprite != null) switchRenderer.sprite = switchOnSprite;
-                else if (!isSwitchOn && switchOffSprite != null) switchRenderer.sprite = switchOffSprite;
+                if (effectiveOn && switchOnSprite != null) switchRenderer.sprite = switchOnSprite;
+                else if (!effectiveOn && switchOffSprite != null) switchRenderer.sprite = switchOffSprite;
             }
 
             if (indicatorLight != null)
             {
-                indicatorLight.color = isSwitchOn ? LedOnColor : LedOffColor;
-                indicatorLight.intensity = isSwitchOn ? 0.22f : 0.28f;
+                if (!hasPower)
+                {
+                    // Completely dead switch when main power is cut!
+                    indicatorLight.intensity = 0f;
+                    indicatorLight.enabled = false;
+                }
+                else
+                {
+                    indicatorLight.enabled = true;
+                    indicatorLight.color = effectiveOn ? LedOnColor : LedOffColor;
+                    indicatorLight.intensity = effectiveOn ? 0.22f : 0.28f;
+                }
             }
         }
 
@@ -210,7 +280,9 @@ namespace TheLoopingHall.Environment
             if (HospitalLightingManager.Instance != null)
             {
                 HospitalLightingManager.Instance.OnLightingEventTriggered += HandleExternalLightingEvent;
+                HospitalLightingManager.Instance.OnMainPowerChanged += HandleMainPowerChanged;
                 subscribedToManager = true;
+                UpdateVisuals();
             }
         }
 
@@ -224,11 +296,7 @@ namespace TheLoopingHall.Environment
                 if (led != null) indicatorLight = led.GetComponent<Light2D>();
             }
 
-            if (promptTransform == null)
-            {
-                promptTransform = transform.Find("PromptKeyE");
-            }
-
+            if (promptTransform == null) promptTransform = transform.Find("PromptKeyE");
             if (promptRenderer == null && promptTransform != null)
             {
                 promptRenderer = promptTransform.GetComponent<SpriteRenderer>();
@@ -243,14 +311,18 @@ namespace TheLoopingHall.Environment
             Sprite offSp,
             Light2D ledLight,
             Transform promptTf,
-            SpriteRenderer promptSr)
+            SpriteRenderer promptSr,
+            Sprite keyESprite = null,
+            Sprite noPowerSprite = null)
         {
             switchId = id;
-            targetZoneName = string.IsNullOrEmpty(zone) ? "ALL" : zone;
+            targetZoneName = string.IsNullOrEmpty(zone) ? "MainEntrance" : zone;
             isSwitchOn = initialOn;
             switchRenderer = GetComponent<SpriteRenderer>();
             switchOnSprite = onSp;
             switchOffSprite = offSp;
+            if (keyESprite != null) promptKeyESprite = keyESprite;
+            if (noPowerSprite != null) promptNoPowerSprite = noPowerSprite;
             indicatorLight = ledLight;
             promptTransform = promptTf;
             promptRenderer = promptSr;

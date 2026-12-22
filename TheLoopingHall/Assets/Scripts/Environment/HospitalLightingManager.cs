@@ -7,15 +7,13 @@ using UnityEngine.Rendering.Universal;
 namespace TheLoopingHall.Environment
 {
     /// <summary>
-    /// Central Hospital Lighting Event System.
-    /// Allows any script, trigger zone, dialogue node, timeline, or UnityEvent to trigger
-    /// hospital-wide or room-specific flickering and complete blackouts using standardized trigger IDs.
+    /// Central Hospital Lighting & Main Power System.
     ///
     /// Standardized Trigger IDs (pass to HospitalLightingManager.TriggerEvent("...")):
     ///   - "LIGHT_FLICKER"          : Flicker all hospital lights continuously
-    ///   - "LIGHT_BLACKOUT"         : Turn all hospital lights completely OFF (pitch dark)
-    ///   - "LIGHT_FLICKER_THEN_OFF" : Flicker violently (2.0s) then cut to complete blackout
-    ///   - "LIGHT_RESTORE"          : Restore all hospital lights back to normal
+    ///   - "LIGHT_BLACKOUT"         : Cut MAIN POWER to entire hospital (locks all room switches until MainPowerBreakerPanel is restored!)
+    ///   - "LIGHT_FLICKER_THEN_OFF" : Flicker violently (2.0s) then cut MAIN POWER to entire hospital
+    ///   - "LIGHT_RESTORE" / "POWER_ON" : Restore MAIN POWER & normal hospital lighting
     ///   - Zone-scoped variants     : "LIGHT_FLICKER:<ZoneName>", "LIGHT_BLACKOUT:<ZoneName>", "LIGHT_RESTORE:<ZoneName>"
     /// </summary>
     public class HospitalLightingManager : MonoBehaviour
@@ -24,6 +22,8 @@ namespace TheLoopingHall.Environment
         public const string TRIGGER_BLACKOUT = "LIGHT_BLACKOUT";
         public const string TRIGGER_FLICKER_THEN_OFF = "LIGHT_FLICKER_THEN_OFF";
         public const string TRIGGER_RESTORE = "LIGHT_RESTORE";
+        public const string TRIGGER_POWER_OFF = "POWER_OFF";
+        public const string TRIGGER_POWER_ON = "POWER_ON";
 
         public static HospitalLightingManager Instance { get; private set; }
 
@@ -31,7 +31,8 @@ namespace TheLoopingHall.Environment
         [SerializeField] private Light2D globalAmbientLight;
         [SerializeField] private List<FluorescentLightController> hospitalLights = new List<FluorescentLightController>();
 
-        [Header("Ambient Darkness Settings")]
+        [Header("Main Power & Ambient Darkness")]
+        [SerializeField] private bool isMainPowerOn = true;
         [SerializeField] private float normalAmbientIntensity = 0.045f;
         [SerializeField] private float blackoutAmbientIntensity = 0.008f;
         [SerializeField] private float defaultFlickerBeforeOffSeconds = 2.0f;
@@ -42,12 +43,14 @@ namespace TheLoopingHall.Environment
         public UnityEvent onLightsRestored;
 
         public event Action<string> OnLightingEventTriggered;
+        public event Action<bool> OnMainPowerChanged;
 
         private HospitalLightState globalState = HospitalLightState.Normal;
         private float pendingAmbientBlackoutTimer;
         private bool waitingForAmbientBlackout;
 
         public HospitalLightState CurrentGlobalState => globalState;
+        public bool IsMainPowerOn => isMainPowerOn;
 
         private void Awake()
         {
@@ -70,7 +73,7 @@ namespace TheLoopingHall.Environment
 
             if (GameManager.Instance != null)
             {
-                GameManager.Instance.isInDarkness = (globalState == HospitalLightState.Blackout);
+                GameManager.Instance.isInDarkness = !isMainPowerOn;
             }
         }
 
@@ -82,22 +85,15 @@ namespace TheLoopingHall.Environment
                 if (pendingAmbientBlackoutTimer <= 0f)
                 {
                     waitingForAmbientBlackout = false;
+                    SetMainPowerInternal(false);
                     ApplyAmbientBlackout(true);
                     globalState = HospitalLightState.Blackout;
                     onLightsBlackout?.Invoke();
+                    OnLightingEventTriggered?.Invoke(TRIGGER_BLACKOUT);
                 }
             }
         }
 
-        /// <summary>
-        /// Static one-line entry point to trigger any hospital lighting event by string name.
-        /// Examples:
-        ///   HospitalLightingManager.TriggerEvent("LIGHT_FLICKER");
-        ///   HospitalLightingManager.TriggerEvent("LIGHT_BLACKOUT");
-        ///   HospitalLightingManager.TriggerEvent("LIGHT_FLICKER_THEN_OFF");
-        ///   HospitalLightingManager.TriggerEvent("LIGHT_RESTORE");
-        ///   HospitalLightingManager.TriggerEvent("LIGHT_BLACKOUT:OperatingRoom");
-        /// </summary>
         public static void TriggerEvent(string triggerName)
         {
             if (Instance == null)
@@ -134,11 +130,13 @@ namespace TheLoopingHall.Environment
             {
                 case TRIGGER_FLICKER:
                 case "FLICKER":
+                    if (!isMainPowerOn) return;
                     if (hasZone) TriggerZoneFlicker(targetZone, 0f);
                     else TriggerFlickerAll(0f);
                     break;
 
                 case TRIGGER_BLACKOUT:
+                case TRIGGER_POWER_OFF:
                 case "LIGHT_OFF":
                 case "BLACKOUT":
                 case "OFF":
@@ -153,6 +151,7 @@ namespace TheLoopingHall.Environment
                     break;
 
                 case TRIGGER_RESTORE:
+                case TRIGGER_POWER_ON:
                 case "LIGHT_ON":
                 case "LIGHT_NORMAL":
                 case "RESTORE":
@@ -165,8 +164,36 @@ namespace TheLoopingHall.Environment
                     return;
             }
 
-            Debug.Log($"[HospitalLightingManager] Executed trigger: {trimmed}");
+            Debug.Log($"[HospitalLightingManager] Executed trigger: {trimmed} (MainPower={isMainPowerOn})");
             OnLightingEventTriggered?.Invoke(trimmed);
+        }
+
+        // =====================================================================
+        // MAIN POWER BREAKER CONTROL
+        // =====================================================================
+
+        /// <summary>
+        /// Called by the MainPowerBreakerPanel (or scripts) to restore or cut entire hospital main power.
+        /// </summary>
+        public void SetMainPower(bool powerOn, bool sputterOnOff = false)
+        {
+            if (powerOn)
+            {
+                RestoreAllLighting();
+                OnLightingEventTriggered?.Invoke(TRIGGER_POWER_ON);
+            }
+            else
+            {
+                TriggerBlackoutAll(sputterBeforeOff: sputterOnOff);
+                OnLightingEventTriggered?.Invoke(TRIGGER_POWER_OFF);
+            }
+        }
+
+        private void SetMainPowerInternal(bool powerOn)
+        {
+            if (isMainPowerOn == powerOn) return;
+            isMainPowerOn = powerOn;
+            OnMainPowerChanged?.Invoke(isMainPowerOn);
         }
 
         // =====================================================================
@@ -175,6 +202,7 @@ namespace TheLoopingHall.Environment
 
         public void TriggerFlickerAll(float durationSeconds = 0f)
         {
+            if (!isMainPowerOn) return;
             EnsureRegistry();
             waitingForAmbientBlackout = false;
             globalState = HospitalLightState.EventFlicker;
@@ -195,6 +223,7 @@ namespace TheLoopingHall.Environment
             EnsureRegistry();
             waitingForAmbientBlackout = false;
             globalState = HospitalLightState.Blackout;
+            SetMainPowerInternal(false);
 
             for (int i = 0; i < hospitalLights.Count; i++)
             {
@@ -232,6 +261,7 @@ namespace TheLoopingHall.Environment
             EnsureRegistry();
             waitingForAmbientBlackout = false;
             globalState = HospitalLightState.Normal;
+            SetMainPowerInternal(true);
 
             for (int i = 0; i < hospitalLights.Count; i++)
             {
@@ -246,11 +276,12 @@ namespace TheLoopingHall.Environment
         }
 
         // =====================================================================
-        // ZONE-SPECIFIC LIGHTING CONTROLS (e.g., "LoopingCorridor", "OperatingRoom")
+        // ZONE-SPECIFIC LIGHTING CONTROLS
         // =====================================================================
 
         public void TriggerZoneFlicker(string zoneName, float durationSeconds = 0f)
         {
+            if (!isMainPowerOn) return;
             EnsureRegistry();
             int matched = 0;
             for (int i = 0; i < hospitalLights.Count; i++)
@@ -298,8 +329,18 @@ namespace TheLoopingHall.Environment
             if (matched > 0) onLightsFlickerStarted?.Invoke();
         }
 
-        public void RestoreZoneLighting(string zoneName)
+        /// <summary>
+        /// Attempts to restore lights in a specific room/zone.
+        /// Returns false and does nothing if Hospital Main Power is currently OFF!
+        /// </summary>
+        public bool RestoreZoneLighting(string zoneName)
         {
+            if (!isMainPowerOn)
+            {
+                Debug.Log($"[HospitalLightingManager] Cannot turn on '{zoneName}': Main Power is OFF! Restore MainPowerBreakerPanel first.");
+                return false;
+            }
+
             EnsureRegistry();
             for (int i = 0; i < hospitalLights.Count; i++)
             {
@@ -309,6 +350,7 @@ namespace TheLoopingHall.Environment
                     l.RestoreNormal();
                 }
             }
+            return true;
         }
 
         private void ApplyAmbientBlackout(bool isBlackout)
@@ -352,17 +394,16 @@ namespace TheLoopingHall.Environment
             hospitalLights = new List<FluorescentLightController>(fixtures);
         }
 
-        // Inspector Quick-Test Context Menu Actions (Play Mode)
         [ContextMenu("Test Event: LIGHT_FLICKER")]
         private void ContextTestFlicker() => TriggerByName(TRIGGER_FLICKER);
 
-        [ContextMenu("Test Event: LIGHT_BLACKOUT")]
+        [ContextMenu("Test Event: LIGHT_BLACKOUT (Cut Main Power)")]
         private void ContextTestBlackout() => TriggerByName(TRIGGER_BLACKOUT);
 
-        [ContextMenu("Test Event: LIGHT_FLICKER_THEN_OFF")]
+        [ContextMenu("Test Event: LIGHT_FLICKER_THEN_OFF (Cut Main Power)")]
         private void ContextTestFlickerThenOff() => TriggerByName(TRIGGER_FLICKER_THEN_OFF);
 
-        [ContextMenu("Test Event: LIGHT_RESTORE")]
+        [ContextMenu("Test Event: LIGHT_RESTORE (Restore Main Power)")]
         private void ContextTestRestore() => TriggerByName(TRIGGER_RESTORE);
     }
 }

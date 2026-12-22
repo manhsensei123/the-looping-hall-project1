@@ -311,6 +311,8 @@ MonoBehaviour:
   switchRenderer: {fileID: 4411942498268808301}
   switchOnSprite: {fileID: 21300000, guid: ccabc432e67310a4789d291b47456d20, type: 3}
   switchOffSprite: {fileID: 21300000, guid: 5a0e67c1a5d5f4041ae50297f2a12b7f, type: 3}
+  promptKeyESprite: {fileID: 21300000, guid: 5fad7830212cbd44ba31ef888ce9324c, type: 3}
+  promptNoPowerSprite: {fileID: 21300000, guid: 6d218002cdaa95d448958fd5cd1e6424, type: 3}
   indicatorLight: {fileID: 7983634351421755581}
   promptTransform: {fileID: 689691689421353752}
   promptRenderer: {fileID: 36717976839160522}
@@ -318,5 +320,8 @@ MonoBehaviour:
     m_PersistentCalls:
       m_Calls: []
   onSwitchedOff:
+    m_PersistentCalls:
+      m_Calls: []
+  onBlockedByNoPower:
     m_PersistentCalls:
       m_Calls: []
