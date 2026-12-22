@@ -1,0 +1,212 @@
+{
+  "chapterId": "patient_01",
+  "startNodeId": "p1_start",
+  "nodes": [
+    {
+      "id": "p1_start",
+      "speaker": "PATIENT 01",
+      "text": "YOU FINALLY WALKED IN, JOHN DOE... YOU STILL SMELL LIKE RAIN AND BURNT TIRES.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": [
+        {
+          "text": "A: WHO ARE YOU? HOW DO YOU KNOW MY NAME?",
+          "nextNodeId": "p1_who",
+          "dHp": 0,
+          "dSanity": -3,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 0,
+          "dTruth": 1
+        },
+        {
+          "text": "B: STAY CALM. ARE YOU HURT? LET ME GET HELP.",
+          "nextNodeId": "p1_help",
+          "dHp": 0,
+          "dSanity": 2,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 1,
+          "dTruth": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_who",
+      "speaker": "PATIENT 01",
+      "text": "COUNT THE DOORS IN THE NORTH CORRIDOR, JOHN. THE SAME HALL, OVER AND OVER. WE NEVER LEFT THAT ROAD.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": [
+        {
+          "text": "A: THAT CRASH WAS YEARS AGO. THIS IS JUST AN OLD HOSPITAL.",
+          "nextNodeId": "p1_denial",
+          "dHp": 0,
+          "dSanity": -4,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 0,
+          "dTruth": 1
+        },
+        {
+          "text": "B: WAIT... WERE YOU AT THE INTERSECTION THAT NIGHT?",
+          "nextNodeId": "p1_crash",
+          "dHp": 0,
+          "dSanity": -6,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 1,
+          "dTruth": 2
+        }
+      ]
+    },
+    {
+      "id": "p1_help",
+      "speaker": "PATIENT 01",
+      "text": "HELP? NOBODY HAS WORKED THE NURSE STATION IN YEARS, JOHN. EVEN THE LIGHTS ONLY LAST UNTIL YOU REMEMBER.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": [
+        {
+          "text": "A: TELL ME WHAT REALLY HAPPENED IN THIS PLACE.",
+          "nextNodeId": "p1_crash",
+          "dHp": 0,
+          "dSanity": -4,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 1,
+          "dTruth": 1
+        },
+        {
+          "text": "B: YOU ARE DELIRIOUS. I NEED TO FIND THE EXIT.",
+          "nextNodeId": "p1_exit",
+          "dHp": 0,
+          "dSanity": 3,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 0,
+          "dTruth": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_crash",
+      "speaker": "PATIENT 01",
+      "text": "HEADLIGHTS IN THE RAIN. TWO SECONDS TOO LATE ON THE BRAKES. CHECK THE RESTRICTED ROOM... HER FILE IS STILL THERE.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": [
+        {
+          "text": "A: I WILL FIND THAT FILE. WHATEVER IT TAKES.",
+          "nextNodeId": "p1_end_truth",
+          "dHp": 0,
+          "dSanity": -5,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 1,
+          "dTruth": 2
+        },
+        {
+          "text": "B: STOP TALKING! LEAVE MY WIFE OUT OF THIS!",
+          "nextNodeId": "p1_end_panic",
+          "dHp": -5,
+          "dSanity": -8,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": -1,
+          "dTruth": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_denial",
+      "speaker": "PATIENT 01",
+      "text": "KEEP TELLING YOURSELF THAT, DRIVER. WHEN THE POWER CUTS OUT, THE BREAKER BOX IS DOWN THE EAST CORRIDOR.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": [
+        {
+          "text": "A: THANKS FOR THE WARNING. I WILL REMEMBER THAT.",
+          "nextNodeId": "p1_end_calm",
+          "dHp": 0,
+          "dSanity": 2,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 1,
+          "dTruth": 0
+        },
+        {
+          "text": "B: I AM DONE LISTENING TO GHOSTS.",
+          "nextNodeId": "p1_end_exit",
+          "dHp": 0,
+          "dSanity": -3,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 0,
+          "dTruth": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_exit",
+      "speaker": "PATIENT 01",
+      "text": "THE FRONT DOORS ARE LOCKED FROM OUTSIDE. ONLY THE NORTH CORRIDOR LEADS OUT... IF YOU CAN BREAK ITS LOOP.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": [
+        {
+          "text": "A: WHAT DO YOU MEAN, BREAK THE LOOP?",
+          "nextNodeId": "p1_crash",
+          "dHp": 0,
+          "dSanity": -4,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 0,
+          "dTruth": 1
+        },
+        {
+          "text": "B: I WILL FIND MY OWN WAY OUT OF HERE.",
+          "nextNodeId": "p1_end_exit",
+          "dHp": 0,
+          "dSanity": 1,
+          "dBattery": 0,
+          "dStamina": 0,
+          "dTrust": 0,
+          "dTruth": 0
+        }
+      ]
+    },
+    {
+      "id": "p1_end_truth",
+      "speaker": "JOHN DOE",
+      "text": "THE RESTRICTED ROOM NEAR THE OPERATING ROOM... IF HER FILE IS REALLY IN THERE, I HAVE TO SEE IT.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": []
+    },
+    {
+      "id": "p1_end_panic",
+      "speaker": "JOHN DOE",
+      "text": "MY HANDS ARE SHAKING... I NEED TO GET OUT OF THIS ROOM RIGHT NOW.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": []
+    },
+    {
+      "id": "p1_end_calm",
+      "speaker": "JOHN DOE",
+      "text": "EAST CORRIDOR BREAKER BOX... AT LEAST NOW I KNOW WHERE TO GO IF THE LIGHTS DIE.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": []
+    },
+    {
+      "id": "p1_end_exit",
+      "speaker": "JOHN DOE",
+      "text": "HE CLOSED HIS EYES AND STOPPED ANSWERING. I SHOULD KEEP EXPLORING THIS HOSPITAL.",
+      "minSanity": 0,
+      "maxSanity": 100,
+      "choices": []
+    }
+  ]
+}
